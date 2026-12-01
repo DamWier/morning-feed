@@ -1,0 +1,288 @@
+{
+  "date": "2026-12-01",
+  "headline": "Ein Expertengremium prüft einen theoretischen Ansatz von Anthropic, verbreitete Verschlüsselung zu brechen, während in Spanien mit Sánchez der letzte sozialdemokratische Regierungschef eines großen EU-Landes abgewählt wurde.",
+  "telegram_bullets": [
+    "Anthropic: Kryptografie-Fund sorgt für Unruhe, laut Unternehmen aber keine akute Gefahr für bestehende Systeme.",
+    "Spanien: Sánchez abgewählt und zurückgetreten, Feijóo wird neuer Ministerpräsident.",
+    "Deutschland: Rentenstreit zwischen Union und SPD weiter ungelöst, Inflation sinkt auf 2,6 Prozent.",
+    "Berlin: Estrel-Tower teileröffnet, Spreepark startet nach 25 Jahren wieder."
+  ],
+  "sections": [
+    {
+      "id": "youtube",
+      "title": "YouTube",
+      "items": [
+        {
+          "title": "Die Welt hat ihren sicheren Hafen fürs Geld verloren",
+          "summary": "Seit 2020 fallen Aktien und Anleihen oft gemeinsam, weil Inflation die klassische Absicherung durch Anleihen aushebelt. US-Geldmarktfonds halten inzwischen ein Rekordvolumen von 8 Billionen Dollar, nur neun Länder haben noch eine perfekte Bonitätsnote aller drei großen Agenturen. Das klassische 60/40-Portfolio verlor 2022 rund 16 Prozent, seitdem wandert Geld zwischen Anleihen, Gold und Cash auf der Suche nach Sicherheit. (aus der Videobeschreibung)",
+          "source": "CasuallyFinance",
+          "url": "https://www.youtube.com/watch?v=rnjuc5WUnRU"
+        },
+        {
+          "title": "Dieses kostenlose KI-Modell läuft offline auf jedem Laptop",
+          "summary": "Das offene Modell Inkling 2 Mini vom Labor Thinking Machines läuft über die kostenlose App Ollama lokal auf dem eigenen Rechner, ohne Internetverbindung und ohne laufende Kosten. Mit 16 GB Arbeitsspeicher läuft eine kleinere Version, mit 32 GB die volle Variante, die auch für viele Agenten-Aufgaben reicht. Die Daten bleiben dabei vollständig auf dem eigenen Gerät. (aus der Videobeschreibung)",
+          "source": "RoboNuggets",
+          "url": "https://www.youtube.com/watch?v=vfZpSJAnhJY"
+        }
+      ]
+    },
+    {
+      "id": "berlin",
+      "title": "Berlin",
+      "items": [
+        {
+          "title": "Spreepark öffnet nach 25 Jahren Leerstand wieder",
+          "summary": "Der einzige Freizeitpark der DDR war mehr als ein Vierteljahrhundert verwaist, jetzt dreht sich das markante Riesenrad wieder. Erwartet werden rund 600.000 Besucher pro Jahr.",
+          "source": "Tagesspiegel Berlin",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-freizeitpark-vom-lost-place-zum-ausflugsziel--spreepark-offnet-wieder-16350522.html"
+        },
+        {
+          "title": "Estrel-Tower: Berlins erster Wolkenkratzer startet Betrieb",
+          "summary": "Der 176 Meter hohe Turm in Neukölln wird teileröffnet und ist damit Berlins erster echter Wolkenkratzer. Zunächst startet der Hotelbetrieb.",
+          "source": "rbb24",
+          "url": "https://www.rbb24.de/wirtschaft/beitrag/2026/11/berlin-estrel-tower-wolkenkratzer-teil-eroeffnung-hotel.html"
+        },
+        {
+          "title": "Studierende besetzen TU-Gebäude und reparieren selbst",
+          "summary": "Aus Protest gegen jahrelangen Sanierungsstau besetzen Studierende der TU Berlin Teile des Mathematikgebäudes und greifen mit Akkuschrauber und Hammer selbst zum Werkzeug.",
+          "source": "Tagesspiegel Berlin",
+          "url": "https://www.tagesspiegel.de/berlin/sanierungsstau-an-der-tu-berlin-jetzt-schwingen-die-studierenden-im-mathematik-gebaude-selbst-den-hammer-16345789.html"
+        },
+        {
+          "title": "Güterzugunfall in Schwedt: Regionalbahnen fallen bis Sonntag aus",
+          "summary": "Nach der Entgleisung eines Güterzugs bei Schwedt fallen Regionalbahnen bis Sonntag aus, es gibt Ersatzverkehr.",
+          "source": "rbb24",
+          "url": "https://www.rbb24.de/panorama/beitrag/2026/11/zugausfaelle-schwedt-entgleisung-ersatzverkehr.html"
+        },
+        {
+          "title": "BSW-Parteitag: Brandenburger Landesverband begrüßt AfD-Annäherung",
+          "summary": "Das Bundes-BSW bekräftigt auf seinem Parteitag den sogenannten Magdeburger Weg der Annäherung an die AfD, bundesweit folgen Austritte. Der Brandenburger Landesverband begrüßt diesen Kurs dagegen ausdrücklich.",
+          "source": "rbb24",
+          "url": "https://www.rbb24.de/politik/beitrag/2026/11/bsw-bundesparteitag-austritte-magdeburger-weg-afd-umgang-brandenburg.html"
+        }
+      ]
+    },
+    {
+      "id": "germany",
+      "title": "Deutschland",
+      "items": [
+        {
+          "title": "Rentenstreit zwischen Union und SPD weiter ungelöst",
+          "summary": "Nach weiteren Beratungen im Kanzleramt gibt es im Rentenstreit zwischen Union und SPD keinen neuen Stand. Beide Fraktionschefs fordern voneinander mehr Kompromissbereitschaft.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/schweigen-nach-rentengespraechen-im-kanzleramt-100.html"
+        },
+        {
+          "title": "SPD-Minister fordern Prüfung eines AfD-Verbotsverfahrens",
+          "summary": "Vor der Innenministerkonferenz sprechen sich mehrere SPD-Ressortchefs dafür aus, bei dem Treffen Schritte zur Vorbereitung eines AfD-Verbotsverfahrens zu beschließen.",
+          "source": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/spd-ressortchefs-fordern-pruefung-von-afd-verbotsverfahren-100.html"
+        },
+        {
+          "title": "Koalition einigt sich auf EEG-Novelle und Netzpaket",
+          "summary": "Die stellvertretenden Fraktionsvorsitzenden von Union und SPD haben eine Einigung auf Reformen in der Energiepolitik bekanntgegeben.",
+          "source": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/koalition-einigt-sich-bei-eeg-novelle-und-netzpaket-110.html"
+        },
+        {
+          "title": "BGH: Bund haftet für Schäden nach Corona-Impfung",
+          "summary": "Wer nach einer fehlerhaften Corona-Impfung in einer Arztpraxis Schadenersatz will, muss laut Bundesgerichtshof gegen den Bund klagen, nicht gegen die Länder.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/gesellschaft/bgh-impfschaeden-haftung-100.html"
+        },
+        {
+          "title": "FDP streitet intern über Abgrenzung zur AfD",
+          "summary": "In der FDP wollen manche Mitglieder offener mit AfD-Vorschlägen umgehen, andere halten strikt an der Abgrenzung fest. Die Debatte kommt für die Partei zur Unzeit.",
+          "source": "FAZ Politik",
+          "url": "https://www.faz.net/aktuell/politik/inland/verhaeltnis-zur-afd-die-fdp-streitet-ueber-die-brandmauer-201729865.html"
+        }
+      ]
+    },
+    {
+      "id": "europe",
+      "title": "Europa",
+      "items": [
+        {
+          "title": "Spanien: Sánchez abgewählt, Feijóo wird neuer Regierungschef",
+          "summary": "Die Sozialdemokraten haben die Wahl verloren, Pedro Sánchez ist zurückgetreten. Mit ihm geht der letzte sozialdemokratische Regierungschef eines großen EU-Landes, Alberto Núñez Feijóo kann nun eine Regierung bilden.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-152.html"
+        },
+        {
+          "title": "Estland schließt alle Grenzübergänge zu Russland",
+          "summary": "Nach mutmaßlich russischen Anschlägen in Estland sind seit heute alle Grenzübergänge zu Russland geschlossen. Die Maßnahme soll nach sechs Monaten überprüft werden.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html"
+        },
+        {
+          "title": "Polens Präsident Nawrocki stoppt Lockerung des Abtreibungsrechts",
+          "summary": "Die Tusk-Regierung hatte eine Liberalisierung der strengen Abtreibungsgesetze durchs Parlament gebracht, doch Präsident Nawrocki legte sein Veto ein.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/polen-abtreibungsrecht-lockerung-veto-100.html"
+        },
+        {
+          "title": "Polen würde Russland nach einem Angriff aufs Baltikum den Krieg erklären",
+          "summary": "Polnische Regierungsvertreter erklären, ihr Land könnte im Fall eines russischen Angriffs auf die baltischen Staaten auch ohne Abwarten der NATO-Beistandsklausel Truppen entsenden.",
+          "source": "Politico Europe",
+          "url": "https://www.politico.eu/article/poland-troops-baltic-states-russia-attack-nato-article-5/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "Welt",
+      "items": [
+        {
+          "title": "Wettrennen um Guterres-Nachfolge bei den Vereinten Nationen weiter offen",
+          "summary": "Auch nach der zehnten Probeabstimmung gibt es keinen neuen UN-Generalsekretär. Guterres verlässt den Posten zum Jahresende, die Zeit wird knapp.",
+          "source": "tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/amerika/kaum-bewegung-nachfolge-guterres-vereinte-nationen-100.html"
+        },
+        {
+          "title": "Nvidia-Chef Huang muss sich Fragen des US-Kongresses stellen",
+          "summary": "Huang sagt diese Woche zweimal vor dem US-Kongress aus. Es geht um KI-Technik, die möglicherweise illegal nach China gelangt ist, und was Nvidia davon wusste.",
+          "source": "tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/amerika/huang-nvidia-anhoerungen-kongress-usa-100.html"
+        },
+        {
+          "title": "Kim Jong Un zu Staatsbesuch in China",
+          "summary": "Es ist Kims zweites Treffen mit Xi Jinping in diesem Jahr, nachdem Xi im Juni Pyongyang besucht hatte.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Los Angeles bereitet sich auf lebensbedrohliche Stürme vor",
+          "summary": "Nur wenige Tage nach einem schweren Erdbeben und rekordhohen Gezeitenwellen drohen Los Angeles nun ein starker Wintersturm mit Überflutungen.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Märkte & Makro",
+      "items": [
+        {
+          "title": "Deutsche Inflationsrate sinkt im November auf 2,6 Prozent",
+          "summary": "Die Verbraucherpreise lagen im November um 2,6 Prozent über dem Vorjahresmonat, nach 2,8 Prozent im Oktober. Gegenüber dem Vormonat sanken die Preise um 0,5 Prozent.",
+          "source": "tagesschau Wirtschaft",
+          "url": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-erste-schaetzung-102.html"
+        },
+        {
+          "title": "EZB dürfte Leitzins trotz sinkender Inflation anheben",
+          "summary": "In Deutschland und mehreren Euro-Ländern fiel die Inflation im November stärker als erwartet. Das dürfte die EZB aber kaum von ihrem geplanten Zinskurs abbringen.",
+          "source": "Handelsblatt Finanzen",
+          "url": "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-kaum-noch-zweifel-an-leitzinserhoehung-trotz-sinkender-inflation/100271251.html"
+        },
+        {
+          "title": "US-Techaktien erholen sich am Ende eines turbulenten Monats",
+          "summary": "Nach wochenlangem Ausverkauf greifen Anleger wieder bei KI-Aktien zu, auch Anthropic legt zu. Der November war geprägt von starken Kursschwankungen, weil das Vertrauen in den KI-Trade unter Druck steht.",
+          "source": "FT Markets",
+          "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Trumps Kryptowährung WLFI stürzt auf Rekordtief",
+          "summary": "Der Token von World Liberty Financial, gegründet von Donald Trump und seinen Söhnen, hat seit dem Handelsstart vor einem Jahr rund 97 Prozent an Wert verloren.",
+          "source": "Handelsblatt Finanzen",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/usa-milliardenverluste-nach-absturz-von-trumps-kryptowaehrung/100273932.html"
+        }
+      ]
+    },
+    {
+      "id": "ecom",
+      "title": "E-Com, Deals & M&A",
+      "items": [
+        {
+          "title": "eBay Live in Deutschland: Handelsvolumen versiebenfacht",
+          "summary": "Seit dem Start vor einem Jahr ist das monatliche Handelsvolumen von eBay Live in Deutschland zwischen Januar und Oktober 2026 um mehr als das Siebenfache gewachsen. Fast drei von vier deutschen Konsumenten kennen inzwischen Live-Shopping.",
+          "source": "Ecommerce News Europe",
+          "url": "https://ecommercenews.eu/ebay-live-in-germany-trading-volume-has-septupled/"
+        },
+        {
+          "title": "TikTok Shop punktet an Black Friday vor allem mit Beauty",
+          "summary": "Marken auf TikTok Shop verzeichneten am Black-Friday-Wochenende Zuwächse vor allem in Beauty und Haushaltsgeräten, getrieben durch Live-Selling, Creator und gezielte Rabatte.",
+          "source": "Modern Retail",
+          "url": "https://www.modernretail.co/marketing/tiktok-shop-shines-during-the-black-friday-weekend/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss"
+        },
+        {
+          "title": "EU-Staaten unterstützen Digitalsteuer auf Marktplätze",
+          "summary": "Die EU-Kommission arbeitet an einer Digitalsteuer für große Online-Marktplätze, laut Kommissionspräsidentin von der Leyen gibt es dafür breite Unterstützung. Kritiker warnen vor Nachteilen für europäische Startups und KMU.",
+          "source": "Ecommerce News Europe",
+          "url": "https://ecommercenews.eu/broad-eu-support-for-digital-services-tax-on-marketplaces/"
+        },
+        {
+          "title": "Berliner KI-Startup Deepslate sammelt 7,7 Millionen Euro ein",
+          "summary": "Zwei Berliner Gründer entwickeln mit Deepslate eigene KI-Sprachmodelle und wollen damit OpenAI und Google herausfordern. Für ihre Pläne sammelten sie zuletzt 7,7 Millionen Euro ein.",
+          "source": "deutsche-startups.de",
+          "url": "https://www.deutsche-startups.de/2026/11/30/zwei-minecraft-fans-greifen-die-ki-giganten-an/"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "Supplements & Beauty",
+      "items": [
+        {
+          "title": "Supplement-Marke Obvi meldet Insolvenz nach US-Recht an",
+          "summary": "Die Kollagen-Marke Obvi, die insgesamt mehr als 100 Millionen Dollar Umsatz erzielte, hat Chapter-11-Insolvenz beantragt. Als Gründe nennt das Unternehmen den Umsatzeinbruch durch GLP-1-Abnehmspritzen und den finanziellen Druck durch die Expansion in den stationären Handel.",
+          "source": "Beauty Independent",
+          "url": "https://www.beautyindependent.com/obvi-files-chapter-11-bankruptcy-goal-emerging-stronger-company/"
+        },
+        {
+          "title": "Trotz Sparzwang halten Konsumenten an Beauty-Ausgaben fest",
+          "summary": "Mehr als ein Drittel der Befragten zählt Beauty laut einer Kearney-Studie zu den drei Kategorien, die sie trotz sinkender Kaufkraft am ehesten weiter finanzieren.",
+          "source": "Retail Dive",
+          "url": "https://www.retaildive.com/news/beauty-retail-growth-shoppers-discretionary-spending/875501/"
+        },
+        {
+          "title": "EU-Kartellstrafe gegen Givaudan und weitere Duftstoffhersteller",
+          "summary": "Die EU-Wettbewerbsbehörde verhängt eine Geldstrafe gegen Givaudan und weitere große Duftstoffentwickler. Zudem führt die Sicherheits-App Yuka Kundenbewertungen ein, und Luxuskonzern Puig übernimmt eine weitere Nischen-Parfummarke.",
+          "source": "Glossy",
+          "url": "https://www.glossy.co/beauty/beauty-briefing-with-consumer-feedback-reigning-supreme-safety-rating-app-yuka-introduces-customer-reviews/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss"
+        },
+        {
+          "title": "Haleon investiert 80 Millionen Dollar in Gesundheitsforschung in Asien",
+          "summary": "Haleon steckt mehr als 80 Millionen Dollar in Forschung und Entwicklung im asiatisch-pazifischen Raum. Zudem gehen Science in Sport und Nike eine mehrjährige globale Partnerschaft für Sporternährung ein.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/11/30/this-weeks-nutraverse-haleons-apac-rd-sis-nike-and-ca-labeling/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI & Tech",
+      "items": [
+        {
+          "title": "Anthropic: Keine akute Gefahr trotz theoretischem Krypto-Fortschritt",
+          "summary": "Eine von Anthropic-Ingenieur Steve Weis angestoßene Cryptography Incident Review Group aus Forschern von Stanford, MIT und IBM prüft einen möglichen theoretischen Weg, verbreitete Verschlüsselung zu brechen. Anthropic betont, aktuelle Systeme seien nicht akut gefährdet.",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+        },
+        {
+          "title": "Amodei und Altman fordern erneut Tempolimit für KI-Entwicklung",
+          "summary": "Anthropic verschiebt das Vortraining seines nächsten Modells mindestens bis Januar, um Sicherheitsfragen zu klären. Auch OpenAI-Chef Altman und Präsident Brockman sprechen sich in einem eigenen Essay für Grenzen beim Tempo der KI-Entwicklung aus.",
+          "source": "Axios",
+          "url": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
+        },
+        {
+          "title": "Nvidia will Exportkontrollen für KI-Chips verschärfen",
+          "summary": "Nach der Spionage-Affäre um Chips, die nach China gelangten, kündigt Nvidia-Chef Huang neue Rollen für Compliance, Sicherheit und globale Aufklärung an, um eine Wiederholung zu verhindern.",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance"
+        },
+        {
+          "title": "Amazon greift mit eigenen KI-Chips nach Nvidias Marktanteil",
+          "summary": "AWS will ab Ende 2027 eigene KI-Chips auch an externe Kunden verkaufen und zugleich bei der Software aufholen, um attraktiver zu werden.",
+          "source": "heise",
+          "url": "https://www.heise.de/news/Amazon-will-Nvidias-KI-Beschleunigern-Konkurrenz-machen-11543261.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+        }
+      ]
+    }
+  ],
+  "topic": {
+    "field": "AI & Technik",
+    "title": "Der Schachtürke: Die erste Täuschung über Maschinenintelligenz",
+    "body": "1770 baute der ungarische Hofbeamte Wolfgang von Kempelen für Kaiserin Maria Theresia eine Sensation: einen Schachautomaten in Form einer türkisch gekleideten Puppe, die scheinbar selbstständig Schach spielte und fast jeden Gegner schlug, darunter später auch Napoleon und Benjamin Franklin. Tatsächlich steckte im Inneren des Kastens ein Mensch, ein verborgener Schachmeister, der die Figuren über ein Magnetsystem steuerte, während Zahnräder und Mechanik nur Lärm und Illusion lieferten. Fast 70 Jahre lang hielt der Betrug, bis Schriftsteller Edgar Allan Poe öffentlich Zweifel äußerte und spätere Besitzer das Geheimnis lüfteten. Der Schachtürke zeigt, wie leicht Menschen bereit sind, einer Maschine Intelligenz zuzuschreiben, sobald sie nur überzeugend genug auftritt, ein Muster, das sich bis zu heutigen Chatbots zieht.",
+    "links": ["https://de.wikipedia.org/wiki/Schachtürke"]
+  }
+}
