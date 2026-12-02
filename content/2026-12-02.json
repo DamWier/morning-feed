@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-02",
+  "headline": "Starinvestor Warren Buffett ist im Alter von 96 Jahren gestorben, während Ford nach fast 100 Jahren die Autoproduktion in Köln einstellt und rund 2.300 Jobs wegfallen.",
+  "telegram_bullets": [
+    "Warren Buffett, das „Orakel von Omaha“, ist mit 96 Jahren gestorben.",
+    "Ford beendet nach fast 100 Jahren die Autoproduktion in Köln, etwa 2.300 Jobs fallen weg.",
+    "Nvidia-Chef Huang wurde nach zwölfstündiger Kongressanhörung zur China-Chip-Affäre scharf kritisiert.",
+    "Berlin: Koalitionsverhandlungen für Rot-Grün-Rot gehen in die entscheidende Phase."
+  ],
+  "sections": [
+    {
+      "id": "youtube",
+      "title": "YouTube",
+      "items": [
+        {
+          "title": "Warum Baukredit-Daten vor faulen Krediten warnen",
+          "summary": "Öffentliche Daten zu verbrieften Baukrediten zeigen monatlich, wie viele Zahlungen ausfallen, kaum jemand schaut dort hin. Kredite, die Banken selbst halten, veröffentlichen nur die eigene Zahl der Bank, und die erzählt oft eine deutlich freundlichere Geschichte. (aus der Videobeschreibung)",
+          "source": "CasuallyFinance",
+          "url": "https://www.youtube.com/watch?v=A6xDY5swgac"
+        },
+        {
+          "title": "So löscht man gespeicherte ChatGPT-Daten vollständig",
+          "summary": "Über Einstellungen und Datenkontrollen lassen sich alle ChatGPT-Chats dauerhaft löschen, OpenAI entfernt sie laut Video innerhalb von rund 30 Tagen endgültig. Wer nur Chats verbergen will, kann sie stattdessen archivieren, zusätzlich lässt sich das Training mit eigenen Daten abschalten. Gespeicherte Erinnerungen müssen separat im Personalisierungsbereich gelöscht werden. (aus der Videobeschreibung)",
+          "source": "RoboNuggets",
+          "url": "https://www.youtube.com/watch?v=dVDVV5Em_kM"
+        }
+      ]
+    },
+    {
+      "id": "berlin",
+      "title": "Berlin",
+      "items": [
+        {
+          "title": "Koalitionsverhandlungen für Rot-Grün-Rot in der heißen Phase",
+          "summary": "In Berlin verhandeln die Spitzen von Linken, Grünen und SPD weiter über eine neue Landesregierung. Die drei Parteien wollen in den kommenden Tagen über den Stand der Gespräche berichten.",
+          "source": "Tagesspiegel Berlin",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-regierungsbildung-in-berlin-spitzen-von-rot-grun-rot-verhandeln-weiter-16354616.html"
+        },
+        {
+          "title": "Berlin bei ausländischen Forschern weiter sehr beliebt",
+          "summary": "Internationale Stipendiaten der Humboldt-Stiftung wählen ihren Forschungsstandort in Deutschland selbst aus. Im aktuellen Ranking der Stiftung liegen Berlin und München bei ausländischen Wissenschaftlern vorn.",
+          "source": "Tagesspiegel Berlin",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-wissenschaft-auslandische-forscher-zieht-es-nach-berlin-und-munchen-16354633.html"
+        },
+        {
+          "title": "24 Gefährder tragen in Berlin elektronische Fußfessel",
+          "summary": "Knapp ein Jahr nach Inkrafttreten des Berliner Polizeigesetzes ist für 24 Gefährder präventiv eine elektronische Fußfessel angeordnet worden. Meist ging es dabei um die Sorge vor häuslicher Gewalt.",
+          "source": "rbb24",
+          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/elektronische-fussfessel-berlin-gefaehrder-polizei.html"
+        },
+        {
+          "title": "Ticketverkauf für Pergamonmuseum gestartet",
+          "summary": "Nach jahrelanger Sanierung sollen erste Teile des Pergamonmuseums im Juni 2027 wieder öffnen, darunter der namensgebende Altar. Tickets dafür können Besucher schon jetzt kaufen.",
+          "source": "rbb24",
+          "url": "https://www.rbb24.de/kultur/beitrag/2026/11/berlin-pergamonmuseum-ticketverkauf.html"
+        }
+      ]
+    },
+    {
+      "id": "germany",
+      "title": "Deutschland",
+      "items": [
+        {
+          "title": "Bundesregierung einigt sich offenbar auf Spritpreisdeckel",
+          "summary": "Union und SPD haben sich laut mehreren Medienberichten auf einen Spritpreisdeckel verständigt, der die hohen Benzinpreise dämpfen soll. Details zur Ausgestaltung wurden am Abend noch nicht genannt.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundeskabinett-spritpreisdeckel-102.html"
+        },
+        {
+          "title": "Ford beendet nach fast 100 Jahren Autoproduktion in Köln",
+          "summary": "Der US-Autobauer stellt seine Fahrzeugproduktion 2028 am Standort Köln ein, rund 2.300 Jobs sind betroffen. Ford begründet den Schritt mit anhaltenden Verlusten, die NRW-Landesregierung spricht von einer bitteren Entscheidung.",
+          "source": "tagesschau Wirtschaft",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-einstellung-produktion-koeln-100.html"
+        },
+        {
+          "title": "Koalition offenbar einig bei abschlagsfreier Frührente",
+          "summary": "Die Koalition will die abschlagsfreie Frührente nach 45 Beitragsjahren erhalten. Ab 2047 sollen langjährig Versicherte dafür aber nur noch ein Jahr früher in Rente gehen können als bisher.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-rente-mit-63-einigung-100.html"
+        },
+        {
+          "title": "Innenminister planen Arbeitsgruppe zu AfD-Prüfverfahren",
+          "summary": "Bei der dreitägigen Innenministerkonferenz in Hamburg spricht sich der Vorsitzende Grote für eine Arbeitsgruppe zur Prüfung eines möglichen AfD-Verbotsverfahrens aus.",
+          "source": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/innenministerkonferenz-vorsitzender-grote-fuer-arbeitsgruppe-zu-afd-pruefungsverfahren-102.html"
+        },
+        {
+          "title": "SPD legt Grundsatzpapier mit 111 Thesen vor",
+          "summary": "Vor ihrem neuen Grundsatzprogramm, das Ende 2027 beschlossen werden soll, hat die SPD ein Papier mit 111 Thesen vorgelegt. Es soll eine Debatte über den künftigen Kurs der Partei anstoßen.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/spd-111-thesen-100.html"
+        }
+      ]
+    },
+    {
+      "id": "europe",
+      "title": "Europa",
+      "items": [
+        {
+          "title": "Nato-Staaten streiten über Sicherheitsgarantien für die Ukraine",
+          "summary": "Nato-Generalsekretär Rutte fordert in Brüssel mehr Geld von zögernden Mitgliedstaaten für Patriot-Systeme. Die USA werben zugleich für ein abgeschwächtes Sicherheitsversprechen an Kiew, über dessen Ausgestaltung die Verbündeten noch uneinig sind.",
+          "source": "Berliner Zeitung",
+          "url": "https://www.berliner-zeitung.de/article/nato-beraet-ueber-ukraine-hilfe-warum-der-buendnis-streit-um-patriot-systeme-den-fuenften-kriegswinter-entscheidet-10657009"
+        },
+        {
+          "title": "Russland greift erneut ukrainische Brücken massiv an",
+          "summary": "Russland hat mehrere ukrainische Städte angegriffen, es gibt Tote und Verletzte. Die Hauptstadt Kiew war wegen gesperrter Brücken zeitweise geteilt, Krankenhäuser mussten auf Notbetrieb umstellen.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-kiew-108.html"
+        },
+        {
+          "title": "Menschenrechtsgericht: Russland beging Unrecht an verschleppten Kindern",
+          "summary": "Der Europäische Gerichtshof für Menschenrechte hat im Fall von zehn ukrainischen Kindern entschieden, dass Russland seit der Krim-Annexion 2014 Menschenrechtsverletzungen begangen hat. Tausende Kinder wurden seither nach Russland verschleppt.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/egmr-russland-verschleppung-kinder-ukraine-100.html"
+        },
+        {
+          "title": "EU-Kommission empfiehlt Zypern für den Schengenraum",
+          "summary": "Die EU-Kommission bescheinigt der geteilten Insel, alle Auflagen für einen Schengen-Beitritt erfüllt zu haben. Das letzte Wort darüber haben die Mitgliedstaaten.",
+          "source": "FAZ Politik",
+          "url": "https://www.faz.net/aktuell/politik/ausland/zypern-erfuellt-alle-auflagen-eu-kommission-empfiehlt-schengen-beitritt-201735290.html"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "Welt",
+      "items": [
+        {
+          "title": "Investorenlegende Warren Buffett ist tot",
+          "summary": "Der US-Investor und frühere Berkshire-Hathaway-Chef Warren Buffett ist im Alter von 96 Jahren gestorben. Er hinterlässt einen milliardenschweren Konzern, einen geregelten Nachfolger und ambitionierte Spendenpläne für seine Kinder.",
+          "source": "tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/amerika/warren-buffett-tot-100.html"
+        },
+        {
+          "title": "Nvidia-Chef Huang nach Kongressanhörung scharf kritisiert",
+          "summary": "Jensen Huang stellte sich knapp zwölf Stunden den Fragen des US-Kongresses zu möglicherweise nach China gelangten KI-Chips und seiner Affäre mit einer mutmaßlichen Spionin. Er bestreitet, sensible Informationen weitergegeben zu haben.",
+          "source": "DW",
+          "url": "https://www.dw.com/en/nvidia-ceo-jensen-huang-grilled-by-us-lawmakers-over-china-links/a-80112862?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "title": "Mehr als 220 Tote bei Bootsunglück vor Mauretanien",
+          "summary": "Nach offiziellen Angaben sind mindestens 220 Migranten gestorben, als ihr Boot vor der Küste Mauretaniens kenterte. Es ist das jüngste Unglück auf der zunehmend genutzten Westafrika-Route zu den Kanarischen Inseln.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Kim Jong Un zu Staatsbesuch in Peking empfangen",
+          "summary": "Xi Jinping empfing Kim Jong Un mit militärischen Ehren zu dessen erstem offiziellen Staatsbesuch in China. Für Nordkorea ist das Treffen ein diplomatischer Erfolg.",
+          "source": "tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/asien/kim-jong-un-xi-100.html"
+        },
+        {
+          "title": "UN-Bericht wirft Israel und Hisbollah Kriegsverbrechen im Libanon vor",
+          "summary": "Ein Bericht der Vereinten Nationen wirft beiden Konfliktparteien im Libanon-Krieg Kriegsverbrechen vor, darunter Massenvertreibungen und Drohnenangriffe auf Zivilisten. Israel weist den Bericht als einseitig zurück.",
+          "source": "tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/asien/un-israel-libanon-kriegsverbrechen-100.html"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Märkte & Makro",
+      "items": [
+        {
+          "title": "Inflation im Euroraum sinkt im November auf 3,7 Prozent",
+          "summary": "Die Teuerung in der Eurozone ist gesunken, bleibt wegen sehr unterschiedlicher Entwicklungen in den Mitgliedstaaten aber hoch. Das dürfte die EZB im Dezember trotzdem kaum von einem geplanten Zinsschritt abhalten.",
+          "source": "tagesschau Wirtschaft",
+          "url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html"
+        },
+        {
+          "title": "Peking greift nach monatelangem Kursverfall in Aktienmarkt ein",
+          "summary": "Chinas Börsenkurse fallen seit fünf Monaten, nun hat die Führung in Peking mit einer ungewöhnlichen Anordnung in den Markt eingegriffen. Weitere Eingriffe könnten folgen.",
+          "source": "tagesschau Wirtschaft",
+          "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-china-eingriffe-100.html"
+        },
+        {
+          "title": "BlackRock wird nach Tech-Ausverkauf wieder bullish bei US-Aktien",
+          "summary": "Die weltgrößte Fondsgesellschaft hatte ihre Einschätzung im Oktober noch herabgestuft, sieht nun aber eine breitere Nutzung von KI als Treiber für steigende Aktienkurse.",
+          "source": "FT Markets",
+          "url": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1"
+        },
+        {
+          "title": "US-Anleiherenditen steigen auf Zweiwochenhoch",
+          "summary": "Neue Wirtschaftsdaten ließen die Rendite zweijähriger US-Staatsanleihen um 0,11 Prozentpunkte steigen, der Kurs der Papiere fiel entsprechend.",
+          "source": "FT Markets",
+          "url": "https://www.ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "id": "ecom",
+      "title": "E-Com, Deals & M&A",
+      "items": [
+        {
+          "title": "Cyber Monday in den USA mit Umsatzplus von 9,5 Prozent",
+          "summary": "Der Umsatz des Online-Shoppingtags stieg in den USA im Jahresvergleich auf 15,6 Milliarden Dollar. Besonders gefragt waren Elektronikartikel, zudem griffen mehr Käufer auf KI-Tools bei der Produktsuche zurück.",
+          "source": "Retail Dive",
+          "url": "https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/"
+        },
+        {
+          "title": "DTC-Badebekleidungsmarke Summersalt stellt Betrieb ein",
+          "summary": "Die Marke hatte den Betrieb nach einem Streit mit einem Private-Credit-Investor bereits ausgesetzt. Einige Kunden erhalten ihre offenen Bestellungen laut Unternehmen womöglich nicht mehr.",
+          "source": "Retail Dive",
+          "url": "https://www.retaildive.com/news/dtc-swimwear-brand-summersalt-shuts-down/875998/"
+        },
+        {
+          "title": "Authentic Brands Group übernimmt Markenrechte von O'Neill",
+          "summary": "Die La Jolla Group lizenziert die Surf- und Beachwear-Marke O'Neill für Kernkategorien in den USA noch bis 2027 weiter, ab 2028 übernimmt Ethos Brands die Lizenz.",
+          "source": "Retail Dive",
+          "url": "https://www.retaildive.com/news/authentic-brands-group-acquires-oneill-ip/875957/"
+        },
+        {
+          "title": "Deutsches Climate-Tech Reonic sammelt 40 Millionen Euro ein",
+          "summary": "Das Unternehmen erhält die Series B von Lazard, Elaia Capital und Acton Capital, um den Ausbau von KI-gestützter Grünstromtechnik zu beschleunigen.",
+          "source": "Sifted",
+          "url": "https://sifted.eu/articles/exclusive-reonic-raises-40-million-in-series-b-backed-by-lazard-elaia-capital-and-acton-capital/"
+        },
+        {
+          "title": "Startup-Ticker: Waku Robotics insolvent, Philip Morris schließt NLND",
+          "summary": "Der deutsche Robotik-Anbieter Waku Robotics hat Insolvenz angemeldet, Philip Morris stellt zudem seine Marke NLND ein. JobRad-Gründer Ulrich Prediger startet derweil mit Veluto ein neues Unternehmen.",
+          "source": "deutsche-startups.de",
+          "url": "https://www.deutsche-startups.de/2026/12/01/venture-capital-veluto-ulrich-prediger-waku-robotics-philip-morris-nlnd/"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "Supplements & Beauty",
+      "items": [
+        {
+          "title": "Belgien erwägt strengere Regeln für Gesundheitsaussagen bei Supplements",
+          "summary": "Die belgische Behörde FAMHP benennt in einer Leitlinie problematische therapeutische Aussagen zu Verdauung, Immunsystem, Energie und Schlaf. Solche Formulierungen könnten Supplements als Arzneimittel einstufen, Hersteller sollen ihre Kennzeichnung prüfen.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/01/belgium-outlines-prohibited-health-claims-for-food-supplements/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "Niagen-Klage gegen FDA-Kehrtwende bei NMN zugelassen",
+          "summary": "Ein Bundesrichter lässt die Klage von Niagen Bioscience gegen die FDA-Entscheidung zu NMN zu. Der Streit könnte weitreichende Folgen für die Auslegung des US-Nahrungsergänzungsmittelgesetzes DSHEA haben.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/01/niagen-lawsuit-challenges-fdas-reversal-on-nmn-with-broader-dshea-implications/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "Gummi-Vitamine setzen zunehmend auf Drittanbieter-Tests",
+          "summary": "Das Gummiformat ist binnen fünf Jahren zum Standard im Supplement-Regal geworden. Kunden verlangen zunehmend unabhängige Tests, ein griechischer Auftragshersteller baut seine Kapazität deshalb verzehnfacht aus.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/01/every-client-wants-third-party-testing-gummy-brands-put-trust-center-stage/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "Investorin sieht Beauty-Branche vor neuem M&A-Zyklus",
+          "summary": "Norwest-Partnerin Sonya Brown verweist auf frühere Deals wie den Verkauf von PCA Skin an Colgate-Palmolive, der den Beteiligungswert mehr als versechsfachte, und erwartet nun eine neue Übernahmewelle im Beauty-Markt.",
+          "source": "Beauty Independent",
+          "url": "https://www.beautyindependent.com/norwest-sonya-brown-why-beauty-cycle-ma/"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI & Tech",
+      "items": [
+        {
+          "title": "EU-Verbot von KI-Deepfake-Tools für sexualisierte Inhalte in Kraft",
+          "summary": "In der EU sind seit heute KI-Systeme verboten, mit denen sich ohne Zustimmung gefälschte sexualisierte Bilder oder Videos von Menschen erstellen lassen.",
+          "source": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/eu-verbot-von-ki-systemen-fuer-sexualisierte-deepfakes-in-kraft-102.html"
+        },
+        {
+          "title": "Google will Suche zum persönlichen KI-Agenten ausbauen",
+          "summary": "Einem durchgesickerten Dokument zufolge plant Google, seine Suchmaschine zu einem Wissensagenten umzubauen, der die Interessen von Nutzern kennt und in ihrem Namen handeln kann.",
+          "source": "t3n",
+          "url": "https://t3n.de/news/google-unter-druck-die-suchmaschine-soll-offenbar-zum-persoenlichen-ki-agenten-werden-1776260/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+        },
+        {
+          "title": "Amazon stellt eigenes KI-Modell Ergo und neuen Chip vor",
+          "summary": "Auf der Hausmesse Re-Invent präsentierte Amazon mit Ergo 1.0 sein erstes offenes KI-Modell sowie den Chip Trainium3SR. Das Modell soll eine US-Alternative zu chinesischen Modellen wie Deepseek werden.",
+          "source": "t3n",
+          "url": "https://t3n.de/news/amazon-open-weights-modell-ergo-1776417/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+        },
+        {
+          "title": "Datenleck bei dm über Dienstleister für Produktbewertungen",
+          "summary": "Die Drogeriekette dm hat einen Cyberangriff bei einem externen Dienstleister eingeräumt. Die Angreifer erhielten dabei Zugriff auf Kundendaten.",
+          "source": "heise",
+          "url": "https://www.heise.de/news/Datenleck-bei-dm-Dienstleister-fuer-Produktbewertungen-11544556.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+        },
+        {
+          "title": "Anthropic findet theoretische Schwachstelle in Post-Quanten-Verschlüsselung",
+          "summary": "Anthropic hat eine mögliche Angriffsmethode auf die Post-Quanten-Verschlüsselung entdeckt, die IT-Systeme eigentlich gegen Quantencomputer absichern soll. Reale Folgen hat der Fund bisher nicht.",
+          "source": "heise",
+          "url": "https://www.heise.de/news/Anthropic-knackt-Post-Quanten-Verschluesselung-nur-auf-dem-Papier-11543704.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+        }
+      ]
+    }
+  ],
+  "topic": {
+    "field": "Berlin",
+    "title": "Der Hobrecht-Plan: Wie ein Bebauungsplan Berlin zur Mietskasernenstadt machte",
+    "body": "1862 legte der preußische Baubeamte James Hobrecht einen Bebauungsplan vor, der Berlins Wachstum für die nächsten Jahrzehnte prägte. Der Plan zeichnete vor allem breite Straßenraster und große Blöcke vor, überließ die Bebauung darin aber privaten Investoren, ohne Vorgaben zu Höhe, Dichte oder Hinterhöfen zu machen. Das Ergebnis waren die typischen Berliner Mietskasernen: mehrstöckige Wohnblocks mit mehreren Hinterhöfen, in denen oft hunderte Menschen auf engem Raum lebten, manche Höfe maßen nur wenige Meter im Quadrat. Besonders in Arbeiterviertel wie Wedding oder Friedrichshain entstanden so dichte, oft dunkle Wohnquartiere. Erst die Wohnungsreformen des frühen 20. Jahrhunderts begrenzten Hofgrößen und Geschosshöhen. Viele dieser Altbauten stehen bis heute und gehören zu den begehrtesten Wohnlagen Berlins, obwohl sie aus einem Plan stammen, der eigentlich möglichst viele Menschen auf möglichst wenig Fläche unterbringen sollte.",
+    "links": [
+      "https://de.wikipedia.org/wiki/Hobrecht-Plan",
+      "https://de.wikipedia.org/wiki/Mietskaserne"
+    ]
+  }
+}
