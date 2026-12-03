@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-03",
+  "headline": "Warren Buffett ist im Alter von 96 Jahren gestorben, die Finanzwelt würdigt das Orakel von Omaha.",
+  "telegram_bullets": [
+    "Warren Buffett stirbt mit 96 Jahren, Märkte und Politik würdigen sein Erbe.",
+    "Bundeskabinett bringt verschärften Spritpreisdeckel auf den Weg, Entlastung bleibt laut RWI minimal.",
+    "Russischer Drohnenangriff beschädigt deutsche Botschaft in Kiew, mindestens acht Tote.",
+    "Secret Sales übernimmt Berliner Streetwear-Händler DefShop und plant weitere Europa-Deals."
+  ],
+  "sections": [
+    {
+      "id": "youtube",
+      "title": "YouTube",
+      "items": [
+        {
+          "title": "Albert-KI Genius soll zeigen, wohin das Geld verschwindet",
+          "summary": "Das von der App Albert gesponserte Video wirbt für den KI-Finanzassistenten Genius, der verbundene Konten automatisch auswertet und zeigt, wohin das eigene Geld tatsächlich fließt. Anders als eine einmalig ausgefüllte Tabelle soll das daraus erstellte Budget nach Kategorien sortiert und laufend anpassbar sein. (aus der Videobeschreibung)",
+          "source": "CasuallyFinance",
+          "url": "https://www.youtube.com/watch?v=xjbddnvJ3E0"
+        },
+        {
+          "title": "Claude SEO: Kostenloses Add-on auditiert Websites automatisch",
+          "summary": "Das kostenlose Tool Claude SEO ist ein Add-on für Claude Code, das die eigene Website mit bis zu 17 KI-Agenten gleichzeitig prüft. Es bewertet Ladezeit, Inhalte und Sichtbarkeit bei Google sowie bei KI-Suchen wie ChatGPT und Perplexity und liefert nach 10 bis 15 Minuten eine priorisierte Fix-Liste, die sich auch als PDF für Kunden exportieren lässt. (aus der Videobeschreibung)",
+          "source": "RoboNuggets",
+          "url": "https://www.youtube.com/watch?v=a-OJvMuEqN8"
+        }
+      ]
+    },
+    {
+      "id": "berlin",
+      "title": "Berlin",
+      "items": [
+        {
+          "title": "BerlinTrend: Mehrheit der SPD-Anhänger bevorzugt Koalition mit CDU",
+          "summary": "Laut aktuellem BerlinTrend lehnt die Mehrheit der SPD-Wähler die verhandelte Koalition aus SPD, Grünen und Linken ab und favorisiert stattdessen ein Bündnis mit der CDU. Das erschwert die für Januar geplante Mitgliederbefragung zum Koalitionsvertrag.",
+          "source": "rbb24",
+          "url": "https://www.rbb24.de/politik/beitrag/2026/12/berlin-trend-umfrage-sonnstagsfrage-mehrheit-spd-cdu-regierung.html"
+        },
+        {
+          "title": "VBB-Apps gestört: Fahrkartenkauf nur eingeschränkt möglich",
+          "summary": "Mehrere Apps des Verkehrsverbunds Berlin-Brandenburg funktionieren derzeit nicht zuverlässig, auch Handytickets lassen sich nur eingeschränkt kaufen. Für dringende Fahrten empfiehlt der VBB Ausweichwege wie den Ticketkauf am Automaten.",
+          "source": "rbb24",
+          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-brandenburg-vbb-stoerung-handytickets-deutschlandticket.html"
+        },
+        {
+          "title": "Landesrechnungshof rügt Haushaltspolitik des Senats",
+          "summary": "Der Berliner Landesrechnungshof hat seinen knapp 350 Seiten starken Jahresbericht vorgelegt und übt darin deutliche Kritik an Ausgaben und Haushaltsführung von Senat und Behörden. Das Abgeordnetenhaus berät den Bericht in den kommenden Wochen.",
+          "source": "Tagesspiegel Berlin",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-abgeordnetenhaus-landesrechnungshof-legt-jahresbericht-vor-16359790.html"
+        },
+        {
+          "title": "Villa in Dahlem war Berlins teuerste Immobilie 2026",
+          "summary": "Eine Villa im Ortsteil Dahlem führt das Ranking der teuersten Berliner Immobilienverkäufe des Jahres an, ein Zeichen für den weiter robusten Luxusimmobilienmarkt trotz schwächelnder Gesamtlage.",
+          "source": "rbb24",
+          "url": "https://www.rbb24.de/wirtschaft/beitrag/2026/12/berlin-immobilie-dahlem-villa-ranking-preise.html"
+        }
+      ]
+    },
+    {
+      "id": "germany",
+      "title": "Deutschland",
+      "items": [
+        {
+          "title": "Kabinett bringt verschärften Spritpreisdeckel auf den Weg",
+          "summary": "Die Bundesregierung hat nach zähem Ringen eine nachgeschärfte Version des Spritpreisdeckels beschlossen, die nun auch Autobahntankstellen einbezieht und zum Jahreswechsel den Tankrabatt ersetzen soll. Berechnungen des Wirtschaftsforschungsinstituts RWI zeigen allerdings, dass die Entlastung an der Tankstelle wahrscheinlich nur minimal ausfällt.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/beschluss-spritpreisdeckel-100.html"
+        },
+        {
+          "title": "Kabinett billigt Gebäudetyp E für günstigeres Bauen",
+          "summary": "Mit dem neuen Gesetzentwurf zum Gebäudetyp E will das Bundeskabinett Bauen in Deutschland wieder rentabler und billiger machen. Vereinfachte Standards sollen dem knappen und teuren Wohnraum entgegenwirken.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/kabinett-gebaeudetyp-e-100.html"
+        },
+        {
+          "title": "Innenminister wollen leichtere Abschiebung obdachloser EU-Bürger",
+          "summary": "Die Innenminister der Länder fordern schärfere Regeln, um obdachlose EU-Bürger ohne festen Wohnsitz in Deutschland leichter abschieben zu können. Sozialverbände warnen, dass Betroffene dadurch benachteiligt werden könnten.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/innenministerkonferenz-abschiebung-auslaendischer-obdachloser-100.html"
+        },
+        {
+          "title": "Razzia gegen Geldwäsche-Netzwerk: AfD-Mitarbeiter unter Haftbefehlen",
+          "summary": "Bei einer Razzia gegen ein internationales Geldwäsche-Netzwerk durchsuchten Ermittler 310 Objekte in zwölf Ländern und stellten 1,6 Millionen Euro Bargeld sowie 36 Luxusuhren sicher. Unter den 23 Beschuldigten mit Haftbefehl ist auch ein Mitarbeiter einer AfD-Landtagsfraktion.",
+          "source": "Berliner Zeitung",
+          "url": "https://www.berliner-zeitung.de/article/razzia-gegen-geldwaesche-netzwerk-afd-fraktionsmitarbeiter-unter-23-haftbefehlen-10660979"
+        }
+      ]
+    },
+    {
+      "id": "europe",
+      "title": "Europa",
+      "items": [
+        {
+          "title": "Russische Angriffswelle trifft Kiew und Charkiw, über zehn Tote",
+          "summary": "Russland griff die Ukraine erneut schwer an, eine Drohne schlug nahe der deutschen Botschaft in Kiew ein, in Charkiw traf es einen Busbahnhof. Insgesamt starben mindestens 14 Menschen, Bundeskanzler Merz verurteilte die Angriffe.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html"
+        },
+        {
+          "title": "NATO-Außenminister uneins über Abschuss russischer Raketen",
+          "summary": "Die NATO-Außenminister sind sich einig, dass die Eskalationsgefahr durch Russland wächst, uneins aber darüber, ob russische Objekte im ukrainischen Luftraum mit NATO-Material abgeschossen werden sollten. Deutschland mahnt zur Zurückhaltung.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/nato-aussenministertreffen-106.html"
+        },
+        {
+          "title": "Eiseskälte lässt Zehntausende in Bulgarien ohne Heizung",
+          "summary": "Rund 22.500 Haushalte allein in Sofia haben derzeit weder Heizung noch Warmwasser, weil das marode Strom- und Fernwärmenetz bei eisigen Temperaturen und Schneechaos versagt.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/bulgarien-krise-strom-fernwaerme-100.html"
+        },
+        {
+          "title": "EU-Verbot für KI-Nudifier-Apps tritt in Kraft",
+          "summary": "Ab heute gilt in der EU ein Verbot für Nudifier-Apps, also KI-Anwendungen, die ohne Zustimmung Deepfake-Nacktbilder von Personen erzeugen. Das Gesetz soll Betroffene besser vor solchem Missbrauch schützen.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/ki-apps-verbot-100.html"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "Welt",
+      "items": [
+        {
+          "title": "Epstein-Aufarbeitung: Vergleich und neues Gesetz zur Aktenfreigabe",
+          "summary": "Ein US-Gericht billigte einen 35-Millionen-Dollar-Vergleich zwischen Epstein-Opfern und dem früheren Anwalt des verurteilten Sexualstraftäters, zugleich verabschiedete der Kongress ein Gesetz zur schnelleren Freigabe weiterer Epstein-Akten, das nun auf Trumps Unterschrift wartet.",
+          "source": "tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/amerika/epstein-opfer-104.html"
+        },
+        {
+          "title": "China testet laut Pentagon neue Waffe im Weltraum",
+          "summary": "Das US-Verteidigungsministerium meldet, China habe eine neue Weltraumwaffe erprobt, die die Sicherheit der USA bedrohen könnte, Präsident Trump sieht die USA im All trotzdem weiter führend.",
+          "source": "tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/amerika/usa-china-waffen-weltraum-100.html"
+        },
+        {
+          "title": "US Supreme Court verhandelt über Verbote von Sturmgewehren",
+          "summary": "Die neun Verfassungsrichter hören Argumente dazu, ob Verbote von Gewehren wie dem AR-15, das bei mehreren Massenschießereien eingesetzt wurde, verfassungsgemäß sind.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Sturmtief flutet Flüchtlingscamps im Gazastreifen",
+          "summary": "Heftige Unwetter haben Zelte überflutet und bereits beschädigte Gebäude im Gazastreifen weiter einsturzgefährdet, für die kommenden Tage ist weiterer Regen angekündigt.",
+          "source": "tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/asien/gaza-unwetter-ueberflutungen-fluechtlingslager-100.html"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Märkte & Makro",
+      "items": [
+        {
+          "title": "Starinvestor Warren Buffett stirbt im Alter von 96 Jahren",
+          "summary": "Das als Orakel von Omaha bekannte Investorenlegende ist gestorben. Mit Berkshire Hathaway und dem Prinzip des Value Investing prägte Buffett Generationen von Anlegern, Politik und Wirtschaft würdigen seinen Einfluss.",
+          "source": "tagesschau Wirtschaft",
+          "url": "https://www.tagesschau.de/wirtschaft/finanzen/buffett-nachruf-100.html"
+        },
+        {
+          "title": "DAX schließt im Plus, Luftfahrt-Aktie gewinnt über sechs Prozent",
+          "summary": "Der deutsche Leitindex konnte seine Gewinne zur Wochenmitte verteidigen und ausbauen, angeführt von einer Luftfahrtaktie mit einem Plus von mehr als sechs Prozent.",
+          "source": "Handelsblatt Finanzen",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-luftfahrt-aktie-fuehrt-leitindex-an/100274343.html"
+        },
+        {
+          "title": "Schweizer Inflation sinkt erneut vor Zinsentscheid",
+          "summary": "Günstigeres Benzin und billigere Auslandsreisen haben den Preisauftrieb in der Schweiz im November weiter gebremst. Am 10. Dezember entscheidet die Schweizerische Nationalbank über ihren weiteren Zinskurs.",
+          "source": "Handelsblatt Finanzen",
+          "url": "https://www.handelsblatt.com/finanzen/geldpolitik/konjunktur-schweizer-inflation-erneut-gesunken/100274366.html"
+        },
+        {
+          "title": "Deutsche Schulden belasten zunehmend andere Eurostaaten",
+          "summary": "Die Bundesregierung setzt auf neue Schulden, um die Wirtschaft anzukurbeln, doch diese Strategie könnte auch die übrigen Staaten im Währungsraum teuer zu stehen kommen.",
+          "source": "tagesschau Wirtschaft",
+          "url": "https://www.tagesschau.de/wirtschaft/konjunktur/staatsschulden-deutschland-europa-zinsen-100.html"
+        }
+      ]
+    },
+    {
+      "id": "ecom",
+      "title": "E-Com, Deals & M&A",
+      "items": [
+        {
+          "title": "Secret Sales übernimmt Berliner Streetwear-Händler DefShop",
+          "summary": "Die britische Secret Sales Group hat den 2006 in Berlin gegründeten Online-Streetwear-Händler DefShop übernommen und will ihn zu einem Marktplatz mit externen Markenpartnern ausbauen. Weitere europäische Übernahmen sind laut CEO Chris Griffin bereits in Planung.",
+          "source": "Ecommerce News Europe",
+          "url": "https://ecommercenews.eu/secret-sales-acquires-defshop-and-targets-further-european-deals/"
+        },
+        {
+          "title": "Cyber Monday bringt US-Onlinehandel Rekordumsatz von 15,6 Milliarden Dollar",
+          "summary": "Noch nie wurde in den USA an einem einzigen Tag online so viel Geld ausgegeben, vor allem Elektronik trieb den Umsatz, KI-gestützte Shopping-Tools brachten laut Berichten zusätzlich mehr Besucher in die Shops.",
+          "source": "Berliner Zeitung",
+          "url": "https://www.berliner-zeitung.de/article/cyber-monday-usa-onlinehandel-rekordumsatz-10660652"
+        },
+        {
+          "title": "Rekord-Black-Friday ändert nichts an NRF-Feiertagsprognose",
+          "summary": "Fast 220 Millionen Menschen haben in den USA zwischen Thanksgiving und Cyber Monday eingekauft, deutlich mehr als die 203 Millionen im Vorjahr und mehr als vom Handelsverband NRF erwartet.",
+          "source": "Retail Dive",
+          "url": "https://www.retaildive.com/news/nrf-holiday-retail-sales-forecast-record-black-friday-shopping/876006/"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "Supplements & Beauty",
+      "items": [
+        {
+          "title": "AG1 erwartet Verdopplung des Retail-Umsatzes",
+          "summary": "Die Wellness-Marke AG1 rechnet durch ihre Diversifizierungsstrategie mit einer nahezu doppelten Steigerung des Einzelhandelsumsatzes im Jahresvergleich, der Umsatz mit neuen Produkten soll sich sogar mehr als verdreifachen.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/02/ag1-expects-retail-revenue-to-double-as-diversification-strategy-pays-off/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "Longevity-Sektor gilt als eine der größten Investmentchancen des Jahrzehnts",
+          "summary": "Investoren sehen im Longevity-Markt, also Produkten für ein gesünderes langes Leben, eines der größten Investmentthemen der kommenden Jahre, getrieben von jüngeren Konsumenten.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/02/investors-call-for-bigger-ambitions-in-longevity-sector/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "UK-CBD-Markt nähert sich Europas Niedrigdosis-Linie an",
+          "summary": "Nach dem neuen UK-EU-Abkommen zu Sanitär- und Pflanzenschutzstandards dürfte sich der bislang eigenständige britische CBD-Markt stärker an die niedrigeren Dosisgrenzen in der EU annähern.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/02/uks-proudly-independent-cbd-sector-on-course-to-follow-europes-low-dose-lead/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "Dermapharm bringt französische Phytomarke Arko nach Deutschland",
+          "summary": "Vier Jahre nach der rund 450 Millionen Euro teuren Übernahme von Arkopharma bringt Dermapharm die auf patentierten Pflanzenextrakten basierende Marke Arko nun auch nach Deutschland.",
+          "source": "apotheke adhoc",
+          "url": "https://www.apotheke-adhoc.de/nachrichten/detail/markt/dermapharm-bringt-arko-nach-deutschland/"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI & Tech",
+      "items": [
+        {
+          "title": "OpenAI bringt KI-Agenten Dots nach Deutschland",
+          "summary": "Nach dem US-Start sind OpenAIs proaktive KI-Agenten Dots nun auch in Deutschland verfügbar, zunächst beschränkt auf Nutzer ab 18 Jahren mit ChatGPT-Plus- oder -Pro-Abo.",
+          "source": "t3n",
+          "url": "https://t3n.de/news/ki-agenten-openai-dots-deutschland-1776630/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+        },
+        {
+          "title": "Google launcht schnelleres Sprachmodell Gemini 4 Live",
+          "summary": "Google stellt mit Gemini 4 Live eine neue Version seines Sprach-KI-Modells vor, die laut Unternehmen dreimal schneller antwortet und per neuer Videofunktion auch einen Live-Kamera-Feed analysieren kann.",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+        },
+        {
+          "title": "Instagram verbannt unlabeled KI-Inhalte aus Empfehlungen",
+          "summary": "Meta weitet seine Kennzeichnungspflicht für KI-Inhalte auf fotorealistische Bilder aus und schließt unmarkierte, realistisch wirkende KI-Fakes künftig von Empfehlungen auf Instagram und Facebook aus.",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+        },
+        {
+          "title": "BSI warnt: 60 Prozent der deutschen Exchange-Server unsicher",
+          "summary": "Laut dem Bundesamt für Sicherheit in der Informationstechnik laufen 60 Prozent der selbst gehosteten Exchange-Server in Deutschland noch mit Versionen, die keine Sicherheitsupdates mehr erhalten.",
+          "source": "heise",
+          "url": "https://www.heise.de/news/BSI-60-Prozent-der-On-Premises-Exchange-Server-in-Deutschland-unsicher-11546209.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+        }
+      ]
+    }
+  ],
+  "topic": {
+    "field": "Finanzen & Märkte",
+    "title": "Die doppelte Buchführung: Wie ein venezianischer Mönch die Wirtschaft berechenbar machte",
+    "body": "1494 veröffentlichte der italienische Mathematiker und Franziskanermönch Luca Pacioli in Venedig sein Werk Summa de arithmetica, in dem er erstmals systematisch die doppelte Buchführung beschrieb. Das Prinzip war unter venezianischen Kaufleuten längst gebräuchlich, Pacioli fasste es aber erstmals verständlich zusammen und machte es damit europaweit verfügbar. Die Grundidee ist bis heute simpel und mächtig zugleich: Jede Geschäftstransaktion wird auf zwei Konten erfasst, einmal als Soll und einmal als Haben, sodass sich Vermögen und seine Herkunft jederzeit gegenseitig kontrollieren lassen. Vorher verließen sich Händler oft auf einfache, fehleranfällige Listen. Mit der doppelten Buchführung ließen sich Gewinne, Verluste und Kapitalflüsse erstmals verlässlich nachvollziehen, eine Voraussetzung für Kredite, Aktiengesellschaften und letztlich den modernen Kapitalismus. Noch heute arbeitet jede Buchhaltungssoftware, von SAP bis zum einfachen Kassenbuch eines Onlineshops, nach genau diesem jahrhundertealten Prinzip.",
+    "links": [
+      "https://de.wikipedia.org/wiki/Doppelte_Buchf%C3%BChrung",
+      "https://de.wikipedia.org/wiki/Luca_Pacioli"
+    ]
+  }
+}
