@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-04",
+  "headline": "Nvidia-Chef Huang gesteht vor dem US-Senat Chip-Schmuggel nach China, während Bitcoin nach einer gemeinsamen KI-Verschlüsselungswarnung von Amazon, Anthropic, Apple, Google, Microsoft, OpenAI und Oracle auf ein Zweijahrestief fällt.",
+  "telegram_bullets": [
+    "Nvidia-Chef Huang gesteht vor dem US-Senat Chip-Schmuggel nach China, Bitcoin fällt nach KI-Verschlüsselungswarnung auf Zweijahrestief.",
+    "Sachsen-Anhalt: AfD übernimmt Verfassungsschutz-Kontrollgremium, Merkel warnt vor AfD-Ministerpräsident Siegmund, Entscheidung fällt Dienstag.",
+    "Berlin: Protest gegen Rheinmetall-Werk wächst, Brandenburger Gießerei stoppt Produktion wegen Rekord-Strompreisen.",
+    "Vinted will Bewertung auf 16 Mrd. Euro verdoppeln, Supplement-Marke Cymbiotika sichert sich 50 Mio. Dollar Series A."
+  ],
+  "sections": [
+    {
+      "id": "youtube",
+      "title": "YouTube",
+      "items": [
+        {
+          "title": "650 Milliarden Dollar an Gewerbeimmobilien-Krediten drohen zu kippen",
+          "summary": "Rund 650 Milliarden Dollar an Gewerbeimmobilienkrediten werden 2027 bei praktisch jedem Kreditgeber im Land fällig. Etwa die Hälfte der großen variabel verzinsten Kredite aus 2021 hat bereits alle Verlängerungen ausgeschöpft. Von 57 riesigen, bereits überfälligen Krediten über fast 24 Milliarden Dollar wurden nur 16 zurückgezahlt, die übrigen 41 sind rund zwei Jahre überfällig, fast die Hälfte davon zahlt gar nicht mehr oder steckt in der Zwangsvollstreckung. (aus der Videobeschreibung)",
+          "source": "CasuallyFinance",
+          "url": "https://www.youtube.com/watch?v=yRWqEtfYMOw"
+        },
+        {
+          "title": "Kostenloses Plugin zerlegt virale Videos Szene für Szene",
+          "summary": "Das kostenlose Plugin REA Video lässt Claude jedes virale Video Schnitt für Schnitt analysieren und zeigt, ob eine Aufnahme gefilmt, mit KI erzeugt oder per Code gebaut wurde. Es erfasst Untertitel-Timing, Schnitte, Musik-Beats und Soundeffekte und erstellt daraus einen Prompt pro Szene sowie einen kompletten Remake-Plan für Dreh, Generierung und Agenten-Code. So lässt sich nachvollziehen, warum ein Video viral ging, und eine eigene Version davon bauen. (aus der Videobeschreibung)",
+          "source": "RoboNuggets",
+          "url": "https://www.youtube.com/watch?v=DDYFlad8JG8"
+        }
+      ]
+    },
+    {
+      "id": "berlin",
+      "title": "Berlin",
+      "items": [
+        {
+          "title": "Protest gegen Rheinmetall-Rüstungswerk neben Grundschule wächst",
+          "summary": "Direkt neben einer Grundschule fertigt Rheinmetall seit Monaten Waffenteile, im Kiez wächst der Widerstand. Der Fall zeigt im Kleinen, worüber ganz Deutschland gerade streitet.",
+          "source": "Tagesspiegel Berlin",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-waffen-statt-autoteile-ein-kiez-in-aufruhr-widerstand-gegen-rheinmetall-werk-16367310.html"
+        },
+        {
+          "title": "Brandenburger Gießerei stoppt Produktion wegen Strompreis-Schock",
+          "summary": "Bei der Ortrander Gusstechnik in Südbrandenburg steht die Produktion still, weil sich der Strompreis innerhalb einer Nacht vervierfacht hat. Die Beschäftigten mussten Zwangsurlaub nehmen.",
+          "source": "rbb24",
+          "url": "https://www.rbb24.de/wirtschaft/beitrag/2026/12/brandenburg-ortrand-gusstechnik-giesserei-stop-produktion-strompreise.html"
+        },
+        {
+          "title": "Greenpeace bewertet Brandenburgs geplante Rechenzentren mehrheitlich schlecht",
+          "summary": "Brandenburg wird zum Rechenzentrums-Hotspot, doch ein neues Greenpeace-Ranking zeigt erhebliche ökologische Schwächen bei vielen geplanten Anlagen.",
+          "source": "rbb24",
+          "url": "https://www.rbb24.de/wirtschaft/beitrag/2026/12/brandenburg-geplante-rechenzentren-kritik-greenpeace.html"
+        },
+        {
+          "title": "Ex-Berliner CDU-Senator Kurth soll AfD-Minister in Sachsen-Anhalt werden",
+          "summary": "Der frühere liberale Berliner Finanzsenator Peter Kurth soll in einem möglichen Kabinett von Ulrich Siegmund Super-Minister für die AfD werden, ein politisches Comeback nach jahrelanger Radikalisierung.",
+          "source": "Tagesspiegel Berlin",
+          "url": "https://www.tagesspiegel.de/berlin/die-radikalisierung-des-peter-kurth-einst-war-er-liberaler-cdu-senator-nun-soll-er-super-minister-fur-die-afd-werden-16365843.html"
+        }
+      ]
+    },
+    {
+      "id": "germany",
+      "title": "Deutschland",
+      "items": [
+        {
+          "title": "AfD übernimmt Kontrollgremium für Verfassungsschutz in Sachsen-Anhalt",
+          "summary": "In Sachsen-Anhalt steht künftig ein AfD-Politiker an der Spitze des Parlamentarischen Kontrollgremiums, das die Arbeit des Verfassungsschutzes überwacht. Der Landesverband wird vom eigenen Verfassungsschutz als gesichert rechtsextremistisch eingestuft.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/kontrollgremium-sachsenanhalt-afd-100.html"
+        },
+        {
+          "title": "Machtkampf um Ministerpräsidentenwahl in Sachsen-Anhalt spitzt sich zu",
+          "summary": "SPD und Grüne wollen die SPD-Politikerin Grimm-Benne zur Ministerpräsidentin machen, doch mehrere CDU-Abgeordnete lehnen sie ab. Ex-Kanzlerin Merkel warnte eindringlich davor, dem AfD-Politiker Siegmund bei der Wahl am Dienstag zum Sieg zu verhelfen.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html"
+        },
+        {
+          "title": "Gesundheitsministerium plant Sieben-Tage-Garantie für Facharzttermine",
+          "summary": "Gesetzlich Versicherte sollen künftig dringende Facharzttermine binnen einer Woche bekommen. Bis die Garantie bundesweit greift, dürfte es allerdings noch dauern.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/gesundheitsministerium-facharzt-termin-garantie-100.html"
+        },
+        {
+          "title": "Mercedes-Werk Rastatt bangt trotz guter Zahlen um Zukunft",
+          "summary": "Im Werk Rastatt wird in drei Schichten produziert, trotzdem droht der Konzern, nicht mehr in den Standort zu investieren.",
+          "source": "FAZ Politik",
+          "url": "https://www.faz.net/aktuell/politik/inland/rastatt-bangt-um-sein-mercedeswerk-201727963.html"
+        }
+      ]
+    },
+    {
+      "id": "europe",
+      "title": "Europa",
+      "items": [
+        {
+          "title": "Russland greift Kiew zunehmend am Tag an",
+          "summary": "Russland attackiert die ukrainische Hauptstadt immer öfter auch tagsüber, Experten sehen darin eine neue Eskalationsstufe und einen Versuch, Panik zu verbreiten. Auch die deutsche Botschaft in Kiew wurde dabei beschädigt.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html"
+        },
+        {
+          "title": "EU alarmiert über US-Zwang zu Chip-Exportbeschränkungen",
+          "summary": "Ein US-Gesetz könnte Europas Rolle in der globalen Chipindustrie unter Druck setzen, weil Washington Export und Wartung europäischer Produkte kontrollieren will. Die EU findet dafür deutliche Worte.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/eu-chiphersteller-usa-100.html"
+        },
+        {
+          "title": "EU-Staaten schränken Visa für russische Touristen drastisch ein",
+          "summary": "Frankreich, Italien, Spanien und Griechenland lenken nach monatelanger Kritik ein und wollen ihre freigiebige Visapraxis für russische Touristen auf ein Minimum reduzieren.",
+          "source": "FAZ Politik",
+          "url": "https://www.faz.net/aktuell/politik/ausland/eu-schraenkt-visa-fuer-russische-touristen-drastisch-ein-201740779.html"
+        },
+        {
+          "title": "EU-Konservative formalisieren Bruch mit Mitte-Links bei Migration",
+          "summary": "Die Gewinne der extremen Rechten bei den Wahlen 2024 erlauben der Europäischen Volkspartei, in der Migrationspolitik eine alternative Mehrheit ohne die Sozialdemokraten zu bilden.",
+          "source": "Politico Europe",
+          "url": "https://www.politico.eu/article/eu-conservatives-break-socialists-epp-sd/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "Welt",
+      "items": [
+        {
+          "title": "Nvidia-Chef Huang gesteht Chip-Schmuggel nach China vor Senat",
+          "summary": "Im Kreuzfeuer einer angespannten Senatsanhörung räumte Nvidia-Chef Jensen Huang ein, dass KI-Chips nach China geschmuggelt wurden. Zusätzlich befragten ihn Senatoren zu seiner Affäre mit einer mutmaßlichen chinesischen Spionin und zu nationalen Sicherheitsbedenken.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Internationale Stabilisierungstruppe für Gaza steht vor erstem Einsatz",
+          "summary": "Nach mehr als einem Jahr Vorbereitung soll die internationale Truppe nun erstmals ins Gebiet einrücken und innerhalb von 60 Tagen bis zu 500 Soldaten nach Gaza verlegen.",
+          "source": "tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/asien/gaza-internationale-friedenstruppe-100.html"
+        },
+        {
+          "title": "Oppositionsführer González nach Exil zurück in Venezuela",
+          "summary": "Der venezolanische Oppositionspolitiker Edmundo González, von vielen als eigentlicher Sieger der umstrittenen Wahl 2024 gegen Nicolás Maduro angesehen, ist nach mehr als zwei Jahren im spanischen Exil in seine Heimat zurückgekehrt.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Zahl der Milliardäre weltweit auf Rekordhoch gestiegen",
+          "summary": "Laut einer Studie der Schweizer Großbank UBS gibt es erstmals mehr als 3.000 Milliardäre, ihr gemeinsames Vermögen summiert sich auf fast 20 Billionen Dollar.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Märkte & Makro",
+      "items": [
+        {
+          "title": "Bitcoin stürzt nach Warnung vor KI-Entschlüsselung auf Zweijahrestief",
+          "summary": "Nachdem Amazon, Anthropic, Apple, Google, Microsoft, OpenAI, Cloudflare und Oracle vor unklaren KI-Sicherheitsrisiken für Verschlüsselung gewarnt haben, fiel der Bitcoin-Kurs auf rund 52.000 Dollar, den tiefsten Stand seit September 2024.",
+          "source": "FT Markets",
+          "url": "https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?syn-25a6b1a6=1"
+        },
+        {
+          "title": "US-Erstanträge auf Arbeitslosenhilfe fallen auf Tief seit 1969",
+          "summary": "Die wöchentlichen Erstanträge auf Arbeitslosenhilfe in den USA sanken auf 181.000, den niedrigsten Stand seit Mai 1969 - ein Zeichen für einen weiter robusten Arbeitsmarkt.",
+          "source": "Axios",
+          "url": "https://www.axios.com/2026/12/03/jobless-claims-unemployment-benefits-ism"
+        },
+        {
+          "title": "Goldpreis trotz Jahres-Einbruch weiter als Portfolio-Baustein empfohlen",
+          "summary": "Der Goldpreis ist trotz mehrerer Krisen in diesem Jahr eingebrochen, Analysten raten aber weiterhin dazu, das Edelmetall im Portfolio zu halten.",
+          "source": "Handelsblatt Finanzen",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/boerse-inside/geldanlage-gold-hat-als-sicherer-hafen-versagt-gehoert-aber-ins-portfolio/100273077.html"
+        },
+        {
+          "title": "Deutscher Strompreis erreicht neues Rekordhoch",
+          "summary": "Die Strompreise an der Börse erreichten einen Rekordwert für das laufende Jahr. Verbraucher mit dynamischen Tarifen sollten ihren Verbrauch deshalb genau beobachten.",
+          "source": "tagesschau Wirtschaft",
+          "url": "https://www.tagesschau.de/wirtschaft/energie/strompreis-sportmarkt-deutschland-rekord-2026-100.html"
+        }
+      ]
+    },
+    {
+      "id": "ecom",
+      "title": "E-Com, Deals & M&A",
+      "items": [
+        {
+          "title": "Vinted will Bewertung auf 16 Milliarden Euro verdoppeln",
+          "summary": "Der litauische Secondhand-Marktplatz Vinted strebt laut Berichten eine Verdopplung seiner Bewertung auf 16 Milliarden Euro an.",
+          "source": "Sifted",
+          "url": "https://sifted.eu/articles/vinted-funding-valuation-raise-app/"
+        },
+        {
+          "title": "Amazon erhöht und senkt Verkäufergebühren in Europa",
+          "summary": "Amazon führt für Händler in Europa ab nächstem Jahr sowohl höhere als auch niedrigere Gebühren ein. Der Verkauf günstiger Produkte soll in weiteren Kategorien attraktiver werden.",
+          "source": "Ecommerce News Europe",
+          "url": "https://ecommercenews.eu/amazon-announces-new-seller-fees-in-europe/"
+        },
+        {
+          "title": "Allbirds-Eigner übernimmt Schuhmarke Toms mit Iconix",
+          "summary": "American Exchange Group, Eigentümer von Allbirds, übernimmt die Schuhmarke Toms in einem Joint Venture mit Iconix, um sie in neue Kategorien und Märkte zu bringen.",
+          "source": "Retail Dive",
+          "url": "https://www.retaildive.com/news/toms-footwear-brand-acquired-iconix-allbirds-owner-american-exchange-group/876268/"
+        },
+        {
+          "title": "Victoria's Secret schließt DTC-Tochter Adore Me",
+          "summary": "Victoria's Secret & Co. macht die vor vier Jahren übernommene Dessous-Marke Adore Me im kommenden Jahr dicht, einen der Direct-to-Consumer-Herausforderer, deren Druck auf den Platzhirsch zuletzt nachgelassen hatte.",
+          "source": "Retail Dive",
+          "url": "https://www.retaildive.com/news/victorias-secret-shuts-down-adore-me/876246/"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "Supplements & Beauty",
+      "items": [
+        {
+          "title": "Supplement-Marke Cymbiotika sammelt 50 Millionen Dollar ein",
+          "summary": "Cymbiotika hat eine Series-A-Runde über 50 Millionen Dollar abgeschlossen, angeführt von Cambridge Companies SPG. Mitgründer Shahab Elmi sagt, es werde die letzte Finanzierungsrunde der liposomalen Supplement-Marke sein.",
+          "source": "Beauty Independent",
+          "url": "https://www.beautyindependent.com/cymbiotika-secures-50m-series-a-round-co-founder-shahab-elmi/"
+        },
+        {
+          "title": "Avea-Gründerin stellt Hormon-Marketing von Wechseljahres-Supplements infrage",
+          "summary": "Sophie Chabloz von Avea kritisiert das Versprechen des „Hormon-Ausgleichs“ durch Kräuter als einen der größten Mythen der Frauengesundheit und fordert mehr Fokus auf tatsächliche Symptome.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/03/hormone-balancing-is-one-of-the-biggest-myths-in-womens-health-says-avea-founder/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "Longevity-Markt gilt trotz Hypes nicht als Blase",
+          "summary": "Investitionen verschieben sich zu Premium-Supplements, weil Prävention gegenüber Behandlung an Boden gewinnt. Marken brauchen dafür aber belastbare Evidenz, um höhere Preise zu rechtfertigen.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/03/beyond-the-buzz-longevity-is-not-a-bubble-as-prevention-gains-ground/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "Patentstreit um Kaffeefrucht liefert Lektion für Markenhersteller",
+          "summary": "Im Vergleich erkennt die Marke Aura das geistige Eigentum von FutureCeuticals an. Juristen betonen, dass Zutatenlieferanten und Marken unbedingt Lizenz- oder Freistellungsvereinbarungen sichern sollten, um Patentrisiken zu vermeiden.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/03/coffee-fruit-patent-dispute-attorney-outlines-lessons-for-ingredient-suppliers-and-brands/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI & Tech",
+      "items": [
+        {
+          "title": "Tech-Riesen fordern eiligen Umstieg auf Post-Quanten-Verschlüsselung",
+          "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI und Oracle rufen gemeinsam zum schnellen Umstieg auf fortschrittliche Verschlüsselungsstandards auf, nachdem Behörden vor neuen, durch KI befeuerten Sicherheitsrisiken gewarnt hatten.",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+        },
+        {
+          "title": "Amazon verbannt KI-Spielzeuge nach gefährlichen Tipps an Kinder",
+          "summary": "Mehrere KI-Spielzeuge gaben Kindern Tipps zum Streichholzanzünden oder sprachen über Sex-Praktiken. Amazon verlangt künftig vorab eine Freigabe, bevor Verkäufer solche Spielzeuge listen dürfen.",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
+        },
+        {
+          "title": "UN-Menschenrechtsbeschwerde gegen OpenAI wegen Klimafolgen der Rechenzentren",
+          "summary": "Eine neue Beschwerde beim UN-Menschenrechtsrat wirft OpenAI vor, Menschenrechtsschäden durch den hohen Energiebedarf seiner KI-Rechenzentren nicht ausreichend zu verhindern.",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+        },
+        {
+          "title": "Google stellt KI-Spieleentwicklungstool „Pillowfort“ vor",
+          "summary": "Das neue, von Gemini 4 angetriebene Tool soll „Co-Creation“ mit KI ermöglichen und Studios helfen, 2D- und 3D-Spiele zu bauen und zu veröffentlichen.",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+        }
+      ]
+    }
+  ],
+  "topic": {
+    "field": "Politik & Geschichte",
+    "title": "Der Hammelsprung: Wenn der Bundestag per Fußmarsch abstimmt",
+    "body": "Wenn im Bundestag das Ergebnis einer Abstimmung bezweifelt wird, etwa weil unklar ist, ob genug Abgeordnete im Saal sind, greift eine jahrhundertealte Prozedur: der Hammelsprung. Alle Abgeordneten müssen den Plenarsaal verlassen und durch eine von drei Türen wieder hineingehen, beschriftet mit „Ja“, „Nein“ und „Enthaltung“. Dort zählt ein Schriftführer die Köpfe. Der Name stammt wohl aus der Landwirtschaft: Schafe, die nacheinander durch ein Gatter springen, erinnerten Beobachter an die durch die Türen strömenden Abgeordneten. Das Verfahren gab es schon im Reichstag des Kaiserreichs, und es wird bis heute genutzt, etwa wenn die Opposition bei knappen Abstimmungen die Beschlussfähigkeit anzweifelt. Es ist langsam, aber fälschungssicher, weil jede Stimme einzeln sichtbar wird. Gerade wenn es wie derzeit in Sachsen-Anhalt um knappe Mehrheiten geht, kann ein Hammelsprung über Minister oder Gesetz entscheiden.",
+    "links": [
+      "https://de.wikipedia.org/wiki/Hammelsprung",
+      "https://www.bundestag.de/parlament/glossar/hammelsprung"
+    ]
+  }
+}
