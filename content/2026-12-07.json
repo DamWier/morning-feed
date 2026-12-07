@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-07",
+  "headline": "OpenAI und Anthropic decken Schwächen in der Internet-Verschlüsselung auf und lösen eine kurze Bitcoin-Panik aus, während Mercedes-Benz alle deutschen Werke rettet.",
+  "telegram_bullets": [
+    "OpenAI und Anthropic melden Schwächen in der Internet-Verschlüsselung, Bitcoin crasht kurz unter 41.000 $, erholt sich aber schon wieder.",
+    "Mercedes-Benz erhält alle deutschen Werke, investiert 7 Mrd. €, dafür arbeiten die Beschäftigten länger ohne Lohnausgleich.",
+    "Sachsen-Anhalt: CDU schickt Zieschang gegen AfD-Mann Siegmund ins Rennen um das Ministerpräsidentenamt.",
+    "Israel: Ex-General Eisenkot meldet gebildete Koalition gegen Netanjahu, Vertrauensvotum diese Woche."
+  ],
+  "sections": [
+    {
+      "id": "youtube",
+      "title": "YouTube",
+      "items": [
+        {
+          "title": "They're Sacrificing Everything for the AI Bubble",
+          "summary": "The video argues the AI buildout, meant to lower prices, is instead pushing inflation toward nearly double the Fed's target. A rate hike is the Fed's usual tool, but it barely touches the handful of tech giants spending roughly $2 billion a day on AI this year. Higher rates instead land on everyone else who needs credit. (aus der Videobeschreibung)",
+          "source": "CasuallyFinance",
+          "url": "https://www.youtube.com/watch?v=03PcE1IwK9w"
+        },
+        {
+          "title": "Anthropic Is Paying $2,200 Per Second Just For Computing Power",
+          "summary": "Anthropic is reportedly paying about $2,200 every second for computing power, just for next year. Roughly $450 billion in commitments come due before the end of 2030, averaging over $100 billion a year, with the schedule running to 2045 for a total near $900 billion. The video notes Anthropic is only five years old yet owes payments stretching nearly two more decades. (aus der Videobeschreibung)",
+          "source": "CasuallyFinance",
+          "url": "https://www.youtube.com/watch?v=ypSjFuI7MKs"
+        },
+        {
+          "title": "Fraud Losses Hit a Record $16 Billion",
+          "summary": "Citing the FTC, the video reports Americans lost a record $16 billion to fraud in 2025. The most commonly reported scam type was impersonation: fraudsters posing as banks, businesses or government agencies via text, phone, email or social media. (aus der Videobeschreibung)",
+          "source": "CasuallyFinance",
+          "url": "https://www.youtube.com/watch?v=nvxH-avN_Hc"
+        },
+        {
+          "title": "Stop paying hundreds of dollars for AI API keys",
+          "summary": "This sponsored short promotes a third-party provider (apinex.bond) claiming cheaper, bundled access to AI models, including open models like DeepSeek and Kimi, for use with tools such as Claude Code or Codex. It is an ad for a reseller service, not an official offer from Anthropic or OpenAI, worth treating with caution. (aus der Videobeschreibung)",
+          "source": "RoboNuggets",
+          "url": "https://www.youtube.com/watch?v=XLQqi-a0j0c"
+        },
+        {
+          "title": "The NEW Claude Apps is Unreal for Custom Software",
+          "summary": "The video walks through Anthropic's Claude Apps feature as a way to build custom software quickly, promising mastery in 13 minutes. It also links to the creator's own paid community and affiliate tools for AI-assisted content and automation. (aus der Videobeschreibung)",
+          "source": "RoboNuggets",
+          "url": "https://www.youtube.com/watch?v=at053oNEsgc"
+        }
+      ]
+    },
+    {
+      "id": "berlin",
+      "title": "Berlin",
+      "items": [
+        {
+          "title": "Brandenburg digitalisiert Behördengänge",
+          "summary": "Brandenburg will 2027 Behördengänge wie Ummeldung, Führerschein oder Wohngeld flächendeckend online ermöglichen. Bund und Land wollen das Vorhaben gemeinsam voranbringen.",
+          "source": "Tagesspiegel Berlin",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-digitalisierung-der-verwaltung-brandenburg-will-online-dienste-fur-alle-burger-ermoglichen-16375164.html"
+        },
+        {
+          "title": "Linke klingelt bei Vonovia-Mietern",
+          "summary": "Linken-Parteichef Luigi Pantisano informierte in Charlottenburg persönlich Vonovia-Mieter über ihre Rechte und bereitet eine Sammelklage gegen Heizkostenabrechnungen vor.",
+          "source": "Tagesspiegel Berlin",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-parteichef-luigi-pantisano-informiert-vonovia-mieter-in-berlin-personlich-16374744.html"
+        },
+        {
+          "title": "Drei Schwerverletzte nach Verfolgungsjagd in Kreuzberg",
+          "summary": "Nach einer Polizei-Verfolgungsjagd prallte ein Auto an der Oberbaumbrücke gegen einen Brückenpfeiler. Drei Insassen wurden lebensgefährlich verletzt und ins Krankenhaus gebracht.",
+          "source": "rbb24",
+          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-kreuzberg-oberbaumbruecke-unfall-verletzte.html"
+        },
+        {
+          "title": "BGH prüft Urteil zu Stasi-Mord von 1974",
+          "summary": "Rund 52 Jahre nach der Erschießung eines Mannes am Grenzübergang Bahnhof Friedrichstraße wehrt sich der verurteilte Ex-Stasi-Mitarbeiter gegen sein Urteil. Der Bundesgerichtshof prüft nun den Fall.",
+          "source": "Tagesspiegel Berlin",
+          "url": "https://www.tagesspiegel.de/politik/dpa-ddr-unrecht-rund-52-jahre-nach-stasi-mord-bgh-uberpruft-urteil-16375150.html"
+        }
+      ]
+    },
+    {
+      "id": "germany",
+      "title": "Deutschland",
+      "items": [
+        {
+          "title": "CDU schickt Zieschang gegen AfD-Mann Siegmund",
+          "summary": "Die CDU stellt Innenministerin Tamara Zieschang als Kandidatin für die Ministerpräsidentenwahl in Sachsen-Anhalt auf. Die Parteispitze warnt die eigenen Abgeordneten eindringlich vor Überläufern zum AfD-Kandidaten Siegmund.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/cdu-kandidatin-100.html"
+        },
+        {
+          "title": "Mercedes-Benz erhält alle deutschen Werke",
+          "summary": "Nach wochenlangem Streit einigten sich Mercedes-Benz und die Arbeitnehmervertretung: Die Werke bleiben erhalten, das Unternehmen investiert 7 Milliarden Euro, dafür arbeiten die Beschäftigten länger ohne Lohnausgleich.",
+          "source": "tagesschau Wirtschaft",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html"
+        },
+        {
+          "title": "Energiepaket der Koalition verzögert sich",
+          "summary": "Das geplante Energiepaket von Union und SPD kommt wegen weiteren Abstimmungsbedarfs in der Union nicht wie geplant kommende Woche in den Bundestag.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/energiepolitik-reform-100.html"
+        },
+        {
+          "title": "Bundeswehr erklärt Plan für Truppenaufmarsch",
+          "summary": "Für den Fall einer Eskalation an der NATO-Ostflanke bereitet sich Deutschland auf einen massiven Truppendurchmarsch vor. Die Bundeswehr erläutert in Niedersachsen, was das für die Zivilgesellschaft bedeutet.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/nato-truppen-autobahnen-100.html"
+        }
+      ]
+    },
+    {
+      "id": "europe",
+      "title": "Europa",
+      "items": [
+        {
+          "title": "Le Pen und Meloni suchen Schulterschluss",
+          "summary": "Bei einem Rechtskongress in Rom warb Frankreichs Rechtspopulistin Le Pen für ein neues europäisches Rechtsbündnis mit Italiens Regierungschefin Meloni.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/treffen-rechte-italien-100.html"
+        },
+        {
+          "title": "Über 600.000 getötete russische Soldaten",
+          "summary": "Nach Angaben des britischen Geheimdienstes sind seit Kriegsbeginn mehr als 600.000 russische Soldaten in der Ukraine gefallen. An der Front kommt Russland demnach kaum voran.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html"
+        },
+        {
+          "title": "EU weitet Sanktionen gegen Russlands Schattenflotte aus",
+          "summary": "EU und Großbritannien wollen mit neuen Sanktionen gegen marode Tanker unter fremder Flagge und ihre Kapitäne vorgehen, die Russlands Kriegskasse füllen.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html"
+        },
+        {
+          "title": "EU zahlt weitere Hilfsgelder an die Ukraine",
+          "summary": "Neben EU-Geld liefert Deutschland neue IRIS-T-Abwehrraketen. Präsident Selenskyj kritisiert dennoch ausbleibende Waffenlieferungen.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "Welt",
+      "items": [
+        {
+          "title": "Eisenkot meldet Regierungsbildung in Israel",
+          "summary": "Ex-Militärchef Gadi Eisenkot hat kurz vor Fristende eine Koalition geschmiedet und will mit einem Vertrauensvotum die Regierung Netanjahu ablösen.",
+          "source": "tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html"
+        },
+        {
+          "title": "Abgeschossener US-Kampfjet war friendly fire",
+          "summary": "Das US-Militär räumt ein, selbst für den Absturz eines eigenen F-16-Kampfjets über der Straße von Hormus verantwortlich zu sein. Den Begriff \"friendly fire\" will das Pentagon künftig vermeiden.",
+          "source": "DW",
+          "url": "https://www.dw.com/en/us-f-16-downed-near-iran-mistakenly-targeted-by-own-side-us-says/a-80154172?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "title": "Schumer tritt 2028 nicht erneut an",
+          "summary": "Der scheidende demokratische Senatsmehrheitsführer Chuck Schumer, seit 1974 im Amt, kündigte an, den Stab weiterzugeben.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Mindestens 80 Tote bei Angriffen in Nigeria",
+          "summary": "Bei neuen Angriffen, deren Opfer überwiegend Christen waren, wurden mindestens 80 Menschen getötet. Der Klimawandel verschärft die Landkonflikte im Land zusätzlich.",
+          "source": "tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/afrika/nigeria-angriffe-100.html"
+        },
+        {
+          "title": "Huthi-Miliz beschießt Wolkenkratzer in Riad",
+          "summary": "Die Huthi-Miliz traf mit einem Geschoss den Faisaliah-Turm, ein Wahrzeichen der saudischen Hauptstadt, nachdem sie zuvor einen Angriff angedroht hatte.",
+          "source": "tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Märkte & Makro",
+      "items": [
+        {
+          "title": "Krypto-Warnung von OpenAI und Anthropic löst Bitcoin-Crash aus",
+          "summary": "Nach der gemeinsamen Warnung zu Schwächen in der Internet-Verschlüsselung verlor Bitcoin binnen einer Woche zeitweise rund 30 Prozent und fiel unter 41.000 Dollar. Inzwischen erholt sich der Kurs bereits wieder.",
+          "source": "Handelsblatt Finanzen",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kryptowaehrung-bitcoin-verliert-weiter-und-rutscht-zeitweise-unter-42.000-dollar/100275002.html"
+        },
+        {
+          "title": "DAX nähert sich wieder 26.000 Punkten",
+          "summary": "Der deutsche Leitindex trotzte der KI-Unsicherheit an der Wall Street und beendete eine erfolgreiche Börsenwoche.",
+          "source": "tagesschau Wirtschaft",
+          "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-anthropic-cybersicherheit-100.html"
+        },
+        {
+          "title": "Anthropic steigt in den Nasdaq 100 auf",
+          "summary": "Nach SpaceX schafft es mit Anthropic ein weiteres KI-Schwergewicht in den US-Auswahlindex. OpenAI steht nach zuletzt eingeräumten Rückschlägen noch davor.",
+          "source": "tagesschau Wirtschaft",
+          "url": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-anthropic-100.html"
+        },
+        {
+          "title": "Fed-Zinsentscheid und Shutdown-Drohung im Fokus",
+          "summary": "Diese Woche richtet sich der Blick auf Washington: Die Fed könnte Hinweise zum Zinspfad 2027 geben, während gleichzeitig ein Regierungsshutdown droht.",
+          "source": "FT Markets",
+          "url": "https://www.ft.com/content/4e5fc38c-96dd-4c73-8b49-ce37cb3632ae?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "id": "ecom",
+      "title": "E-Com, Deals & M&A",
+      "items": [
+        {
+          "title": "Icecat klagt gegen OpenAI auf 155 Millionen Euro",
+          "summary": "Der niederländische Produktdaten-Anbieter Icecat wirft OpenAI vor, seine Datenbank unerlaubt für das Training von ChatGPT genutzt zu haben, und fordert Schadenersatz sowie die Löschung seiner Daten aus den Modellen.",
+          "source": "Ecommerce News Europe",
+          "url": "https://ecommercenews.eu/icecat-sues-openai-over-use-of-ecommerce-product-data/"
+        },
+        {
+          "title": "Deutsche Startups sammeln über 800 Millionen Euro ein",
+          "summary": "Im November flossen in mehr als 40 Finanzierungsrunden über 800 Millionen Euro in deutsche Startups. Besonders viel Kapital ging an Robotik-Firmen wie Agile Robots und Hypersonica.",
+          "source": "deutsche-startups.de",
+          "url": "https://www.deutsche-startups.de/2026/12/04/ueber-800-millionen-euro-an-investments-und-robotik-dominiert/"
+        },
+        {
+          "title": "Adventskalender werden zum viralen Shopping-Phänomen",
+          "summary": "Auf Social Media verwandeln aufwendige Beauty- und Gourmet-Adventskalender die eigentlich auf Vorfreude angelegte Tradition in Unboxing-Spektakel, die das Weihnachtsshopping zusätzlich befeuern.",
+          "source": "Axios",
+          "url": "https://www.axios.com/2026/12/06/advent-calendar-viral-videos-beauty"
+        },
+        {
+          "title": "DTC-Marken fokussieren sich auf Neukundengewinnung",
+          "summary": "Marken wie A-Frame Brands und Ritual setzen in der Feiertagssaison vor allem auf neue Kundinnen und Kunden, die sie danach zu Stammkäufern machen wollen.",
+          "source": "Glossy",
+          "url": "https://www.glossy.co/research/glossy-research-a-frame-brands-ritual-and-other-brands-prioritize-new-customer-acquisition-this-holiday-season/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "Supplements & Beauty",
+      "items": [
+        {
+          "title": "US-Kräuterergänzungsmittel knacken Rekordumsatz",
+          "summary": "Der US-Markt für pflanzliche Supplements wuchs 2025 um 7 Prozent auf 14,1 Milliarden Dollar. Erstmals verkaufen sich Kombipräparate besser als Einzelkräuter, Ashwagandha und Flohsamen legen stark zu.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/04/us-herbal-supplements-sales-hit-a-record-141-billion-in-2025/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "Supplement-Branche fordert eigene UPF-Definition",
+          "summary": "Während die US-Regierung an einer Definition für ultra-verarbeitete Lebensmittel arbeitet, fordert die Nahrungsergänzungsmittel-Industrie eine klare Ausnahme für ihre Produkte.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/04/those-razors-cut-both-ways-supplement-industry-calls-for-more-nuanced-upf-definition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "Balchem übernimmt Everwell Health",
+          "summary": "Nach der Innophos-Übernahme kauft der Inhaltsstoffkonzern Balchem mit Everwell Health ein weiteres Supplement-Unternehmen von RoundTable Healthcare Partners.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/04/balchem-to-acquire-everwell-health/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "K-Beauty-Händler Sukoshi meldet Insolvenz an",
+          "summary": "Der schnell von fünf auf 26 Filialen gewachsene Beauty-Händler Sukoshi kollabiert an den Finanzierungskosten seiner Expansion, ein Rückschlag für den K-Beauty-Boom.",
+          "source": "Beauty Independent",
+          "url": "https://www.beautyindependent.com/sukoshi-files-bankruptcy-protection/"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI & Tech",
+      "items": [
+        {
+          "title": "OpenAI und Anthropic melden Schwächen in der Internet-Verschlüsselung",
+          "summary": "Beide Unternehmen fanden beim Testen unveröffentlichter Modelle unabhängig voneinander mathematische Schwachstellen in gängiger Kryptografie, meldeten dies sofort der US-Regierung und betonen, es bestehe keine unmittelbare Gefahr für die Öffentlichkeit.",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+        },
+        {
+          "title": "Chrome und Edge sperren verbreitete HTTPS-Zertifikate ab März",
+          "summary": "Als Reaktion auf die KI-Warnung der US-Behörden brechen die Browser-Hersteller mit der sonst über Jahre laufenden Routine und bauen das Vertrauenssystem für verschlüsselte Webseiten kurzfristig um.",
+          "source": "t3n",
+          "url": "https://t3n.de/news/chrome-edge-https-zertifikate-sperre-1777182/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+        },
+        {
+          "title": "MI6-Chefin warnt vor KI-gestützter Sabotage",
+          "summary": "Geheimdienstchefin Blaise Metreweli zeichnet das Bild einer Welt des Unfriedens, in der russische Desinformation und kognitive Kriegsführung mithilfe von KI das Vertrauen untergraben.",
+          "source": "t3n",
+          "url": "https://t3n.de/news/sabotage-und-kognitive-kriegsfuehrung-mi6-chefin-warnt-vor-potenziell-katastrophalen-risiken-durch-ki-1777187/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+        },
+        {
+          "title": "OpenAI wächst offenbar deutlich langsamer als erwartet",
+          "summary": "Einem Bericht zufolge hat sich das Umsatzwachstum des Unternehmens merklich abgeschwächt, zuvor gab es bereits Gerüchte über Schwierigkeiten bei der Kapitalbeschaffung.",
+          "source": "heise",
+          "url": "https://www.heise.de/news/OpenAI-waechst-offenbar-deutlich-langsamer-als-erwartet-11549441.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+        },
+        {
+          "title": "DoorDash-Hack mit automatisierten KI-Tools",
+          "summary": "Hacker verschafften sich im November mit Hilfe automatisierter KI-Werkzeuge Zugang zu DoorDash-Systemen und erbeuteten Adress- und Kontaktdaten von Nutzern.",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+        }
+      ]
+    }
+  ],
+  "topic": {
+    "field": "E-Commerce & DTC",
+    "title": "Black Friday: Der Mythos von der schwarzen Tinte",
+    "body": "Viele glauben, \"Black Friday\" heiße so, weil Händler an diesem Tag endlich schwarze statt roter Zahlen schreiben. Das ist ein Mythos. Belegt ist der Name erstmals in den 1950er- und 60er-Jahren bei der Polizei von Philadelphia: Sie nannte den Freitag nach Thanksgiving so, weil die Stadt an diesem Tag im Chaos versank. Scharen von Vorweihnachtsshoppern trafen auf das traditionelle Army-Navy-Footballspiel, es gab Staus, überfüllte Gehwege und auffällig viel Ladendiebstahl. Einzelhändler fanden den Namen zunächst unvorteilhaft und versuchten es in den 1960ern mit der positiveren Variante \"Big Friday\", ohne Erfolg. Erst in den 1980ern griffen Kaufleute den Begriff auf und deuteten ihn werbewirksam um: endlich schreibe man schwarze Zahlen. So wurde aus einer Verkehrs- und Diebstahlswarnung der Polizei der größte Shopping-Tag des Jahres.",
+    "links": [
+      "https://de.wikipedia.org/wiki/Black_Friday",
+      "https://www.history.com/articles/history-of-black-friday"
+    ]
+  }
+}
