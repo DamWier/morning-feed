@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-08",
+  "headline": "Sachsen-Anhalt wählt heute einen Ministerpräsidenten, AfD-Kandidat Siegmund fehlen nur drei Stimmen zur Mehrheit.",
+  "telegram_bullets": [
+    "Sachsen-Anhalt: Landtag wählt heute Ministerpräsidenten, AfD-Mann Siegmund fehlen drei Stimmen, SPD und Grüne stützen CDU-Kandidatin Zieschang.",
+    "Märkte: DAX und Wall Street im Minus, Nvidia bricht nach Huang-Affäre weiter ein, Fed entscheidet Mittwoch über Zinsen.",
+    "Tesla und SpaceX beenden Fusionsgespräche an Bewertungsfragen.",
+    "Beauty und Supplements: Marubeni kauft für über 650 Millionen Dollar die Mehrheit an Kitsch, Cymbiotika sichert sich 50 Millionen Dollar."
+  ],
+  "sections": [
+    {
+      "id": "youtube",
+      "title": "YouTube",
+      "items": [
+        {
+          "title": "Anthropics wahre Schulden stecken außerhalb der Bilanz",
+          "summary": "Anthropic hat Investitionszusagen von rund 900 Milliarden Dollar gemacht, aber nur etwa 6 Milliarden Dollar davon selbst als Kredit aufgenommen. Die US-Notenbank zählt inzwischen über eine Billion Dollar an Schulden, die mit KI-Rechenzentren zusammenhängen, auf dem Papier aber kaum Anthropic zugeordnet sind. Zweckgesellschaften und Finanzierungspartner tragen demnach einen Großteil des Risikos, und selbst der eine offizielle Kredit des Unternehmens ist anders strukturiert, als es zunächst scheint. (aus der Videobeschreibung)",
+          "source": "CasuallyFinance",
+          "url": "https://www.youtube.com/watch?v=dRkZPdpmY_M"
+        }
+      ]
+    },
+    {
+      "id": "berlin",
+      "title": "Berlin",
+      "items": [
+        {
+          "title": "Berliner Senat bewirbt sich um Weltausstellung Expo 2035",
+          "summary": "Nach dem Scheitern gemeinsamer Pläne mit Brandenburg startet Berlin einen eigenen Anlauf als Gastgeber der Expo 2035, nötig ist dafür noch die Unterstützung des Bundeskanzlers. Auch die USA unter Donald Trump haben Interesse an der Ausstellung bekundet.",
+          "source": "Tagesspiegel Berlin",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-weltausstellung-berliner-senat-will-gastgeber-fur-die-expo-2035-werden-16379603.html"
+        },
+        {
+          "title": "Tarifverhandlungen zwischen Charité und Verdi abgebrochen",
+          "summary": "Die Gespräche zwischen Berlins größtem Universitätsklinikum und der Gewerkschaft Verdi sind gescheitert, betroffen sind die Standorte Mitte, Virchow und Benjamin Franklin. Eine Einigung über neue Tarifbedingungen für das Klinikpersonal rückt damit erneut in die Ferne.",
+          "source": "rbb24",
+          "url": "https://www.rbb24.de/wirtschaft/beitrag/2026/12/berlin-charite-tarifgespraeche-abgebrochen-gewerkschaft-verdi-mitte-virchow-benjamin-franklin.html"
+        },
+        {
+          "title": "Viele Berliner ohne Krankenversicherung, besonders Babys betroffen",
+          "summary": "Zahlreiche Berlinerinnen und Berliner haben keinen gesicherten Zugang zur medizinischen Versorgung, weil ihnen eine Krankenversicherung fehlt. Besonders dramatisch ist die Lage laut Bericht für Kinder, die so durch das Raster der Gesundheitsversorgung fallen.",
+          "source": "Berliner Zeitung",
+          "url": "https://www.berliner-zeitung.de/article/krank-ohne-krankenversicherung-wenn-in-berlin-selbst-babys-durchs-raster-fallen-10677036"
+        }
+      ]
+    },
+    {
+      "id": "germany",
+      "title": "Deutschland",
+      "items": [
+        {
+          "title": "Sachsen-Anhalt wählt heute über ersten AfD-Ministerpräsidenten",
+          "summary": "Im Landtag treten AfD-Kandidat Ulrich Siegmund, CDU-Innenministerin Tamara Zieschang und Linken-Fraktionschefin von Angern gegeneinander an. Siegmund fehlen nur drei Stimmen aus anderen Fraktionen zur absoluten Mehrheit, SPD und Grüne unterstützen deshalb Zieschang.",
+          "source": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/spd-und-gruene-unterstuetzen-cdu-kandidatin-zieschang-afd-politiker-siegmund-braucht-drei-stimmen-au-100.html"
+        },
+        {
+          "title": "Rentenreform wird offenbar ins nächste Jahr verschoben",
+          "summary": "Entgegen der Ankündigung von Kanzler Merz soll das Kabinett den Beschluss zur Rentenreform laut übereinstimmenden Medienberichten erst 2027 fassen. Die Koalition aus Union und SPD bestätigt die Verzögerung bislang nicht offiziell.",
+          "source": "FAZ Politik",
+          "url": "https://www.faz.net/aktuell/politik/inland/koalition-verschiebt-beschluss-der-rentenreform-offenbar-ins-naechste-jahr-accg-201754030.html"
+        },
+        {
+          "title": "ARD-Deutschlandtrend sieht Parteienspektrum leicht nach rechts rücken",
+          "summary": "Eine repräsentative Umfrage im Auftrag der ARD zeigt, dass die Deutschen das politische Spektrum zunehmend polarisiert wahrnehmen. Sich selbst verorten die Befragten im Schnitt weiter in der Mitte, das war zuletzt noch anders.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/deutschlandtrend/ard-umfrage-parteienspektrum-100.html"
+        }
+      ]
+    },
+    {
+      "id": "europe",
+      "title": "Europa",
+      "items": [
+        {
+          "title": "Analyse: Was der Aufstieg der Rechten für Europa bedeutet",
+          "summary": "Eine Vorschau auf das POLITICO-28-Machtranking rückt die Figuren in den Fokus, die den politischen Rechtsruck in Deutschland, Frankreich, Italien und Spanien treiben, ein Trend, der sich zeitgleich in der Wahl in Sachsen-Anhalt zeigt.",
+          "source": "Politico Europe",
+          "url": "https://www.politico.eu/article/far-right-europe-germany-spain-italy-france/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        },
+        {
+          "title": "Großbritanniens Social-Media-Verbot für Jugendliche startet im Mai",
+          "summary": "Ab dem 26. Mai 2027 müssen sich Nutzer in Großbritannien per Pass oder Bankdaten ausweisen, um Plattformen wie YouTube, Instagram und TikTok zu nutzen. Die Regierung will so verhindern, dass Jugendliche unter 16 die Alterssperre umgehen.",
+          "source": "FT World",
+          "url": "https://www.ft.com/content/b1292c0a-b98a-477c-b8b7-45fbc74c1cfa?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Brand in Wasserstoff-Pipeline legt Rotterdamer Hafen lahm",
+          "summary": "Ein Feuer in einer Wasserstoff-Pipeline hat große Teile des wichtigsten Hafens Europas abgesperrt. Schiffe waren kaum betroffen, doch Lkw und Züge konnten zeitweise keine Waren abtransportieren.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/hafen-rotterdam-brand-100.html"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "Welt",
+      "items": [
+        {
+          "title": "Trump droht mit Truppenabzug aus Europa bei Shutdown",
+          "summary": "Sollte bis Freitagnacht keine Einigung über den US-Haushalt gefunden werden, plant die Trump-Regierung einen Abzug von Truppen aus Europa und die Streichung von Geldern für die Ukraine.",
+          "source": "tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html"
+        },
+        {
+          "title": "Huthi-Miliz beschießt Wolkenkratzer in Riad, Saudi-Arabien schlägt zurück",
+          "summary": "Eine Drohne der jemenitischen Huthi-Miliz hat den bekannten Faisalijah-Wolkenkratzer in Riad getroffen, zudem wurde ein Kraftwerk auf einer Insel beschädigt. Saudi-Arabien reagierte mit Luftangriffen auf Huthi-Gebiete.",
+          "source": "tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html"
+        },
+        {
+          "title": "Tesla und SpaceX beenden Fusionsgespräche",
+          "summary": "Die seit Wochen verhandelte Zusammenlegung von Elon Musks Unternehmen ist vom Tisch, beide Seiten konnten sich vor allem bei der Bewertung nicht einigen. Das Scheitern belastet zusätzlich die bereits unter Druck stehende Tesla-Aktie.",
+          "source": "tagesschau Wirtschaft",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/spacex-tesla-fusion-geplatzt-100.html"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Märkte & Makro",
+      "items": [
+        {
+          "title": "DAX und Wall Street rutschen vor Fed-Entscheid ins Minus",
+          "summary": "Erneute Sorgen um Nvidia haben den DAX nach vier Gewinntagen unter die 26.000-Punkte-Marke gedrückt, der S&P 500 verlor 1,02 Prozent und der Nasdaq 1,49 Prozent. Am Mittwoch entscheidet die US-Notenbank Fed über die Zinsen.",
+          "source": "Handelsblatt Finanzen",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-minus-unterhalb-der-26.000-punkte-marke/100275554.html"
+        },
+        {
+          "title": "Nvidia-Aktie bricht nach Huangs Affäre weiter ein",
+          "summary": "Nvidia hat wegen der Affäre seines Chefs Jensen Huang die Vorlage des Quartalsberichts verschoben und räumt wesentliche Schwächen in den internen Kontrollen der Finanzberichterstattung ein. Die Aktie fiel um weitere 6 Prozent.",
+          "source": "FT Markets",
+          "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Designierter EZB-Chef de Cos verspricht entschlossenen Kampf gegen Inflation",
+          "summary": "Pablo Hernández de Cos, der im Februar Christine Lagarde an der EZB-Spitze beerbt, betonte im EU-Parlament die Bedeutung der Preisstabilität. Bei Turbulenzen am Anleihemarkt wolle er entschlossen handeln.",
+          "source": "FT Markets",
+          "url": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Auftragseingang im Verarbeitenden Gewerbe fällt um 3,1 Prozent",
+          "summary": "Der real bereinigte Auftragseingang in der deutschen Industrie sank im Oktober gegenüber dem Vormonat um 3,1 Prozent, ohne Großaufträge sogar um 5,9 Prozent. Das signalisiert weiterhin schwache Konjunktur.",
+          "source": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_423_421.html"
+        }
+      ]
+    },
+    {
+      "id": "ecom",
+      "title": "E-Com, Deals & M&A",
+      "items": [
+        {
+          "title": "Japans Marubeni kauft für über 650 Millionen Dollar Mehrheit an Kitsch",
+          "summary": "Die Haircare-Marke Kitsch, die aus dem Verkauf handgemachter Haargummis entstand und dieses Jahr über 500 Millionen Dollar Umsatz erwarten lässt, verkauft eine Mehrheitsbeteiligung an den japanischen Handelskonzern Marubeni als Basis für eine neue Beauty-Plattform.",
+          "source": "Beauty Independent",
+          "url": "https://www.beautyindependent.com/marubeni-kitsch-deal/"
+        },
+        {
+          "title": "Vinted könnte bei neuer Finanzierungsrunde 16 Milliarden Euro wert sein",
+          "summary": "Der litauische Secondhand-Marktplatz Vinted sucht eine neue Kapitalspritze von unklarer Höhe. Quellen zufolge könnte die Kapitalerhöhung das Unternehmen auf bis zu 16 Milliarden Euro hochziehen.",
+          "source": "Ecommerce News Europe",
+          "url": "https://ecommercenews.eu/vinted-could-be-valued-at-16-billion-euros/"
+        },
+        {
+          "title": "Henkel und Pentland investieren 7,8 Millionen Dollar in Hair-Growth-Studios",
+          "summary": "Great Many, eine Kette von Haarwuchs-Studios, die ihr Filialnetz im vergangenen Jahr vervierfacht hat, erhält frisches Kapital von Henkel Ventures und dem britischen Investor Pentland Group für weiteres stationäres Wachstum.",
+          "source": "Beauty Independent",
+          "url": "https://www.beautyindependent.com/henkel-pentland-lead-investment-hair-growth-studio-chain-great-many/"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "Supplements & Beauty",
+      "items": [
+        {
+          "title": "Südkorea verbietet Werbung mit KI-generierten Fake-Experten",
+          "summary": "Die Behörde MFDS untersagt Werbeanzeigen, die mit KI-generierten Experten für Health-Functional-Foods und verwandte Produktkategorien werben, um Verbraucher vor irreführender Werbung zu schützen.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/08/south-korea-bans-ads-using-ai-generated-fake-experts-for-health-functional-foods/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "US-Kräuterergänzungsmittel-Umsatz erreicht Rekord von 14,1 Milliarden Dollar",
+          "summary": "Der globale Supplement-Markt wächst weiter, während die Regulatorik strenger wird: Indiens Behörde FSSAI verschärft Kontrollen gegen Sicherheitsverstöße, und Belgien erlässt neue Leitlinien gegen eine Fehleinstufung von Supplements als Arzneimittel.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/07/this-weeks-nutraverse-indias-nutra-crackdown-us-herb-sales-balchem-everwell-probiota-belgium-health-claims/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "Cymbiotika sichert sich 50 Millionen Dollar für Wachstum",
+          "summary": "Die auf liposomale Flüssig-Supplements spezialisierte Marke hat seit 2019 knapp 75 Millionen Dollar eingesammelt und setzt inzwischen rund 200 Millionen Dollar im Jahr um. Die neue Runde soll Forschung und internationalen Vertrieb ausbauen.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/07/cymbiotika-secures-50-million-to-fuel-rd-expand-global-distribution/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "Stiftung Warentest hält Protein-Shakes für überflüssig",
+          "summary": "Im aktuellen Test konnte kein Eiweißpulver einen klaren Mehrwert für Muskelaufbau oder Regeneration belegen, einen Testsieger gab es nicht. Fitness lasse sich auch mit normaler, ausgewogener Ernährung erreichen.",
+          "source": "apotheke adhoc",
+          "url": "https://www.apotheke-adhoc.de/rubriken/detail/energy-co/stiftung-warentest-protein-shakes-sind-ueberfluessig/"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI & Tech",
+      "items": [
+        {
+          "title": "Metas KI-Agent Muse startet in Deutschland",
+          "summary": "Metas persönlicher KI-Agent Muse ist ab sofort auch für deutsche Nutzer verfügbar und soll Aufgaben selbstständig abarbeiten können, der Marktstart erfolgte deutlich später als in den USA.",
+          "source": "heise",
+          "url": "https://www.heise.de/news/Metas-KI-Agent-Muse-startet-in-Deutschland-11551949.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+        },
+        {
+          "title": "Nvidia, Microsoft und OpenAI vernetzen KI-Agenten plattformübergreifend",
+          "summary": "OpenAI, Nvidia, Microsoft und Notion unterstützen eine neue Initiative für einen offenen Interoperable-Context-Standard, damit KI-Agenten künftig Fähigkeiten und Anweisungen über verschiedene Plattformen hinweg teilen können.",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+        },
+        {
+          "title": "Blue Origin sammelt bei erster externer Runde 10 Milliarden Dollar ein",
+          "summary": "Jeff Bezos' Raumfahrtfirma hat erstmals externes Kapital aufgenommen und dabei rund 10 Milliarden Dollar von Investoren aus Wall Street und Silicon Valley eingesammelt, die bislang größte Runde in der Firmengeschichte.",
+          "source": "t3n",
+          "url": "https://t3n.de/news/finanzierungsrunde-blue-origin-1777390/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+        }
+      ]
+    }
+  ],
+  "topic": {
+    "field": "Ernährung & Supplements",
+    "title": "DSHEA 1994: Wie die USA Nahrungsergänzungsmittel zu Lebensmitteln erklärten",
+    "body": "1994 verabschiedete der US-Kongress den Dietary Supplement Health and Education Act, kurz DSHEA, nachdem Millionen Amerikaner gegen strengere Pläne der Arzneimittelbehörde FDA protestiert hatten. Das Gesetz legte fest, dass Nahrungsergänzungsmittel rechtlich als Lebensmittel gelten, nicht als Arzneimittel. Hersteller dürfen seitdem Vitamine, Mineralstoffe und pflanzliche Stoffe ohne vorherige behördliche Zulassung verkaufen, solange sie keine Krankheitsheilung versprechen, und sie selbst tragen die Verantwortung für Sicherheit und korrekte Kennzeichnung. Die FDA kann erst eingreifen, wenn ein Produkt bereits auf dem Markt ist und sich als gefährlich erweist. Diese Weichenstellung gilt als wesentlicher Grund dafür, dass der US-Supplement-Markt seit 1994 von wenigen Milliarden auf heute über 60 Milliarden Dollar gewachsen ist. Die EU geht einen strengeren Weg: Dort prüft die Behörde EFSA gesundheitsbezogene Werbeaussagen vorab, bevor ein Hersteller sie nutzen darf.",
+    "links": [
+      "https://en.wikipedia.org/wiki/Dietary_Supplement_Health_and_Education_Act_of_1994",
+      "https://www.fda.gov/food/dietary-supplements"
+    ]
+  }
+}
