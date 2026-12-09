@@ -1,0 +1,255 @@
+{
+ "date": "2026-12-09",
+ "headline": "Ulrich Siegmund (AfD) ist als erster AfD-Ministerpräsident Deutschlands vereidigt, bundesweit demonstrieren Tausende dagegen.",
+ "telegram_bullets": [
+  "Sachsen-Anhalt: Siegmund (AfD) als erster AfD-Ministerpräsident vereidigt, bundesweit Tausende Demonstranten, CDU leitet Parteiausschluss gegen Mohring ein.",
+  "Märkte: DAX fällt unter die 26.000-Punkte-Marke, Fed entscheidet Mittwoch über Zinsen, Verfassungsgericht kippt Beschränkung bei Aktienverlust-Verrechnung.",
+  "Beauty & Supplements: Cymbiotika sichert sich 50 Millionen Dollar Series A, EFSA gibt grünes Licht für neue Zutat Serratiopeptidase.",
+  "AI: Anthropic verbietet Claude Kryptographie-Angriffe, Microsoft-Chef Brad Smith warnt vor Kontrollverlust über KI."
+ ],
+ "sections": [
+  {
+   "id": "youtube",
+   "title": "YouTube",
+   "items": [
+    {
+     "title": "Gemini Tasks erledigt Aufgaben im Hintergrund",
+     "summary": "Gemini Tasks ist ein neuer Agent in der Gemini-App, der Aufgaben in Googles Cloud im Hintergrund erledigt und sich meldet, sobald er fertig ist, selbst wenn das Handy ausgeschaltet ist. Nutzer richten eine Aufgabe ein, indem sie Gemini einfach sagen, was erledigt werden soll und wie oft, etwa ein tägliches KI-News-Update. (aus der Videobeschreibung)",
+     "source": "RoboNuggets",
+     "url": "https://www.youtube.com/watch?v=jV9oaFie0J4"
+    },
+    {
+     "title": "13 kostenlose Claude-Skills für Instagram-Reels",
+     "summary": "Ein kostenloses Open-Source-Paket namens Instagram Agent Skill auf GitHub bündelt 13 Claude-Skills für Reels: Einer findet aktuell funktionierende Reels in der eigenen Nische, ein anderer verskriptet Ideen mit vorab bewerteten Hooks, ein weiterer schreibt die Caption, und ein 'Humaniser' entfernt KI-typische Formulierungen aus Skript und Caption. (aus der Videobeschreibung)",
+     "source": "RoboNuggets",
+     "url": "https://www.youtube.com/watch?v=VbAJFIyf81Y"
+    },
+    {
+     "title": "Zwölf verrückte Projekte, die Menschen mit Claude bauen",
+     "summary": "Das Video zeigt zwölf Beispiele dafür, was Menschen mit Claude gebaut haben, von einem werbefreien Fernseher über ein 3D-Tool für Herzscans bis zu einer interaktiven Karte der USA als Zivilisation. Darunter sind auch ein sicheres Roblox für den Sohn eines Vaters und selbst entwickelte Spiele. (aus der Videobeschreibung)",
+     "source": "RoboNuggets",
+     "url": "https://www.youtube.com/watch?v=XGyc4Q7wAVE"
+    }
+   ]
+  },
+  {
+   "id": "berlin",
+   "title": "Berlin",
+   "items": [
+    {
+     "title": "Koalition einigt sich auf Reform der Ökostrom-Förderung",
+     "summary": "Die Berliner Koalition hat nach langen Diskussionen eine Einigung über eine wichtige Energiereform erzielt, nachdem die Verhandlungen zuvor ins Stocken geraten waren.",
+     "source": "Deutschlandfunk",
+     "url": "https://www.deutschlandfunk.de/koalition-findet-kompromiss-bei-reform-der-oekostrom-foerderung-100.html"
+    },
+    {
+     "title": "Berlin will AfD-Verbotsverfahren prüfen lassen",
+     "summary": "Mehrere Bundesländer wollen ein mögliches bundesweites AfD-Verbot prüfen lassen, darunter Berlin. Es geht um die Einstufung als verfassungswidrig und den Entzug von Parteigeldern, Brandenburg hat sich noch nicht entschieden.",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/politik/beitrag/2026/12/bundesrat-pruefung-antrag-afd-verbot-berlin-brandenburg.html"
+    },
+    {
+     "title": "Früherer Regierungsflieger erreicht Berliner Museum",
+     "summary": "Der Rumpf der ausrangierten Regierungsmaschine 'Konrad Adenauer', mit der einst Angela Merkel und Olaf Scholz flogen, wurde nach einem aufwendigen Nachttransport ins Militärhistorische Museum gebracht.",
+     "source": "Tagesspiegel Berlin",
+     "url": "https://www.tagesspiegel.de/berlin/dpa-fruherer-regierungsflieger-aufwendiger-transport-regierungsflieger-kommt-ins-museum-16383992.html"
+    }
+   ]
+  },
+  {
+   "id": "germany",
+   "title": "Deutschland",
+   "items": [
+    {
+     "title": "Siegmund wird erster AfD-Ministerpräsident Deutschlands",
+     "summary": "Der AfD-Politiker Ulrich Siegmund wurde im zweiten Wahlgang mit 44 Stimmen zum Ministerpräsidenten von Sachsen-Anhalt gewählt und vereidigt, fünf mehr als die AfD-Fraktion an Abgeordneten hat. Der Landesverband gilt als gesichert rechtsextremistisch.",
+     "source": "tagesschau Inland",
+     "url": "https://www.tagesschau.de/inland/sachsen-anhalt-siegmund-gewaehlt-100.html"
+    },
+    {
+     "title": "Tausende demonstrieren bundesweit gegen AfD-Regierung",
+     "summary": "Nach der Wahl Siegmunds gab es bundesweit Proteste, allein in Magdeburg kamen rund 2.000 Menschen zusammen. In München und Frankfurt nahmen auch die Oberbürgermeister teil.",
+     "source": "tagesschau Inland",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-protest-100.html"
+    },
+    {
+     "title": "CDU leitet Parteiausschluss gegen Mohring ein",
+     "summary": "Thüringens Ex-CDU-Chef Mohring wird trotz seiner CDU-Mitgliedschaft Staatssekretär in Siegmunds AfD-Landesregierung. Laut Kanzler Merz hat der CDU-Bundesvorstand den Parteiausschluss bereits eingeleitet.",
+     "source": "tagesschau Inland",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-100.html"
+    },
+    {
+     "title": "Zahl der Kriegsdienstverweigerer steigt stark",
+     "summary": "Von Januar bis Ende November gingen in Deutschland bereits über 18.000 Anträge auf Kriegsdienstverweigerung ein, die Zahl steigt weiter steil an.",
+     "source": "tagesschau Inland",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/kriegsdienstverweigerer-130.html"
+    }
+   ]
+  },
+  {
+   "id": "europe",
+   "title": "Europa",
+   "items": [
+    {
+     "title": "EU-Parlament nennt Siegmund-Wahl 'letzte Warnstufe'",
+     "summary": "Im EU-Parlament ist nach der Wahl des ersten AfD-Ministerpräsidenten von einem historischen Ereignis die Rede. Abgeordnete erinnerten die neue Landesregierung zugleich daran, wie viel Geld Sachsen-Anhalt aus dem EU-Haushalt erhält.",
+     "source": "tagesschau Europa",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-reaktionen-afd-100.html"
+    },
+    {
+     "title": "Ein Jahr Babiš: Tschechiens rechtspopulistischer Umbau",
+     "summary": "Seit knapp einem Jahr regiert in Tschechien wieder Rechtspopulist Babiš, Kritiker werfen seiner Koalition den Aufbau eines illiberalen Systems vor. Ukraine-Hilfen wurden gestrichen, Medien und Kulturschaffende stehen unter Druck.",
+     "source": "tagesschau Europa",
+     "url": "https://www.tagesschau.de/ausland/europa/tschechien-regierung-babis-100.html"
+    },
+    {
+     "title": "Großbritannien plant Social-Media-Verbot für Jugendliche",
+     "summary": "Die britische Regierung bringt ein Gesetz für ein Social-Media-Verbot für unter 16-Jährige ein. Es soll ab Mai 2027 gelten, mit Ausnahmen.",
+     "source": "tagesschau Europa",
+     "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-social-media-verbot-100.html"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "Welt",
+   "items": [
+    {
+     "title": "Trump droht mit Truppenabzug aus Europa",
+     "summary": "Sollte es bis Freitag zu keiner Haushaltseinigung zwischen Republikanern und Demokraten kommen, droht Präsident Trump mit dem Abzug von US-Truppen aus Europa.",
+     "source": "tagesschau Ausland",
+     "url": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html"
+    },
+    {
+     "title": "Huthi-Miliz beschädigt Riads Kingdom Tower",
+     "summary": "Der Kingdom-Tower in Riad wurde bei einem Angriff der pro-iranischen Huthi-Miliz beschädigt, es ist bereits der dritte Anschlag auf ein saudisches Wahrzeichen in dieser Woche.",
+     "source": "tagesschau Ausland",
+     "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-102.html"
+    },
+    {
+     "title": "Ocasio-Cortez kandidiert für den Senat statt fürs Weiße Haus",
+     "summary": "Alexandria Ocasio-Cortez will Senatsminderheitsführer Chuck Schumers Sitz übernehmen und tritt damit nicht für die Präsidentschaft 2028 an. Die Ankündigung öffnet das demokratische Rennen für andere Progressive.",
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Märkte & Makro",
+   "items": [
+    {
+     "title": "DAX prallt an 26.000-Punkte-Marke ab",
+     "summary": "Der deutsche Leitindex schloss vor den wichtigen Terminen dieser Börsenwoche im Minus, Thyssenkrupp verlor zweistellig. Die 26.000er-Marke bleibt ein entscheidender Widerstand.",
+     "source": "Handelsblatt Finanzen",
+     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-minus-thyssenkrupp-verliert-zweistellig/100275896.html"
+    },
+    {
+     "title": "Fed vor heikler Zinsentscheidung am Mittwoch",
+     "summary": "Die Inflation bleibt hartnäckig, gleichzeitig erschüttern Sorgen um das KI-Geschäft die Börsen. Vor dem letzten Zinsentscheid des Jahres gehen selbst unter Experten die Meinungen auseinander.",
+     "source": "Handelsblatt Finanzen",
+     "url": "https://www.handelsblatt.com/finanzen/maerkte/federal-reserve-droht-ein-schrecklicher-fehler-bei-der-zinspolitik/100274502.html"
+    },
+    {
+     "title": "Verfassungsgericht erleichtert Verrechnung von Aktienverlusten",
+     "summary": "Wer mit Aktien Verluste macht, konnte sie bisher nur eingeschränkt steuerlich verrechnen. Das Bundesverfassungsgericht hält die Regelung für grundgesetzwidrig und verlangt Nachbesserung.",
+     "source": "tagesschau Wirtschaft",
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/aktiengewinne-versteuern-bundesverfassungsgericht-100.html"
+    },
+    {
+     "title": "Insolvenzen in Deutschland steigen deutlich",
+     "summary": "Die Zahl der Unternehmensinsolvenzen nimmt rapide zu und trifft fast alle Branchen gleich hart, während sich die Wirtschaftskrise fortsetzt.",
+     "source": "tagesschau Wirtschaft",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/insolvenzen-pleiten-krise-100.html"
+    }
+   ]
+  },
+  {
+   "id": "ecom",
+   "title": "E-Com, Deals & M&A",
+   "items": [
+    {
+     "title": "Cymbiotika sichert sich 50 Millionen Dollar Series A",
+     "summary": "Das DTC-Supplement-Label Cymbiotika hat eine Series-A-Finanzierung über 50 Millionen Dollar abgeschlossen, Teil eines größeren Trends zu Wellness-Investments im Beauty-Markt.",
+     "source": "Glossy",
+     "url": "https://www.glossy.co/beauty/wellness/wellness-briefing-bathhouses-are-booming-with-a-rush-of-new-competition-plus-news/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss"
+    },
+    {
+     "title": "Beach House Group startet Akquisitions-Strategie",
+     "summary": "Der Celebrity-Brand-Inkubator Beach House Group, Mitgründer von Marken wie Pattern und Florence by Mills, diversifiziert sein Portfolio nun durch die Übernahme gründergeführter Unternehmen wie Standard Procedure.",
+     "source": "Beauty Independent",
+     "url": "https://www.beautyindependent.com/beach-house-group-enters-acquisition-era-standard-procedure/"
+    },
+    {
+     "title": "Kamera Express übernimmt dänischen Händler FOTO/C",
+     "summary": "Der niederländische Foto- und Videohändler Kamera Express hat den dänischen Kamerahändler FOTO/C übernommen und startet damit den Markteintritt in Dänemark.",
+     "source": "Ecommerce News Europe",
+     "url": "https://ecommercenews.eu/kamera-express-acquires-foto-c/"
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "title": "Supplements & Beauty",
+   "items": [
+    {
+     "title": "EFSA gibt grünes Licht für neue Enzym-Zutat Serratiopeptidase",
+     "summary": "Die europäische Lebensmittelbehörde EFSA bestätigt die Sicherheit von Serratiopeptidase als neue Lebensmittelzutat bei einer Höchstdosis von 30 Milligramm täglich. Das ist ein wichtiger Schritt zur EU-Zulassung als neuartiges Lebensmittel.",
+     "source": "NutraIngredients",
+     "url": "https://www.nutraingredients.com/Article/2026/12/08/efsa-backs-safety-of-serratiopeptidase-for-food-supplements/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+    },
+    {
+     "title": "US-Branche drängt auf modernere Supplement-Regulierung",
+     "summary": "Über 80 Prozent der Amerikaner nehmen Nahrungsergänzungsmittel, der Markt nähert sich 73 Milliarden Dollar Umsatz. Branchenvertreter fordern für 2027 verpflichtende Produktlisten und klarere Definitionen, um Aufsicht und Verbrauchervertrauen zu stärken.",
+     "source": "NutraIngredients",
+     "url": "https://www.nutraingredients.com/Article/2026/12/08/getting-supplement-regulation-right-in-2027/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+    },
+    {
+     "title": "Studie: Kau-Fischölkapsel verbessert Omega-3-Aufnahme",
+     "summary": "Eine von Vitux mitfinanzierte Studie zur kaubaren Emulsions-Fischölkapsel Concordix zeigt im Vergleich zu klassischen Weichgel-Kapseln eine verbesserte Absorption und Bioverfügbarkeit.",
+     "source": "NutraIngredients",
+     "url": "https://www.nutraingredients.com/Article/2026/12/08/chewable-emulsion-fish-oil-supplement-shows-higher-omega-3-uptake-study/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+    },
+    {
+     "title": "Ricky's NYC kehrt als eigenständige Marke zurück",
+     "summary": "Mehr als sechs Jahre nach Schließung seines letzten Ladens kehrt die New Yorker Beauty-Institution Ricky's NYC zurück. Mitgründer Ricky Kenig übernimmt als Alleininhaber und plant stationäre Läden sowie Livestream-Shopping-Partnerschaften.",
+     "source": "Beauty Independent",
+     "url": "https://www.beautyindependent.com/rickys-nyc-trader-joes-beauty-suppliers-frank-body-ownership-change-more-indie-beauty-dish/"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI & Tech",
+   "items": [
+    {
+     "title": "Anthropic verbietet Claude Angriffe auf Kryptographie",
+     "summary": "Anthropic aktualisiert seine Nutzungsrichtlinien und verhindert künftig, dass Claude neue oder verbesserte Methoden zum Brechen weit verbreiteter Kryptographie entwickelt. Grund sind jüngste Fortschritte, bei denen die Modelle Schwachstellen in Verschlüsselungsverfahren fanden.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+    },
+    {
+     "title": "Microsoft-Chef warnt vor Kontrollverlust über KI",
+     "summary": "Microsoft-Präsident Brad Smith warnte in Washington, die Menschheit habe gemeinsam die Kontrolle über die von ihr geschaffene KI verloren, und forderte rasches gesetzgeberisches Handeln.",
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "title": "Ausmaß des Cyberangriffs auf Ionos wird deutlich",
+     "summary": "Nach der ersten Pressemitteilung zum Hackerangriff auf den Webhoster Ionos kommen nun Stück für Stück weitere Details über das tatsächliche Ausmaß der Attacke ans Licht.",
+     "source": "heise",
+     "url": "https://www.heise.de/news/Viele-Konzernteile-betroffen-So-massiv-war-der-Cyberangriff-auf-Ionos-11550329.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+    }
+   ]
+  }
+ ],
+ "topic": {
+  "field": "Sport & Körper",
+  "title": "Carbo-Loading: Wie zwei schwedische Forscher die Glykogenspeicherung entdeckten",
+  "body": "1967 untersuchten die schwedischen Physiologen Jonas Bergström und Eric Hultman mit Muskelbiopsien, warum manche Sportler länger durchhalten als andere. Ihr Befund: Je mehr Glykogen, die gespeicherte Form von Kohlenhydraten, ein Muskel enthält, desto länger hält er Belastung aus. Daraus entwickelten sie eine Methode, die Glykogenspeicher gezielt zu entleeren und anschließend durch tagelange kohlenhydratreiche Ernährung über die normale Kapazität hinaus aufzufüllen. Ausdauersportler übernahmen das Prinzip in den 1970er-Jahren und aßen vor Wettkämpfen oft wahre Nudelberge, woraus der Begriff Carbo-Loading entstand. Heute weiß man: Die anstrengende Entleerungsphase ist meist unnötig und kann die Leistung sogar mindern. Drei Tage erhöhte Kohlenhydratzufuhr bei reduziertem Training reichen aus, um die Speicher zu füllen. Das Prinzip aus zwei schwedischen Laboren erklärt bis heute, warum Marathonläufer vor dem Start gezielt Nudeln, Reis und Sportgetränke mit Maltodextrin zu sich nehmen, nicht aus Aberglauben, sondern aus Biochemie.",
+  "links": [
+   "https://en.wikipedia.org/wiki/Carbohydrate_loading",
+   "https://en.wikipedia.org/wiki/Glycogen"
+  ]
+ }
+}
