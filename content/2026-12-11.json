@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-11",
+  "headline": "Die US-Notenbank erhöht überraschend den Leitzins und schickt Börsen weltweit auf Talfahrt, während in Israel mit Eisenkot ein neuer Regierungschef sein Amt übernimmt.",
+  "telegram_bullets": [
+    "Fed erhöht Leitzins trotz Inflationssorgen, Dax schließt unter 26.000 Punkten, Bitcoin bricht über 6 Prozent ein",
+    "Eisenkot löst Netanjahu als israelischen Regierungschef ab, erste Ministerpräsidentenkonferenz mit AfD-Beteiligung in Berlin",
+    "Von der Leyen verzichtet auf dritte Amtszeit als EU-Kommissionschefin, EU-Haushalt auf Januar verschoben",
+    "Black Forest Labs kauft Zürcher Robotik-Start-up Mimic, Niederlande kippt geplantes Ashwagandha-Verbot"
+  ],
+  "sections": [
+    {
+      "id": "youtube",
+      "title": "YouTube",
+      "items": [
+        {
+          "title": "Kostenloses AutoClip erstellt virale Shorts auf dem eigenen Rechner (aus der Videobeschreibung)",
+          "summary": "AutoClip ist eine kostenlose Open-Source-Alternative zu OpusClip für Windows und Mac. Man wirft einen YouTube-Link oder eine Videodatei hinein, das Tool findet die besten Momente, hält den Sprecher im Bild und fügt Untertitel sowie Titel und Cover hinzu. Alles läuft lokal auf dem eigenen Rechner, ohne Upload-Warteschlange oder monatliche Kosten, optional mit eigenem KI-Modell-Key oder komplett offline.",
+          "source": "RoboNuggets",
+          "url": "https://www.youtube.com/watch?v=cMHUeBv60Rw"
+        },
+        {
+          "title": "Microsofts kostenloses Plugin senkt Coding-Agent-Kosten um bis zu 31 Prozent (aus der Videobeschreibung)",
+          "summary": "Token Economizer ist ein kostenloses Open-Source-Tool aus Microsofts Forschungsteam. Es blendet Werkzeuge aus, die ein KI-Agent ohnehin nicht nutzt, und senkt so den Tokenverbrauch. In Microsofts eigenen Tests sanken die Kosten um 18 bis 31 Prozent, bei Claude Code mit Sonnet 5 um 23,6 Prozent. Es funktioniert mit Claude Code, Codex und Copilot CLI, ohne dass sich die Arbeitsweise ändert.",
+          "source": "RoboNuggets",
+          "url": "https://www.youtube.com/watch?v=biAcQfBqL6w"
+        },
+        {
+          "title": "Ein kostenloses Spotify Wrapped für das eigene Claude-Code-Jahr (aus der Videobeschreibung)",
+          "summary": "Claude Wrapped ist ein freies GitHub-Skript, das den lokal gespeicherten Chatverlauf von Claude Code ausliest und daraus eine Kartenübersicht im Stil von Spotify Wrapped baut. Es zeigt die Zahl der gesendeten Prompts, die meistgenutzten Tools und Projekte sowie die produktivste Stunde und den produktivsten Tag. Aus diesen Mustern leitet das Skript zusätzlich eine Art Nutzer-Persona ab.",
+          "source": "RoboNuggets",
+          "url": "https://www.youtube.com/watch?v=-B6kj-wfrAg"
+        }
+      ]
+    },
+    {
+      "id": "berlin",
+      "title": "Berlin",
+      "items": [
+        {
+          "title": "Linke-Politiker Filips wird neuer Bürgermeister in Treptow-Köpenick",
+          "summary": "Die Bezirksverordnetenversammlung wählte Guido Filips zum neuen Bezirksbürgermeister, einer der ersten konkreten Machtwechsel auf Bezirksebene nach der Berlin-Wahl.",
+          "source": "rbb24",
+          "url": "https://www.rbb24.de/politik/berlin-wahl-2026/bvv/treptow-koepenick-guido-filips-linke-neuer-bezirksbuergermeister.html"
+        },
+        {
+          "title": "Checkpoint-Glosse: Verwaltungsreform verliert sich im Behörden-Pingpong",
+          "summary": "Senat und Bezirke streiten über eine neue Einigungsstelle zwischen beiden Ebenen, was der Tagesspiegel-Checkpoint als Sinnbild für die Schwerfälligkeit der Berliner Verwaltung beschreibt.",
+          "source": "Tagesspiegel Berlin",
+          "url": "https://www.tagesspiegel.de/checkpoint/es-lebe-das-behorden-pingpong-verwaltungsreform-offenbar-von-kafka-verfasst-16394457.html"
+        },
+        {
+          "title": "Berliner CDU streitet über ihren Umgang mit der AfD",
+          "summary": "Nach der AfD-Wahl eines Ministerpräsidenten in Sachsen-Anhalt diskutiert die Berliner CDU um Parteichef Stefan Evers ihre Linie zur AfD neu, der Ausgang gilt als offen.",
+          "source": "Tagesspiegel Berlin",
+          "url": "https://www.tagesspiegel.de/berlin/die-brandmauer-war-gut-gemeint-ist-aber-gescheitert-die-berliner-cdu-ringt-um-ihren-umgang-mit-der-afd-16392913.html"
+        },
+        {
+          "title": "Streit um Hitler-Bunker-Grundstück in Berlin-Mitte",
+          "summary": "Das Grundstück über dem einstigen Bunker der Reichskanzlei gehört einer Hamburger Unternehmerfamilie, die abreißen will, während der Verein Berliner Unterwelten per Petition den Erhalt als Denkmal fordert.",
+          "source": "Tagesspiegel Berlin",
+          "url": "https://www.tagesspiegel.de/berlin/bezirke/mitte/umstrittene-abrissplane-grundstuck-mit-hitler-bunker-gehort-prominenter-hamburger-unternehmerfamilie-16392031.html"
+        }
+      ]
+    },
+    {
+      "id": "germany",
+      "title": "Deutschland",
+      "items": [
+        {
+          "title": "Bundestag beschließt Pflegereform mit höheren Beiträgen",
+          "summary": "Das Pflegeneuordnungsgesetz soll ab 2027 die Beiträge der Pflegeversicherung stabilisieren und ein erwartetes Milliardendefizit ausgleichen.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/was-sich-bei-der-pflege-aendert-bundestag-100.html"
+        },
+        {
+          "title": "Erste Ministerpräsidentenkonferenz mit AfD-Beteiligung",
+          "summary": "Die Länderchefs suchten beim ersten Treffen mit dem neuen AfD-Ministerpräsidenten Sachsen-Anhalts eine gemeinsame Linie, ohne politisch mit der AfD zusammenzuarbeiten, Kanzler Merz sprach von einer sachlichen Atmosphäre.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/mpk-siegmund-100.html"
+        },
+        {
+          "title": "SPD-Vorsitz: Klingbeil erwägt Rückzug, Schwesig kandidiert",
+          "summary": "Laut ARD-Hauptstadtstudio hat Klingbeil Bremens Bürgermeister Bovenschulte als möglichen Nachfolger angesprochen, gleichzeitig kandidiert Mecklenburg-Vorpommerns Regierungschefin Schwesig offiziell für den Parteivorsitz.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-klingbeil-bovenschulte-100.html"
+        },
+        {
+          "title": "Sachsen-Anhalts neue AfD-Regierung verhängt Haushaltssperre",
+          "summary": "Der neue Finanzminister nennt die Haushaltslage ernst und stoppt alle nicht zwingend nötigen Ausgaben, die AfD-Fraktion will zudem die Medienstaatsverträge zum Rundfunk kündigen.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/kurth-haushaltssperre-100.html"
+        }
+      ]
+    },
+    {
+      "id": "europe",
+      "title": "Europa",
+      "items": [
+        {
+          "title": "Von der Leyen verzichtet auf dritte Amtszeit als EU-Kommissionschefin",
+          "summary": "Die Kommissionspräsidentin will nach Ende ihrer Amtszeit 2029 mehr Zeit mit Kindern und Enkeln verbringen, die Nachfolge ist bislang völlig offen.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/eu-kommission-von-der-leyen-amtszeit-100.html"
+        },
+        {
+          "title": "EU verschiebt Entscheidung über Billionen-Haushalt auf Januar",
+          "summary": "Monatelange Verhandlungen über den künftigen EU-Haushalt von bis zu zwei Billionen Euro endeten ohne Einigung, die zusätzliche Zeit dürfte laut Diplomaten vor allem mehr Unsicherheit bringen.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/eu-gipfel-verschoben-100.html"
+        },
+        {
+          "title": "EU einigt sich auf Vorfahrt für Militärtransporte im Krisenfall",
+          "summary": "Künftig sollen Panzerzüge im Krisenfall Vorrang vor Personenzügen haben, Deutschland übernimmt bei dem neuen Notfallsystem eine Schlüsselrolle.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/eu-militaertransporte-krisenfall-102.html"
+        },
+        {
+          "title": "Ukrainische Unternehmen produzieren unter ständigem Beschuss weiter",
+          "summary": "Luftangriffe, ausgefallene Zulieferer und zerstörte Transportwege zwingen Firmen in der Ukraine zu neuen Strategien, darunter engere Kooperation untereinander.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-unternehmen-aufrechterhaltung-produktion-100.html"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "Welt",
+      "items": [
+        {
+          "title": "Eisenkot löst Netanjahu als israelischen Regierungschef ab",
+          "summary": "Der frühere Generalstabschef gewann die Vertrauensabstimmung im Parlament mit 58 zu 50 Stimmen und wurde vereidigt, er verspricht einen politischen Neuanfang nach Netanjahus langer Amtszeit.",
+          "source": "tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/asien/eisenkot-wird-premier-in-israel-100.html"
+        },
+        {
+          "title": "Zyklon Kaani löst Notstand auf den Malediven aus",
+          "summary": "Nach Überschwemmungen in Sri Lanka erreicht der Wirbelsturm die Malediven, die daraufhin den nationalen Notstand ausrufen.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Mutmaßlicher Drohnenanschlag auf Kolumbiens Präsidenten",
+          "summary": "Bei einem Besuch des Präsidenten explodierte eine Drohne und tötete eine Frau, de la Espriella spricht von einem Attentatsversuch ehemaliger FARC-Rebellen.",
+          "source": "tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/amerika/kolumbien-drohnenangriff-100.html"
+        },
+        {
+          "title": "Australiens Social-Media-Verbot für Minderjährige zeigt kaum Wirkung",
+          "summary": "Trotz des Verbots sind weiterhin viele Jugendliche auf den Plattformen aktiv, die Regierung erhöht deshalb die Strafen für Tech-Konzerne, Tiktok muss als erstes zahlen.",
+          "source": "tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/ozeanien/social-media-verbot-australien-106.html"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Märkte & Makro",
+      "items": [
+        {
+          "title": "Deutsche Inflation sinkt im November auf 2,6 Prozent",
+          "summary": "Nach 2,8 Prozent im Oktober und 3,3 Prozent im September schwächte sich der Anstieg der Verbraucherpreise den zweiten Monat in Folge ab, Destatis nennt sinkende Ölpreise als einen Grund.",
+          "source": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"
+        },
+        {
+          "title": "Fed erhöht Leitzins trotz Inflationssorgen, Trump schimpft",
+          "summary": "Fed-Chef Kevin Warsh war Trumps Wunschkandidat, senkte den Leitzins entgegen dessen Forderung aber nicht, sondern erhöhte ihn, Trump reagierte mit scharfer Kritik an der Notenbank.",
+          "source": "tagesschau Wirtschaft",
+          "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/leitzinserhoehung-trump-us-notenbank-100.html"
+        },
+        {
+          "title": "Fed-Entscheid schickt Dax und Wall Street auf Talfahrt",
+          "summary": "Der Dax schloss nach der US-Zinserhöhung unter der 26.000-Punkte-Marke, Dow, S&P 500 und Nasdaq fielen ebenfalls deutlich, hohe US-Inflationsdaten und KI-Sorgen belasteten zusätzlich.",
+          "source": "Handelsblatt Finanzen",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-verliert-nach-fed-entscheid-und-schliesst-unter-26.000er-marke/100276614.html"
+        },
+        {
+          "title": "Nvidia-Sorgen und schwacher Yen belasten asiatische Börsen",
+          "summary": "Besonders Chipwerte in Taiwan, Südkorea und Japan verlieren nach dem Kursrutsch an der Wall Street deutlich, der schwache Yen weckt zudem Spekulationen über ein Eingreifen am Devisenmarkt.",
+          "source": "Handelsblatt Finanzen",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/nikkei-kospi-der-yen-nvidia-verspielt-huang-bonus-ostasiens-boersen-sacken-ab/100276933.html"
+        }
+      ]
+    },
+    {
+      "id": "ecom",
+      "title": "E-Com, Deals & M&A",
+      "items": [
+        {
+          "title": "Proptech McMakler übernimmt Konkurrenten Homeday",
+          "summary": "Mit der Übernahme bündelt McMakler zwei der bekanntesten deutschen Online-Immobilienmakler zu einem Anbieter.",
+          "source": "deutsche-startups.de",
+          "url": "https://www.deutsche-startups.de/2026/12/10/florian-seibel-super-angel-flix-gostudent-mcmakler-homeday-escape-velocity/"
+        },
+        {
+          "title": "Black Forest Labs kauft Zürcher Robotik-Start-up Mimic",
+          "summary": "Das für Bild-KI bekannte deutsche Unternehmen expandiert für einen dreistelligen Millionenbetrag in die Robotik, laut Berichten die bisher größte Übernahme dieser Art in Europa.",
+          "source": "t3n",
+          "url": "https://t3n.de/news/black-forest-labs-zuericher-robotik-start-up-mimic-millionenbetrag-1778102/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+        },
+        {
+          "title": "Birkenstocks Boston-Clog bremst laut CEO das US-Geschäft",
+          "summary": "Der Klassiker verdrängt laut CEO Oliver Reichert anderswo erfolgreiche neuere Modelle und wird so zum 'Monster' für die US-Sparte, zugleich seien US-Konsumenten derzeit besonders vorsichtig.",
+          "source": "Retail Dive",
+          "url": "https://www.retaildive.com/news/birkenstock-boston-clog-monster-us-business-q4-earnings-sales-growth/876937/"
+        },
+        {
+          "title": "DTC-Möbelmarke Lovesac startet Turnaround-Plan",
+          "summary": "Nach einem schwachen dritten Quartal mit verfehlten Erwartungen soll der Plan den Wettbewerbswert der Marke wiederherstellen, nachlassende Nachfrage und hohe Transportkosten belasteten das Ergebnis.",
+          "source": "Retail Dive",
+          "url": "https://www.retaildive.com/news/lovesac-turnaround-plan-restore-competitive-value-q3/876968/"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "Supplements & Beauty",
+      "items": [
+        {
+          "title": "Niederlande kippt geplantes Ashwagandha-Blatt-Verbot",
+          "summary": "Die Regierung zog ihren Vorschlag zurück, Ashwagandha-Blätter in Nahrungsergänzungsmitteln zu verbieten, Branchenverbände kritisierten die zugrunde liegende 'Wurzel gut, Blatt schlecht'-Annahme als wissenschaftlich nicht belegt.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/10/significant-work-remains-as-netherlands-withdraws-proposed-ashwagandha-leaf-ban/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "MyProtein lässt beim GLP-1-Trend das Regal statt die Verpackung sprechen",
+          "summary": "Während viele Supplement-Marken mit riskanten Abnehm-Aussagen auf der Verpackung werben, platziert MyProtein entsprechende Botschaften gezielt im Regal statt auf dem Pack.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/10/on-the-shelf-but-off-the-pack-myproteins-glp-1-strategy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "dm setzt sich vor Gericht mit Versandapotheke über Tschechien durch",
+          "summary": "Das Karlsruher Gericht wies Einwände gegen das dm-med-Modell über eine tschechische Versandapotheke zurück, Kritiker sehen darin eine Aushöhlung der Vor-Ort-Versorgung durch stationäre Apotheken.",
+          "source": "apotheke adhoc",
+          "url": "https://www.apotheke-adhoc.de/nachrichten/detail/markt/dm-justiz-irrtum-mit-ansage/"
+        },
+        {
+          "title": "Apothekenreform 2027: Fixum steigt auf 9,50 Euro",
+          "summary": "Ab Januar dürfen Apotheken zudem wieder Skonto verhandeln und mehr Impfungen sowie pharmazeutische Dienstleistungen anbieten, zugleich kommt die Möglichkeit zur Rx-Abgabe.",
+          "source": "apotheke adhoc",
+          "url": "https://www.apotheke-adhoc.de/nachrichten/detail/politik/fixum-rx-abgabe-kassenabschlag-das-kommt-2027/"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI & Tech",
+      "items": [
+        {
+          "title": "Nvidia-Chef Huang will Besitz an ausgelieferten KI-Systemen behalten",
+          "summary": "Als Reaktion auf Vorwürfe zum Chip-Schmuggel nach China kündigte Jensen Huang vor dem US-Kongress eine neue Compliance-Politik an, Nvidia soll Eigentümer der an Cloud-Anbieter gelieferten Systeme bleiben, um deren Nutzung nachverfolgen zu können.",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+        },
+        {
+          "title": "EU will Online-Handel und Plattformen schärfer prüfen",
+          "summary": "Der geplante European Product Act erfasst auch Software und KI und ändert Regeln fürs Refurbishing, umstritten sind vor allem neue Pflichten für Online-Marktplätze.",
+          "source": "heise",
+          "url": "https://www.heise.de/news/Produktpass-und-Plattform-Checks-EU-will-Online-Handel-schaerfer-pruefen-11556708.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+        },
+        {
+          "title": "KI-Modell Claude findet in alten Teleskopdaten Zwergplaneten-Kandidaten",
+          "summary": "Ein Doktorand schickte Anthropics Claude Fable 5.2 eigentlich auf die Suche nach einem neunten Planeten, stattdessen entdeckte das Modell einen mutmaßlichen Zwergplaneten, den parallel auch ein MIT-Team fand.",
+          "source": "t3n",
+          "url": "https://t3n.de/news/mutmasslichen-zwergplaneten-claude-1777887/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+        },
+        {
+          "title": "Datenleck beim Portal NIUS: Kunden- und Zahlungsdaten abgeflossen",
+          "summary": "Mehrere tausend Datensätze mit Kontonummern und Verträgen waren betroffen, mutmaßlich griffen Aktivisten über eine alte Sicherheitslücke an.",
+          "source": "heise",
+          "url": "https://www.heise.de/news/Neues-Leck-beim-Portal-NIUS-Kunden-und-Bezahldaten-abgeflossen-11556766.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+        }
+      ]
+    }
+  ],
+  "topic": {
+    "field": "Berlin",
+    "title": "Der Ost-Ampelmann: Wie eine DDR-Verkehrsfigur zur Berlin-Ikone wurde",
+    "body": "Die rundliche Figur mit Hut, die an vielen Berliner Ampeln steht, geht auf den DDR-Verkehrspsychologen Karl Peglau zurück. 1961 entwarf er das Ost-Ampelmännchen, weil er annahm, Kinder würden auf eine sympathische Gestalt besser reagieren als auf ein abstraktes Symbol. Nach der Wiedervereinigung sollte die Figur im Zuge der Vereinheitlichung der Verkehrszeichen verschwinden, denn die westdeutschen Ampelmännchen waren schlanker und trugen keinen Hut. Eine Bürgerinitiative um den Verkehrsplaner Markus Heckhausen verhinderte das in den neunziger Jahren und rettete die Figur zunächst an Ost-Berliner Ampeln. Heckhausen gründete später die Firma Ampelmann GmbH und machte aus der Verkehrsfigur eine Marke für Gummibärchen, Textilien und Souvenirs. Damit zählt der Ampelmann zu den seltenen DDR-Erfindungen, die sich nach 1990 wirtschaftlich durchsetzten, während fast alle anderen ostdeutschen Konsumprodukte vom Markt verschwanden.",
+    "links": [
+      "https://de.wikipedia.org/wiki/Ampelmännchen",
+      "https://en.wikipedia.org/wiki/Ampelm%C3%A4nnchen"
+    ]
+  }
+}
