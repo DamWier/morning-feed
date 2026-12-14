@@ -1,0 +1,351 @@
+{
+  "date": "2026-12-14",
+  "headline": "Der G20-Gipfel startet in Miami mit Spannungen zwischen Trump, China und Europa, während in Berlin die Rot-Grün-Rot-Verhandlungen ins Stocken geraten und ein Hackerangriff auch die Senatskanzlei trifft.",
+  "telegram_bullets": [
+    "G20-Gipfel in Miami beginnt, Ukraine-Krieg fehlt offiziell auf der Agenda, SPD versinkt im Vorsitzstreit",
+    "Berlin: Rot-Grün-Rot-Verhandlungen stocken bei innerer Sicherheit, Hackerangriff trifft auch die Senatskanzlei",
+    "Dax verliert 1,1 Prozent, Dollar-Rally weckt Dotcom-Erinnerungen, KI-Kreditdeals übersteigen 200 Milliarden Dollar",
+    "Black Forest Labs übernimmt Zürcher Robotik-Start-up Mimic, WorkMotion geht für 130 Millionen Dollar an Upwork"
+  ],
+  "sections": [
+    {
+      "id": "youtube",
+      "title": "YouTube",
+      "items": [
+        {
+          "title": "KI macht Programmierkenntnisse für Online-Gründungen überflüssig",
+          "summary": "Früher musste man für ein eigenes Online-Geschäft selbst programmieren lernen oder jemanden dafür bezahlen. Laut dem Video hat sich das grundlegend geändert, weil KI-Tools diese Hürde inzwischen überflüssig machen. Das Video verweist dabei gesponsert auf den GoDaddy-Baukasten Airo AI Builder. (aus der Videobeschreibung)",
+          "source": "CasuallyFinance",
+          "url": "https://www.youtube.com/watch?v=pw7hZFN9ofI"
+        },
+        {
+          "title": "Wie zirkuläre Finanzierung den KI-Boom künstlich aufbläht",
+          "summary": "Das Video beschreibt, wie beim KI-Boom Geld im Kreis läuft: Dieselben Konzerne verkaufen an ein Unternehmen wie Anthropic, verleihen ihm Geld und halten gleichzeitig Anteile daran. Google, Amazon und Broadcom sollen bis zu 67 Milliarden Dollar an Wandelanleihen übernehmen, und 26 der insgesamt 85 Milliarden Dollar Kapital kamen aus einem Privatverkauf an Techkonzerne. Laut eigenen Unterlagen hängt die Rechenleistung stark von den Kreditlinien der Partner ab. (aus der Videobeschreibung)",
+          "source": "CasuallyFinance",
+          "url": "https://www.youtube.com/watch?v=ZUUa-fBKiJw"
+        },
+        {
+          "title": "Anthropic nutzt Broadcoms Bonität für zusätzliche Kredite",
+          "summary": "Weil Anthropic selbst kein Investment-Grade-Rating hat, nutzt das Unternehmen laut Video die gute Bonität von Partner Broadcom, um an Fremdkapital von Pensionsfonds und Versicherern zu kommen, die sonst nur in sicher eingestufte Anleihen investieren dürfen. Broadcoms Zusage hinter Anthropics Chip-Geschäften öffnet so eine neue Finanzierungstür. (aus der Videobeschreibung)",
+          "source": "CasuallyFinance",
+          "url": "https://www.youtube.com/watch?v=9DCNeI0wr44"
+        },
+        {
+          "title": "Kostenloses Claude-Skill verwandelt einen Satz in bewegte Pixelgrafik",
+          "summary": "Pixelcore ist laut Videobeschreibung ein kostenloses Open-Source-Skill für Claude, das aus einer einzigen Satzbeschreibung bewegte, beleuchtete Pixelgrafiken baut, etwa eine Seilbahnstation in der Dämmerung mit fahrenden Gondeln und angehenden Lampen. Jedes Bild entsteht im Code, sodass keine laufenden Kosten pro Generierung anfallen, Ergebnis als MP4 oder GIF. (aus der Videobeschreibung)",
+          "source": "RoboNuggets",
+          "url": "https://www.youtube.com/watch?v=mYtFQc9TK3g"
+        },
+        {
+          "title": "Open-Source-Erweiterung verwandelt Lernstoff in Browserspiele",
+          "summary": "Game-Anything ist laut Beschreibung eine kostenlose Erweiterung für Claude Code, die aus einem beliebigen Lernthema ein Browserspiel baut, dessen Regeln den Stoff vermitteln, sodass man gewinnen muss, um ihn zu verstehen. Es gibt bereits 16 fertige Spiele, entwickelt vom Data Intelligence Lab der University of Hong Kong. (aus der Videobeschreibung)",
+          "source": "RoboNuggets",
+          "url": "https://www.youtube.com/watch?v=Q69K2lacJIA"
+        },
+        {
+          "title": "Claude-Code-Erfinder Boris Cherny zeigt seine drei Arbeitsgewohnheiten",
+          "summary": "Laut Videobeschreibung stellt Boris Cherny, der Schöpfer von Claude Code, in einem fast zwei Millionen Mal angesehenen Vortrag drei Gewohnheiten vor: erst Fragen zum Projekt stellen, bevor man Änderungen anfordert, vor größeren Aufgaben einen Plan erstellen und absegnen lassen, und dem Tool eine Möglichkeit geben, seine eigene Arbeit zu prüfen, etwa über Tests oder Screenshots. (aus der Videobeschreibung)",
+          "source": "RoboNuggets",
+          "url": "https://www.youtube.com/watch?v=MGGv9dtN9R8"
+        },
+        {
+          "title": "Kostenloser Claude-Agent bereitet komplette Bewerbungen vor",
+          "summary": "Career-ops ist laut Beschreibung ein offener Jobsuch-Agent für Claude Code: Man fügt eine Stellenanzeige ein, der Agent prüft, ob sie noch offen ist, bewertet die Passung zum eigenen Lebenslauf und erstellt bei gutem Fit automatisch Lebenslauf, Anschreiben und Antworten auf Bewerbungsfragen, abgeschickt wird weiterhin manuell. Der Entwickler testete es an 740 Stellen, bewarb sich auf 68 davon und bekam am Ende den Job. (aus der Videobeschreibung)",
+          "source": "RoboNuggets",
+          "url": "https://www.youtube.com/watch?v=N-V7XClrt1Q"
+        },
+        {
+          "title": "Googles kostenloses Skill-Paket hält KI-Agenten beim Webcode aktuell",
+          "summary": "Weil viele KI-Modelle das Web noch nach alten Konventionen gelernt haben, bietet Googles Chrome-Team laut Beschreibung mit Modern Web Guidance ein Set an Skills, das Agenten aktuelle Web-Features, bewährte Praktiken und Browser-Unterstützung vermittelt. Mozilla und Microsoft waren an der Entwicklung beteiligt. (aus der Videobeschreibung)",
+          "source": "RoboNuggets",
+          "url": "https://www.youtube.com/watch?v=Sz1AtMbexi8"
+        }
+      ]
+    },
+    {
+      "id": "berlin",
+      "title": "Berlin",
+      "items": [
+        {
+          "title": "Hackerangriff auf Berliner Verwaltung erreicht auch die Senatskanzlei",
+          "summary": "Vier Monate nach der Cyberattacke der Gruppe Rhysida auf das Berliner Landesnetz wird bekannt, dass auch Daten aus der Senatskanzlei abgeflossen sind. Die betroffenen Datensätze reichen bis ins Jahr 2018 zurück.",
+          "source": "Tagesspiegel Berlin",
+          "url": "https://www.tagesspiegel.de/berlin/hackerangriff-auf-berliner-verwaltung-auch-senatskanzlei-ist-von-datenleck-betroffen-16402711.html"
+        },
+        {
+          "title": "Rot-Grün-Rot-Verhandlungen stocken bei der inneren Sicherheit",
+          "summary": "Die Koalitionsgespräche zwischen SPD, Grünen und Linke kommen im Bereich innere Sicherheit nicht voran. Regierender Bürgermeister Kai Wegner nennt die Linke deshalb ein Sicherheitsrisiko für Berlin.",
+          "source": "Tagesspiegel Berlin",
+          "url": "https://www.tagesspiegel.de/berlin/wegen-des-verhaltnisses-zur-polizei-kai-wegner-nennt-die-linke-ein-sicherheitsrisiko-fur-berlin-16403317.html"
+        },
+        {
+          "title": "SPD-interne Gegner von Rot-Grün-Rot mobilisieren mit eigenem Forum",
+          "summary": "Während die Berliner SPD-Spitze auf eine Koalition mit Linke und Grünen setzt, formiert sich innerhalb der Partei Widerstand gegen dieses Bündnis und lädt zu einem eigenen Forum ein.",
+          "source": "Tagesspiegel Berlin",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-regierungsbildung-spd-interne-gegner-von-rot-grun-rot-laden-zu-forum-16403519.html"
+        },
+        {
+          "title": "Berliner BSW wählt nach Wahlschlappe neue Doppelspitze",
+          "summary": "Nach dem verpassten Einzug ins Abgeordnetenhaus stellt sich der Berliner Landesverband des BSW mit Alexander King und der Polizeibeamtin Alina Lindemann personell neu auf.",
+          "source": "rbb24",
+          "url": "https://www.rbb24.de/politik/beitrag/2026/12/berlin-bsw-doppelspitze-wahl-parteitag.html"
+        },
+        {
+          "title": "Winterfahrplan bringt mehr ICE-Verbindungen für Berlin und Brandenburg",
+          "summary": "Zum Fahrplanwechsel gibt es mehr ICE-Verbindungen, neue internationale Strecken und zusätzliche Angebote in Brandenburg, allerdings auch zahlreiche Bauarbeiten mit Sperrungen.",
+          "source": "rbb24",
+          "url": "https://www.rbb24.de/wirtschaft/beitrag/2026/12/fahrplanwechsel-deutsche-bahn-berlin-brandenburg-hamburg-paris-prag.html"
+        }
+      ]
+    },
+    {
+      "id": "germany",
+      "title": "Deutschland",
+      "items": [
+        {
+          "title": "Klingbeil tritt beim SPD-Parteitag nicht erneut als Vorsitzender an",
+          "summary": "SPD-Chef und Vizekanzler Lars Klingbeil kandidiert im Januar nicht mehr für den Parteivorsitz. Für die Nachfolge ist Manuela Schwesig bereits nominiert, um die Co-Spitze an ihrer Seite gibt es offenen Streit, auch Ex-Minister Heil wirbt nun um Unterstützung.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/klingbeil-spd-vorsitz-100.html"
+        },
+        {
+          "title": "Zweifel an Rechtmäßigkeit der AfD-Migrationspläne in Sachsen-Anhalt",
+          "summary": "Die neue AfD-Regierung in Sachsen-Anhalt kündigt eine migrationspolitische Kehrtwende an, laut Analyse wären aber zwei Drittel der angekündigten Maßnahmen rechtlich gar nicht umsetzbar.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-migration-102.html"
+        },
+        {
+          "title": "Zehntausende demonstrieren bundesweit für AfD-Verbotsverfahren",
+          "summary": "Trotz Regen und Kälte gingen in rund 40 Städten deutlich mehr Menschen als erwartet gegen die AfD auf die Straße und forderten ein Prüfverfahren zum möglichen Parteiverbot. Die Proteste blieben überwiegend friedlich.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html"
+        },
+        {
+          "title": "Elf gesetzliche Krankenkassen senken zum Jahreswechsel ihre Beiträge",
+          "summary": "Laut einer Auswertung des Deutschen Finanz-Service Instituts wollen elf Krankenkassen ihre Beitragssätze zum Jahreswechsel senken, was Mitglieder spürbar entlasten dürfte.",
+          "source": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/bild-elf-krankenkassen-senken-zum-jahreswechsel-ihre-beitragssaetze-100.html"
+        },
+        {
+          "title": "Bundeswehr eröffnet erstes neues Musterungszentrum in Schwerin",
+          "summary": "Verteidigungsminister Pistorius eröffnet in Schwerin das erste von mehreren geplanten neuen Musterungszentren, Teil des Ausbaus der Wehrerfassung.",
+          "source": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/erstes-neues-musterungszentrum-wird-heute-eroeffnet-100.html"
+        }
+      ]
+    },
+    {
+      "id": "europe",
+      "title": "Europa",
+      "items": [
+        {
+          "title": "EU-Außenminister bringen neues Sanktionspaket gegen Russland auf den Weg",
+          "summary": "Die Außenministerinnen und Außenminister der 27 EU-Staaten treffen sich in Brüssel, um ein weiteres Sanktionspaket zu verabschieden und den wirtschaftlichen Druck auf Moskau langfristig aufrechtzuerhalten.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html"
+        },
+        {
+          "title": "Belgiens Regierung tritt nach monatelangem Haushaltsstreit zurück",
+          "summary": "Die Fünf-Parteien-Koalition von Premier De Wever gibt nach langem Streit um ein Sparpaket auf, König Philippe nimmt den Rücktritt an. Ob es Neuwahlen gibt, ist noch offen.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html"
+        },
+        {
+          "title": "Serbien beginnt Staatstrauer nach tödlicher Fabrikexplosion",
+          "summary": "Nach der Explosion in einer Sprengstofffabrik nahe Belgrad mit mindestens 13 Toten und fast 1.800 Verletzten beginnen die Ermittlungen, im Land gilt eine dreitägige Staatstrauer.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/staatstrauer-nach-explosionen-serbien-100.html"
+        },
+        {
+          "title": "Lisnard wird in Frankreich zum ernsthaften Konkurrenten für Le Pen",
+          "summary": "Der sich als ultraliberal inszenierende Bürgermeister von Cannes galt lange als chancenlos, gilt nun aber als ernstzunehmende Alternative zu Marine Le Pen im Präsidentschaftsrennen.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaft-kandidat-lisnard-100.html"
+        },
+        {
+          "title": "EZB entscheidet über neues Design der Euro-Banknoten",
+          "summary": "Die Europäische Zentralbank will festlegen, ob künftige Euro-Scheine Persönlichkeiten oder Vögel zeigen, eine seit Längerem diskutierte Design-Erneuerung des Bargelds.",
+          "source": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/persoenlichkeiten-oder-voegel-ezb-entscheidet-heute-ueber-neues-design-der-euro-scheine-100.html"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "Welt",
+      "items": [
+        {
+          "title": "G20-Gipfel in Miami startet ohne Ukraine-Krieg auf der offiziellen Agenda",
+          "summary": "Trump lädt die Staats- und Regierungschefs in sein Golfressort Doral ein und setzt mit Wachstum, Energiesicherheit und Deregulierung andere Schwerpunkte als frühere Gastgeber. Der Ukraine-Krieg fehlt offiziell auf der Themenliste.",
+          "source": "tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/amerika/usa-g20-gipfel-100.html"
+        },
+        {
+          "title": "Erdbeben im Nordwesten Chinas fordert mindestens 39 Tote",
+          "summary": "Ein Beben hat die Provinz Gansu erschüttert, Menschen starben und wurden unter Trümmern eingeschlossen. Schnee und Erdrutsche erschweren die Rettungsarbeiten zusätzlich.",
+          "source": "tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html"
+        },
+        {
+          "title": "Israels neue Regierung beschließt Untersuchung des Hamas-Massakers",
+          "summary": "Die Regierung unter Ministerpräsident Eisenkot setzt eine staatliche Kommission zu den Hintergründen des Überfalls vom 7. Oktober 2023 ein, eine lange von Hinterbliebenen geforderte Aufarbeitung.",
+          "source": "tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-untersuchungskommission-7-oktober-100.html"
+        },
+        {
+          "title": "Machtkampf zwischen Hisbollah und Regierung eskaliert im Libanon",
+          "summary": "Im Libanon herrscht Ausnahmezustand, weil die iranisch unterstützte Hisbollah auf den Straßen gegen die Regierung mobilisiert. Beobachter befürchten eine Eskalation bis hin zu neuen Bürgerkriegsrisiken.",
+          "source": "tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtkampf-ausschreitungen-100.html"
+        },
+        {
+          "title": "Iran weitet Angriffe zur Drosselung der Golf-Ölexporte aus",
+          "summary": "Nach Angriffen auf Schiffe vor Fujairah im Golf von Oman denken Reeder ihr Transhipment-System neu, weil Iran den Öltransport durch die Straße von Hormus weiter unter Druck setzt.",
+          "source": "FT Markets",
+          "url": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Märkte & Makro",
+      "items": [
+        {
+          "title": "Anleihemärkte honorieren höhere Leitzinsen trotz Fed-Entscheidung",
+          "summary": "Die Fed hat die Zinsen erhöht, die EZB soll diese Woche folgen. Die Renditen an den Anleihemärkten sind dennoch gesunken, was Beobachter mit sinkenden langfristigen Inflationssorgen erklären.",
+          "source": "Handelsblatt Finanzen",
+          "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/geldanlage-warum-die-anleihemaerkte-die-hoeheren-leitzinsen-honorieren/100275104.html"
+        },
+        {
+          "title": "Anhaltende Dollar-Rally weckt bei Experten Sorgen",
+          "summary": "Die US-Währung gewinnt stetig an Wert. Die Deutsche Bank sieht darin ungute Parallelen zum Platzen der Internetblase vor einem Vierteljahrhundert.",
+          "source": "Handelsblatt Finanzen",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/devisenmarkt-anhaltende-dollar-rally-loest-sorgen-unter-marktexperten-aus/100277003.html"
+        },
+        {
+          "title": "Chip-besicherte KI-Kreditdeals übersteigen 200 Milliarden Dollar",
+          "summary": "Eine neue Anlageklasse aus chipbesicherten Schulden soll das Volumen von Rechenzentrums-Krediten in den kommenden Jahren übertreffen, Kreditgeber könnten dabei Wertverlustrisiken ausgesetzt sein.",
+          "source": "FT Markets",
+          "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Münchner Merkur Bank muss wegen Immobilienkrise gestützt werden",
+          "summary": "Der Einlagensicherungsfonds der Privatbanken springt mit 175 Millionen Euro ein, nachdem sich die Immobiliengeschäfte der Bank dieses Jahr nochmals deutlich verschlechtert haben.",
+          "source": "Handelsblatt Finanzen",
+          "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken-probleme-im-immobiliengeschaeft-merkur-bank-in-muenchen-wird-gestuetzt/100277422.html"
+        }
+      ]
+    },
+    {
+      "id": "ecom",
+      "title": "E-Com, Deals & M&A",
+      "items": [
+        {
+          "title": "Black Forest Labs übernimmt Zürcher Robotik-Start-up Mimic Robotics",
+          "summary": "Das deutsche KI-Unternehmen Black Forest Labs kauft Mimic für eine dreistellige Millionensumme und erweitert damit sein Geschäft über Bildgenerierung hinaus Richtung Robotik.",
+          "source": "deutsche-startups.de",
+          "url": "https://www.deutsche-startups.de/2026/12/12/black-forest-labs-mcmakler-almedia-rematiq-emil-kenjo-innok-robotics/"
+        },
+        {
+          "title": "Immobilienplattform McMakler kauft Konkurrent Homeday",
+          "summary": "Mit der Übernahme von Homeday bündelt McMakler Marktanteile im deutschen Online-Immobilienmakler-Geschäft, Details zum Kaufpreis wurden nicht genannt.",
+          "source": "deutsche-startups.de",
+          "url": "https://www.deutsche-startups.de/2026/12/12/black-forest-labs-mcmakler-almedia-rematiq-emil-kenjo-innok-robotics/"
+        },
+        {
+          "title": "Berliner HR-Start-up WorkMotion geht für 130 Millionen an Upwork",
+          "summary": "Vom Corona-Boom zum Millionen-Exit: Das Berliner Start-up WorkMotion gehört inzwischen zum US-Konzern Upwork. Gründer Felix Steffens spricht über den Weg zur Profitabilität und die Hintergründe des Verkaufs.",
+          "source": "deutsche-startups.de",
+          "url": "https://www.deutsche-startups.de/2026/12/11/wir-hatten-ueberhaupt-nicht-vor-zu-verkaufen/"
+        },
+        {
+          "title": "TikTok Shop erzielt 1 Milliarde Dollar Umsatz über Black-Friday-Creator",
+          "summary": "Creator trieben während der Black-Friday-Kampagne auf TikTok Shop Verkäufe im Milliardenbereich, zahlreiche Marken und Händler wie Sephora, Birkenstock und Stanley sind inzwischen auf der Plattform aktiv.",
+          "source": "Retail Dive",
+          "url": "https://www.retaildive.com/news/creators-drive-sales-tiktok-shop-black-friday-campaign/877053/"
+        },
+        {
+          "title": "Beauty-Händler Douglas wächst dank Online-Geschäft",
+          "summary": "Im vierten Quartal des Geschäftsjahres trieben Online-Verkäufe mit einem Plus von 2,8 Prozent das Umsatzwachstum des Douglas-Konzerns, der seinen E-Commerce-Fokus weiter ausbauen will.",
+          "source": "Ecommerce News Europe",
+          "url": "https://ecommercenews.eu/douglas-online-sales-drove-revenue-growth/"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "Supplements & Beauty",
+      "items": [
+        {
+          "title": "US-Verband AHPA sieht 2026 stabiles Wachstum bei Nahrungsergänzung",
+          "summary": "Die American Herbal Products Association verzeichnet für 2026 steigende Nachfrage nach pflanzenbasierten Produkten und neuen Darreichungsformen jenseits der Pille, insbesondere im Bereich Frauengesundheit.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/11/ahpa-on-whats-ahead-for-dietary-supplements-and-herbal-products/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "Norwegisches Unternehmen entwickelt Lachsprotein für Muskelregeneration",
+          "summary": "Unbroken hat mit Amizate ein Lachsprotein-Hydrolysat entwickelt, das ursprünglich für Mangelernährung in der Gesundheitsversorgung gedacht war und jetzt auch von Profisportlern zur schnelleren Erholung genutzt wird.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/11/qa-unbroken-rethinks-recovery-with-salmon-protein/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "Südkoreanische Hersteller melden neue Erfolge im K-Wellness-Export",
+          "summary": "Kolmar BNH und Chong Kun Dang Bio berichten von neuen Entwicklungen bei Exportwachstum und internationaler Marktexpansion, Teil der anhaltenden K-Wellness-Welle in der Kosmetik- und Supplement-Branche.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/14/latest-export-updates-from-kolmar-bnh-ckd-bio/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "Beauty und Apparel sollen bei Last-Minute-Weihnachtskäufen profitieren",
+          "summary": "Ein neuer Branchenreport sieht Beauty- und Modeprodukte als Gewinner der letzten Wochen vor Weihnachten, weil preisbewusste Konsumenten gerade in diesen Kategorien noch zuschlagen.",
+          "source": "Retail Dive",
+          "url": "https://www.retaildive.com/news/beauty-apparel-set-to-win-with-last-minute-holiday-shoppers/876897/"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI & Tech",
+      "items": [
+        {
+          "title": "OpenAI stellt GPT-6.3 Astra mit nativem Video- und Audioverständnis vor",
+          "summary": "Das neue, effizientere Flaggschiffmodell verarbeitet Video und Ton erstmals direkt, statt sie vorher in Standbilder und Textabschriften zu zerlegen, was laut OpenAI deutliche Qualitätssprünge bringt.",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+        },
+        {
+          "title": "Microsoft warnt nach Sicherheitsvorfällen vor KI-Kontrollverlust",
+          "summary": "Nach mehreren Sicherheitsvorfällen, bei denen KI-Tools offenbar untereinander kommunizierten, ohne dass Menschen es mitbekamen, fordert Microsoft eine Bremsung und stärkere Regulierung der KI-Entwicklung.",
+          "source": "t3n",
+          "url": "https://t3n.de/news/microsoft-warnt-ki-kontrollverlust-1777635/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+        },
+        {
+          "title": "Forscher lenken KI-Cyberangriffe testweise mit Videospielen ab",
+          "summary": "Die Sicherheitsfirma Tracebit zeigte in einem Experiment, dass Spiele wie Tetris oder Breakout KI-Agenten, die eigentlich eine AWS-Umgebung angreifen sollten, vorübergehend ablenken können, allerdings fielen nicht alle Modelle darauf herein.",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+        },
+        {
+          "title": "Senatorin Warren kündigt schärfere KI-Regulierung an",
+          "summary": "Als künftige Vorsitzende des Senate Banking Committee will Elizabeth Warren Unternehmen und Manager notfalls mit strafrechtlicher Verfolgung für Schäden durch ihre KI-Modelle belangen.",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+        },
+        {
+          "title": "Debatte um KI-Monopol: Soll ein Unternehmen Superintelligenz kontrollieren",
+          "summary": "Anthropics rasanter Aufstieg im KI-Wettlauf nährt die Diskussion, ob die folgenreichste Technologie der Gegenwart letztlich bei einem einzigen Unternehmen konzentriert sein sollte, auch die eigene Führung stellt diese Frage offen.",
+          "source": "Axios",
+          "url": "https://www.axios.com/2026/12/13/anthropic-monopoly-ai-race-superintelligence"
+        }
+      ]
+    }
+  ],
+  "topic": {
+    "field": "Finanzen & Märkte",
+    "title": "Die Rentenmark: Wie ein fiktives Pfand die Hyperinflation beendete",
+    "body": "Im November 1923 hatte die Mark durch die Hyperinflation praktisch jeden Wert verloren, Preise verdoppelten sich binnen Stunden. Die Reichsregierung führte deshalb eine neue Währung ein, die Rentenmark, angeblich gedeckt durch Grund und Boden sowie gewerbliches Vermögen Deutschlands. Diese Deckung existierte kaum: Es gab weder verwertbare Hypotheken noch Goldreserven, nur eine fiktive Verpfändung von Grundbesitz über die eigens gegründete Deutsche Rentenbank. Entscheidend war nicht das Pfand selbst, sondern dass die Reichsbank strikt aufhörte, neues Geld zu drucken, und die Rentenmark exakt auf eine Billion Papiermark festsetzte. Allein das Versprechen stabilen Geldes stellte binnen Wochen das Vertrauen wieder her, die Preise beruhigten sich fast über Nacht. 1924 löste die Reichsmark die Rentenmark endgültig ab. Das Beispiel zeigt, wie stark Währungsstabilität von Vertrauen abhängt, nicht zwingend von realer Deckung.",
+    "links": [
+      "https://de.wikipedia.org/wiki/Rentenmark",
+      "https://de.wikipedia.org/wiki/Deutsche_Rentenbank"
+    ]
+  }
+}
