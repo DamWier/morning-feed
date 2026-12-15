@@ -1,0 +1,291 @@
+{
+ "date": "2026-12-15",
+ "headline": "Beim G20-Gipfel in Miami greift Merz Russlands Außenminister Lawrow scharf an, während in Berlin die Polizei die Rigaer 94 räumt und die Börsen wegen KI-Sorgen weiter nachgeben.",
+ "telegram_bullets": [
+  "G20 in Miami: Merz attackiert Lawrow, USA schließen Handelsdeals mit Indien und Vietnam, Putin sagt Feiertags-Feuerpausen zu",
+  "Berlin: Polizei räumt Teile der Rigaer 94, SPD-Kritiker mobilisieren gegen Rot-Grün-Rot, Berliner Euro-Design verliert gegen Vögel",
+  "Wall Street und Asien fallen weiter wegen KI-Sorgen, Ifo senkt Wachstumsprognose für Deutschland",
+  "Nu Skin geht für 320 Millionen Dollar von der Börse, Dario Amodei ist Times Person of the Year"
+ ],
+ "sections": [
+  {
+   "id": "berlin",
+   "title": "Berlin",
+   "items": [
+    {
+     "title": "Berliner Entwurf verliert gegen Vögel bei neuem Euro-Design",
+     "summary": "Die EZB wählte für die neuen Euro-Scheine das Motiv „Flüsse und Vögel“, nicht den eingereichten Berliner Entwurf. Fast zehn Millionen Menschen hatten europaweit mitentschieden.",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/ezb-euroscheine-design-neu-voegel-fluesse-berlin.html"
+    },
+    {
+     "title": "Großeinsatz der Polizei bei Teilräumung der Rigaer 94",
+     "summary": "Eine Gerichtsvollzieherin prüfte am Morgen mehrere Wohnungen im linksextremen Szenetreff in Friedrichshain, begleitet von einem Polizei-Großaufgebot. Der Hauseigentümer klagt seit Jahren auf Räumung, Demonstranten formierten Protest.",
+     "source": "Tagesspiegel Berlin",
+     "url": "https://www.tagesspiegel.de/berlin/linkes-szeneobjekt-raumungseinsatz-in-rigaer-94-demonstranten-protestieren-16408778.html"
+    },
+    {
+     "title": "Berliner SPD-Mitglieder mobilisieren gegen Rot-Grün-Rot",
+     "summary": "Rund 150 Teilnehmer kamen zu einem Treffen von SPD-Kritikern der geplanten Koalition mit Linke und Grünen. Ein Mitgliedervotum soll am Ende über das Bündnis entscheiden.",
+     "source": "Tagesspiegel Berlin",
+     "url": "https://www.tagesspiegel.de/berlin/dpa-regierungsbildung-berlin-spd-politiker-trommeln-gegen-rot-grun-rot-16408506.html"
+    },
+    {
+     "title": "Kran hebt Westendbrücken-Teile über die Ringbahn",
+     "summary": "Beim Ersatzneubau der Westendbrücke hebt kurz vor Weihnachten ein 72 Meter hoher Kran Bauteile mit bis zu 200 Tonnen über die Ringbahn. Der Verkehr ist eingeschränkt.",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/westendbruecke-berlin-a100-ringbahn-verkehr-baustelle-berlin.html"
+    },
+    {
+     "title": "Weltkriegsbombe in Oranienburg wird entschärft",
+     "summary": "Bereits zum vierten Mal in diesem Jahr muss in Oranienburg eine Bombe aus dem Zweiten Weltkrieg entschärft werden. Rund 3.800 Menschen sind vom Sperrkreis ab 8 Uhr betroffen.",
+     "source": "Tagesspiegel Berlin",
+     "url": "https://www.tagesspiegel.de/berlin/dpa-rund-3800-menschen-betroffen-weltkriegsbombe-in-oranienburg-soll-entscharft-werden-16408746.html"
+    }
+   ]
+  },
+  {
+   "id": "germany",
+   "title": "Deutschland",
+   "items": [
+    {
+     "title": "Expertenkommission schlägt schärfere Regeln gegen Mietwucher vor",
+     "summary": "Eine Expertengruppe legt rund 30 Vorschläge zum Mietrecht vor, darunter einfachere Bußgelder bei überhöhten Mieten und schärfere Regeln bei Untervermietung und Eigenbedarf.",
+     "source": "tagesschau Inland",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/mieten-mietrecht-vorschlaege-expertenkommission-102.html"
+    },
+    {
+     "title": "BSW verhilft AfD zur Kündigung der Medienstaatsverträge",
+     "summary": "Die BSW-Fraktion in Sachsen-Anhalt will einem AfD-Antrag zur Kündigung der Rundfunkstaatsverträge zustimmen. Kritiker sprechen von einem Frontalangriff auf MDR und die Unabhängigkeit der Sender.",
+     "source": "Deutschlandfunk",
+     "url": "https://www.deutschlandfunk.de/wie-afd-und-bsw-den-mdr-und-andere-sender-umbauen-wollen-102.html"
+    },
+    {
+     "title": "Ex-Arbeitsminister Heil bekommt Rückenwind für SPD-Vorsitz",
+     "summary": "Hubertus Heil hatte für seine Kandidatur um den SPD-Vorsitz bislang wenig Unterstützung, nun bekommt er einflussreiche Fürsprecher aus dem Arbeitnehmerflügel der Partei.",
+     "source": "tagesschau Inland",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-heil-100.html"
+    },
+    {
+     "title": "Französische Region kappt Partnerschaft mit Sachsen-Anhalt",
+     "summary": "Die Region Centre-Val de Loire hat ihre Zusammenarbeit mit Sachsen-Anhalt wegen der AfD-geführten Landesregierung ausgesetzt, eine der ersten konkreten diplomatischen Folgen der Regierungsübernahme.",
+     "source": "Deutschlandfunk",
+     "url": "https://www.deutschlandfunk.de/franzoesische-region-stoppt-wegen-afd-landesregierung-zusammenarbeit-mit-sachsen-anhalt-100.html"
+    }
+   ]
+  },
+  {
+   "id": "europe",
+   "title": "Europa",
+   "items": [
+    {
+     "title": "Großbritannien beginnt Aufarbeitung des Grooming-Gang-Skandals",
+     "summary": "In Großbritannien starten öffentliche Anhörungen zu Banden, die gezielt Mädchen sexuell ausgebeutet haben. Auch Elon Musk hatte sich in die Debatte um die Aufarbeitung eingemischt.",
+     "source": "tagesschau Europa",
+     "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-grooming-gangs-anhoerungen-100.html"
+    },
+    {
+     "title": "Putin sagt drei Feuerpausen über die Feiertage zu",
+     "summary": "Russlands Präsident kündigt Waffenruhen zum Jahreswechsel und über Weihnachten im Ukraine-Krieg an, unter der Bedingung, dass Kiew mitzieht.",
+     "source": "tagesschau Europa",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-feuerpause-feiertage-ukraine-100.html"
+    },
+    {
+     "title": "Le Pen fordert Macrons EU-Haushaltsdeal heraus",
+     "summary": "Frankreichs Rechtsnationale erklärt, Macron fehle die Legitimität für den geplanten Zwei-Billionen-Euro-Haushaltsdeal der EU. Auch der 45-Milliarden-Euro-Ukraine-Kredit wackelt.",
+     "source": "Berliner Zeitung",
+     "url": "https://www.berliner-zeitung.de/article/eu-haushalt-le-pen-will-macron-den-zwei-billionen-deal-aus-der-hand-nehmen-10697764"
+    },
+    {
+     "title": "Spitzenpolitiker warnen vor KI-Katastrophe binnen Monaten",
+     "summary": "Finnlands Präsident Stubb warnte, ein gefährlicher KI-Zwischenfall könne binnen Wochen eintreten. Kanzler Merz verglich die Lage mit Pearl Harbor und einer drohenden Eskalation außer Kontrolle.",
+     "source": "Politico Europe",
+     "url": "https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+     "title": "Merz attackiert Russlands Außenminister Lawrow beim G20",
+     "summary": "Beim G20-Gipfel in Florida ging Merz scharf auf Lawrow los, während Putin per Video zugeschaltet eine Invasion der Ukraine weiter bestritt. Moskau wirkte sichtlich isoliert.",
+     "source": "tagesschau Ausland",
+     "url": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "Welt",
+   "items": [
+    {
+     "title": "G20-Gipfel in Miami startet mit viel Trump-Inszenierung",
+     "summary": "Mit Gold-Statue und US-Kampfjets eröffnete Trump den G20-Gipfel in seinem Golfresort. Im Mittelpunkt der Agenda steht vor allem China, der Ukraine-Krieg spielt offiziell nur eine Nebenrolle.",
+     "source": "tagesschau Ausland",
+     "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-miami-auftakt-100.html"
+    },
+    {
+     "title": "USA schließen Handelsabkommen mit Indien und Vietnam",
+     "summary": "Am Rande des G20-Gipfels verkündete Trump neue Handelsabkommen, nachdem zuvor Kanada und Indien ein Freihandelsabkommen vereinbart hatten. Die Deals sollen US-Zölle senken.",
+     "source": "tagesschau Wirtschaft",
+     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/handelsabkommen-usa-indien-vietnam-100.html"
+    },
+    {
+     "title": "Venezuela begnadigt mehr als 1.000 Gefangene",
+     "summary": "Übergangspräsidentin Rodríguez begnadigte mehr als 1.000 Menschen, darunter politische Gefangene, und nennt es die größte Amnestie der Landesgeschichte.",
+     "source": "tagesschau Ausland",
+     "url": "https://www.tagesschau.de/ausland/amerika/venezuela-rodriguez-begnadigt-mehr-als-tausend-menschen-100.html"
+    },
+    {
+     "title": "USA drohen Kuba und bieten Führung Exil in der Türkei an",
+     "summary": "Die USA drohen Kuba einem Bericht zufolge erneut mit einer Intervention und drängen die sozialistische Staatsspitze zum Exil. Havanna zeigt sich bislang unbeeindruckt.",
+     "source": "tagesschau Ausland",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-bieten-kubanischer-spitze-exil-an-100.html"
+    },
+    {
+     "title": "Indigenen-Anführer Raoni Metuktire mit 94 Jahren gestorben",
+     "summary": "Der brasilianische Anführer kämpfte jahrzehntelang gegen die Abholzung des Amazonas und traf dafür Päpste und Monarchen. Weltbekannt wurde er in den 1980ern mit dem Musiker Sting.",
+     "source": "tagesschau Ausland",
+     "url": "https://www.tagesschau.de/ausland/amerika/brasilien-metuktire-amazonas-100.html"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Märkte & Makro",
+   "items": [
+    {
+     "title": "Santa-Rally bricht, Wall Street schließt mit Verlusten",
+     "summary": "Nasdaq und S&P 500 gaben zum Wochenstart weiter nach, die Erleichterung über die Abwendung eines US-Shutdowns wich erneut Sorgen um den KI-Sektor.",
+     "source": "Handelsblatt Finanzen",
+     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-mit-verlusten/100277649.html"
+    },
+    {
+     "title": "Asiens Börsen fallen wegen KI-Sorgen und schwacher China-Daten",
+     "summary": "Die asiatischen Märkte folgten dem negativen Trend der Wall Street, zusätzlich belasteten enttäuschende chinesische Konjunkturdaten die Stimmung der Anleger.",
+     "source": "Handelsblatt Finanzen",
+     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/maerkte-asien-asiens-boersen-geben-nach-ki-sorgen-und-schwache-china-daten-belasten/100277800.html"
+    },
+    {
+     "title": "Ifo-Institut senkt Wachstumsprognose für Deutschland",
+     "summary": "Hohe Energiepreise und schwacher Konsum bremsen die deutsche Wirtschaft weiter. Das Ifo-Institut korrigierte seine Wachstumsprognose für dieses und die kommenden Jahre leicht nach unten.",
+     "source": "tagesschau Wirtschaft",
+     "url": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-konjunkturprognose-winter-100.html"
+    },
+    {
+     "title": "Europäischer Gaspreis fällt erstmals seit September unter 70 Euro",
+     "summary": "US-Importe, mildes Wetter und gedämpfte Nachfrage aus Asien drücken den Erdgaspreis auf den tiefsten Stand seit September. Eine echte Entwarnung ist das laut Experten aber nicht.",
+     "source": "Handelsblatt Finanzen",
+     "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/energie-preis-fuer-europaeisches-erdgas-faellt-erstmals-seit-september-unter-70-euro/100277726.html"
+    }
+   ]
+  },
+  {
+   "id": "ecom",
+   "title": "E-Com, Deals & M&A",
+   "items": [
+    {
+     "title": "Österreichische Post übernimmt Logistik-Start-up Seven Senders",
+     "summary": "Die Österreichische Post übernimmt das Berliner E-Commerce-Logistikunternehmen Seven Senders, Teil einer Konsolidierungswelle in der europäischen Paketlogistik.",
+     "source": "deutsche-startups.de",
+     "url": "https://www.deutsche-startups.de/2026/12/14/pitch-it-zabr-black-forest-labs-hv-capital-earlybird-amnis-seven-senders/"
+    },
+    {
+     "title": "Fintech Monzo sammelt 500 Millionen Dollar ein",
+     "summary": "Die britische Neobank Monzo schließt eine neue Finanzierungsrunde über 500 Millionen Dollar ab und wird dabei mit 9,4 Milliarden Dollar bewertet.",
+     "source": "Sifted",
+     "url": "https://sifted.eu/articles/monzo-funding-round-500/"
+    },
+    {
+     "title": "Depop-Chef verlässt den Resale-Marktplatz",
+     "summary": "Peter Semple verlässt nach acht Jahren den Resale-Marktplatz Depop als CEO. Erst im Juli hatte eBay die Plattform für 1,4 Milliarden Dollar von Etsy übernommen.",
+     "source": "Retail Dive",
+     "url": "https://www.retaildive.com/news/depop-ceo-peter-semple-out-ebay/877205/"
+    },
+    {
+     "title": "Amazon startet eigenen Online-Shop in Portugal",
+     "summary": "Amazon plant für 2027 den Start eines eigenständigen portugiesischen Shops, Amazon.pt. Lokale und internationale Händler können sich bereits registrieren.",
+     "source": "Ecommerce News Europe",
+     "url": "https://ecommercenews.eu/amazon-portugal-launches-next-year/"
+    },
+    {
+     "title": "Deutscher Online-Handel soll bis 2030 um 20 Milliarden wachsen",
+     "summary": "Der deutsche Online-Konsum erreicht laut IFH Köln dieses Jahr rund 114 Milliarden Euro und soll bis 2030 weiter zulegen. Marktführer Amazon dürfte davon besonders profitieren.",
+     "source": "Ecommerce News Europe",
+     "url": "https://ecommercenews.eu/german-online-retail-sales-to-grow-by-20-billion-euros-by-2030/"
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "title": "Supplements & Beauty",
+   "items": [
+    {
+     "title": "Nu Skin geht für 320 Millionen Dollar von der Börse",
+     "summary": "Eine Investorengruppe um Sandlot Partners und die Nu-Skin-Gründer übernimmt den Beauty- und Wellness-Konzern für 5,30 Dollar je Aktie. Der Deal soll 2027 abgeschlossen werden.",
+     "source": "NutraIngredients",
+     "url": "https://www.nutraingredients.com/Article/2026/12/14/investment-group-led-by-sandlot-partners-to-acquire-nu-skin-enterprises-for-320m/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+    },
+    {
+     "title": "Niederlande kippen Ashwagandha-Verbot, NSF übernimmt Sportzertifizierer",
+     "summary": "Die Niederlande ziehen ihr geplantes Verbot von Ashwagandha-Blättern zurück, offene Fragen zu Sicherheit bleiben aber. Parallel übernimmt die Prüforganisation NSF den Sportzertifizierer Informed Sport von LGC.",
+     "source": "NutraIngredients",
+     "url": "https://www.nutraingredients.com/Article/2026/12/14/this-weeks-nutraverse-ashwagandha-in-the-netherlands-nsf-acquires-informed-sport-serratiopeptidase-in-the-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+    },
+    {
+     "title": "Nestlé erforscht Mitochondrien-Gesundheit als neuen Longevity-Trend",
+     "summary": "Nestlé setzt beim gesunden Altern verstärkt auf Mitochondrien-Gesundheit und untersucht Kreatin, Urolithin A und NAD+-Vorstufen. Entscheidend sei, welche Nährstoffe welcher Zielgruppe wirklich nutzen.",
+     "source": "NutraIngredients",
+     "url": "https://www.nutraingredients.com/Article/2026/12/14/nestle-explores-the-next-frontiers-in-mitochondrial-health-and-longevity/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+    },
+    {
+     "title": "Polnischer Hersteller bringt vegane Kapselhülle aus Algen",
+     "summary": "Der Coating-Spezialist BestPharma stellt mit Perica VG eine vegane, magensaftresistente Überzugslösung auf Basis von Braunalgen vor.",
+     "source": "NutraIngredients",
+     "url": "https://www.nutraingredients.com/Article/2026/12/14/bestpharma-reveals-vegan-enteric-coating-derived-from-algae/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI & Tech",
+   "items": [
+    {
+     "title": "OpenAI lässt ChatGPT den eigenen Mac-Computer steuern",
+     "summary": "Mit dem neuen Feature Skydive klickt ChatGPTs macOS-App eigenständig durch Anwendungen und erledigt Aufgaben, angetrieben vom neuen GPT-6.1-Terra-Modell.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+    },
+    {
+     "title": "Meta scannte laut Gerichtsunterlagen Millionen Bücher für KI-Training",
+     "summary": "Um Urheberrechtsstreitigkeiten zu umgehen, kaufte Meta laut Dokumenten physische Bücher im großen Stil auf und ließ sie industriell scannen. Das Projekt „Vellum“ zerstörte dabei womöglich die Originale.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
+    },
+    {
+     "title": "Google baut Gemini zu eigenständigem KI-Agenten aus",
+     "summary": "Google überarbeitet Gemini grundlegend, damit er ähnlich wie Metas Muse eigenständig Aufgaben übernehmen kann. Der frühere Agent Gemini Spark war zunächst nur im teuren Ultra-Abo verfügbar.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
+    },
+    {
+     "title": "Dario Amodei ist Times Person of the Year 2026",
+     "summary": "Das Time Magazine kürte Anthropic-Chef Dario Amodei zur Person des Jahres als wichtigsten Treiber der rasanten KI-Entwicklung. Wichtige Entscheidungen bespreche er auch mit seinem Pferd.",
+     "source": "t3n",
+     "url": "https://t3n.de/news/time-anthropic-ceo-pferd-1778487/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+    },
+    {
+     "title": "OpenAI könnte Börsengang früher als geplant wagen",
+     "summary": "OpenAI hatte einen Börsengang erst für die zweite Jahreshälfte angepeilt, laut Insidern könnte es nun schneller gehen. Als Grund gilt der erfolgreiche Rekordbörsengang von Anthropic im Vormonat.",
+     "source": "t3n",
+     "url": "https://t3n.de/news/openai-erfolgt-der-boersengang-des-ki-unternehmens-doch-frueher-als-gedacht-1778493/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+    }
+   ]
+  }
+ ],
+ "topic": {
+  "field": "Politik & Geschichte",
+  "title": "Realpolitik: Der deutsche Begriff, der die Weltpolitik prägt",
+  "body": "Realpolitik ist eines der wenigen deutschen Wörter, die nahezu unübersetzt in andere Sprachen übernommen wurden. Geprägt hat es 1853 der Publizist Ludwig von Rochau in seiner Schrift „Grundsätze der Realpolitik“. Seine These: Politik sollte sich nicht an Idealen orientieren, sondern an den tatsächlichen Machtverhältnissen. Rochau schrieb unter dem Eindruck der gescheiterten Revolution von 1848, in der hehre Prinzipien an der Realität der Macht abgeprallt waren. Später wurde der Begriff vor allem mit Otto von Bismarck verbunden, der Bündnisse und Kriege konsequent an nationalen Interessen statt an Moral ausrichtete. Im Englischen etablierte sich „realpolitik“ im 20. Jahrhundert als fester Begriff der Außenpolitik, prominent vertreten von Henry Kissinger. Ein aktuelles Beispiel liefert der G20-Gipfel: Wenn Staaten offiziell Menschenrechte betonen, gleichzeitig aber aus wirtschaftlichem Interesse mit autoritären Regierungen verhandeln, nennen Beobachter das bis heute Realpolitik.",
+  "links": [
+   "https://de.wikipedia.org/wiki/Realpolitik",
+   "https://www.britannica.com/topic/realpolitik"
+  ]
+ }
+}
