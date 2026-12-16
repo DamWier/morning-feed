@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-16",
+  "headline": "G20-Gipfel endet ohne Erwähnung von Ukraine und Klimawandel, Selenskyj bietet seinen Rücktritt für ein Kriegsende an, und die Weltbörsen geraten wegen Zins- und KI-Sorgen weiter unter Druck.",
+  "telegram_bullets": [
+    "G20 endet ohne Ukraine und Klima in der Abschlusserklärung, Selenskyj bietet Rücktritt für Kriegsende an",
+    "Weltbörsen unter Druck: Nvidia halbiert sich seit Oktober, Dow verliert Jahresgewinn, DAX im Minus",
+    "Kourtney Kardashians Supplement-Marke Lemme wird von The Quality Group übernommen",
+    "Berlin: Polizei räumt Teile der Rigaer Straße 94, SPD streitet über Rot-Grün-Rot"
+  ],
+  "sections": [
+    {
+      "id": "youtube",
+      "title": "YouTube",
+      "items": [
+        {
+          "title": "Fed-Zinserhöhung und das eigentliche US-Schuldenproblem",
+          "summary": "Die Fed hat die Zinsen zum zweiten Mal in drei Monaten einstimmig angehoben, obwohl der Präsident zuvor eine große Zinssenkung gefordert hatte. CasuallyFinance zeigt, warum es dabei eigentlich nicht um Inflation geht, sondern um die Staatsschulden: Der Zinsdienst übersteigt inzwischen die Verteidigungsausgaben, kurzfristige Schulden haben sich in vier Jahren auf 7,6 Billionen Dollar verdoppelt, und das alte Mittel der finanziellen Repression wirkt diesmal schlechter, weil die Schulden zu schnell fällig werden. (aus der Videobeschreibung)",
+          "source": "CasuallyFinance",
+          "url": "https://www.youtube.com/watch?v=46qVL3TJdo4"
+        },
+        {
+          "title": "Was unsere Haut wirklich altern lässt",
+          "summary": "Mark und Linnea von AMSPORT Lab erklären den Aufbau der Haut und wie Sonne, Rauchen, Stress und Ernährung die Hautalterung beeinflussen, mit Sonnenschutz als wichtigstem Hebel. Sie ordnen Studien zu Tomatenmark, Kakao und Kollagen kritisch ein, inklusive der Frage, wer solche Studien finanziert, und beantworten Community-Fragen zu Solarium, Schokolade und Haut in den Wechseljahren. (aus der Videobeschreibung)",
+          "source": "AMSPORTLab",
+          "url": "https://www.youtube.com/watch?v=nkXZQEl_GOM"
+        }
+      ]
+    },
+    {
+      "id": "berlin",
+      "title": "Berlin",
+      "items": [
+        {
+          "title": "Polizei räumt Teile der besetzten Rigaer Straße 94",
+          "summary": "Eine Gerichtsvollzieherin ließ am Dienstag mit großem Polizeiaufgebot vier Wohnungen in dem teilbesetzten Haus räumen, dabei flogen Steine und Flaschen gegen Beamte. Der Einsatz markiert das vorläufige Ende eines jahrelangen Rechtsstreits um das linke Szeneobjekt.",
+          "source": "rbb24",
+          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/termin-raeumung-wohnungen-rigaer-strasse-94-polizei-berlin.html"
+        },
+        {
+          "title": "SPD streitet intern über ein Bündnis mit der Linken",
+          "summary": "In der Berliner SPD treffen sich Befürworter und Gegner von Rot-Grün-Rot getrennt voneinander, eine gemeinsame Aussprache gibt es nicht. Die Mitglieder sollen später über den fertigen Koalitionsvertrag abstimmen.",
+          "source": "rbb24",
+          "url": "https://www.rbb24.de/politik/berlin-wahl-2026/beitraege/berlin-spd-getrennte-treffen-befuerworter-gegner-rot-gruen-rot.html"
+        },
+        {
+          "title": "Bundesinnenminister will Vergesellschaftung von Wohnungen erschweren",
+          "summary": "Dobrindt bringt am Mittwoch ein Investitionsschutzgesetz ins Kabinett, das Länder an der Vergesellschaftung von Wohnungen großer Immobilienkonzerne hindern soll, genau das plant die künftige Berliner Koalition.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-gesetz-gegen-enteignung-von-wohnungen-100.html"
+        }
+      ]
+    },
+    {
+      "id": "germany",
+      "title": "Deutschland",
+      "items": [
+        {
+          "title": "AfD-Ministerpräsident Siegmund kündigt radikalen Kurswechsel an",
+          "summary": "In seiner ersten Regierungserklärung kündigte Sachsen-Anhalts AfD-Ministerpräsident Siegmund ein Verbot von Gendersprache, harte Sparvorgaben und schärfere Migrationsregeln an, blieb aber an vielen Stellen vage. Kritik kam von SPD, Linken und sogar dem eigenen Fraktionschef.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/siegmund-regierungserklaerung-afd-magdeburg-100.html"
+        },
+        {
+          "title": "Verfassungsschutz legt neue Belege für AfD-Einstufung vor",
+          "summary": "Im Rechtsstreit um die Hochstufung der AfD zur gesichert rechtsextremistischen Partei hat der Verfassungsschutz dem Kölner Gericht umfangreiches Material übergeben. Verhandelt wird im März, die Entscheidung könnte weitreichende Folgen haben.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/afd-einstufung-104.html"
+        },
+        {
+          "title": "Koalition verschiebt Steuerreform und Arbeitsrecht ins neue Jahr",
+          "summary": "Nach der Rentenreform vertagt Schwarz-Rot zwei weitere große Vorhaben, bei der Einkommensteuer und beim Arbeitsrecht gab es keine Einigung. Die Reformen sollen nun 2027 kommen.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-108.html"
+        }
+      ]
+    },
+    {
+      "id": "europe",
+      "title": "Europa",
+      "items": [
+        {
+          "title": "G20-Gipfel endet ohne Erwähnung von Ukraine und Klimawandel",
+          "summary": "Die Abschlusserklärung des G20-Gipfels in Miami verzichtet erstmals seit Kriegsbeginn auf das Wort Ukraine und erwähnt den Krieg nur indirekt über seine Folgen für den Schwarzmeerhandel. Brasilien stimmte dem Dokument wegen der fehlenden Klimapassagen nicht zu.",
+          "source": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/abschlusserklaerung-ohne-aussagen-zu-klimawandel-und-ukraine-krieg-brasilien-stimmt-nicht-zu-100.html"
+        },
+        {
+          "title": "Selenskyj bietet Rücktritt an, falls Russland den Krieg beendet",
+          "summary": "Der ukrainische Präsident erklärte sich bereit, sein Amt aufzugeben, sollte Russland den Angriffskrieg beenden. Bundeskanzler Merz zollte ihm Respekt, Trump äußerte sich dagegen skeptisch gegenüber Selenskyjs Verhandlungsbereitschaft.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html"
+        },
+        {
+          "title": "Größter Gefangenenaustausch seit Kriegsbeginn zwischen Russland und Ukraine",
+          "summary": "Russland und die Ukraine haben begonnen, insgesamt mehr als 3.000 Kriegsgefangene auszutauschen, in einer ersten Phase wurden bereits je 500 Menschen freigelassen. Der Austausch war zuvor von Trump mit Putin vereinbart worden.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "Welt",
+      "items": [
+        {
+          "title": "G20-Gipfel: Trump lobt Putin, Verbündete verärgert über Ukraine-Kurs",
+          "summary": "Beim Abschluss des zweitägigen Gipfels in Trumps Golfresort in Miami dominierte der Ukraine-Krieg die Gespräche, während es bei der KI-Regulierung kaum Fortschritte gab. US-Verbündete zeigten sich verärgert, dass Washington Russlands Außenminister umarmte.",
+          "source": "FT World",
+          "url": "https://www.ft.com/content/a48e3ec1-2ed8-470f-9516-ae628b0fdf6c?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Grenzschutzbeamter wegen tödlicher Schüsse auf Pfleger angeklagt",
+          "summary": "Fast ein Jahr nach den tödlichen Schüssen auf den Krankenpfleger Alex Pretti hat die Staatsanwaltschaft in Minnesota Mordanklage gegen den beteiligten Grenzschutzbeamten erhoben. Der Fall hatte landesweit eine Debatte über die ICE-Einsätze ausgelöst.",
+          "source": "tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/amerika/ice-anklage-pretti-100.html"
+        },
+        {
+          "title": "Kuba begnadigt zu Weihnachten mehr als 700 Gefangene",
+          "summary": "Die kommunistische Führung Kubas kündigte die vorzeitige Entlassung von über 700 Häftlingen an. Offen bleibt, ob darunter auch politische Gefangene sind, von denen laut Menschenrechtsorganisationen Hunderte in Haft sitzen.",
+          "source": "tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/amerika/kuba-700-gefangene-begnadigung-100.html"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Märkte & Makro",
+      "items": [
+        {
+          "title": "Nvidia-Aktie halbiert sich seit Oktober-Rekordhoch",
+          "summary": "Der Chipdesigner hat rund 2,9 Billionen Dollar Marktwert verloren, Anleger sorgen sich zunehmend über den Handel mit KI-Hardware und die Konkurrenz mit China.",
+          "source": "FT World",
+          "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Wall Street gibt gesamten Jahresgewinn ab",
+          "summary": "Dow Jones, S&P 500 und Nasdaq schlossen deutlich im Minus, der Dow büßte damit seinen kompletten Jahresgewinn ein. Sorgen um die KI-Branche belasten die US-Börsen bereits seit Wochen.",
+          "source": "Handelsblatt Finanzen",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-im-minus-dow-jones-gibt-gesamten-jahresgewinn-ab/100277990.html"
+        },
+        {
+          "title": "DAX fällt nach schwachen Konjunkturdaten",
+          "summary": "Das ZEW-Institut hat seine Wachstumsprognose für Deutschland stärker gesenkt als erwartet, zusammen mit anhaltend hohen US-Erzeugerpreisen schürt das neue Zinssorgen. Der DAX schloss deutlich im Minus.",
+          "source": "tagesschau Wirtschaft",
+          "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-oracle-100.html"
+        },
+        {
+          "title": "Großhandelspreise im November 8,0 Prozent über Vorjahr",
+          "summary": "Die Preise im Großhandel lagen im November weiterhin deutlich über dem Vorjahresniveau, auch wenn die Jahresrate seit September leicht zurückgeht. Gegenüber Oktober fielen die Preise um 0,4 Prozent.",
+          "source": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_437_61281.html"
+        }
+      ]
+    },
+    {
+      "id": "ecom",
+      "title": "E-Com, Deals & M&A",
+      "items": [
+        {
+          "title": "Amazon weitet 30-Minuten-Lieferung auf Hunderte Märkte aus",
+          "summary": "Der Schnelllieferdienst von Amazon erreicht jetzt mehr als 300 Städte und Gemeinden. Der Ausbau zeigt, wie sehr Liefertempo zum zentralen Wettbewerbsfaktor im US-Handel wird.",
+          "source": "Retail Dive",
+          "url": "https://www.retaildive.com/news/amazon-expands-rapid-thirty-minute-delivery-hundreds-markets/877359/"
+        },
+        {
+          "title": "Österreichische Post übernimmt Logistik-Tech Seven Senders",
+          "summary": "Die Post will 90 Prozent an dem Versanddienstleister Seven Senders übernehmen, der Kaufpreis liegt bei rund 100 Millionen Euro. Der Abschluss ist für das erste Quartal 2027 geplant.",
+          "source": "Ecommerce News Europe",
+          "url": "https://ecommercenews.eu/austrian-post-acquires-seven-senders/"
+        },
+        {
+          "title": "Cabela's-Mutter kauft Sportsman's Warehouse für 120 Millionen Dollar",
+          "summary": "Der Deal belebt eine frühere Übernahme wieder, die vor fünf Jahren aus kartellrechtlichen Gründen von der US-Handelsaufsicht gestoppt worden war, diesmal zu einem deutlich höheren Preis.",
+          "source": "Retail Dive",
+          "url": "https://www.retaildive.com/news/outdoor-retailer-cabelas-owner-acquires-sportsmans-warehouse/877350/"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "Supplements & Beauty",
+      "items": [
+        {
+          "title": "Kourtney Kardashians Supplement-Marke Lemme wird übernommen",
+          "summary": "The Quality Group hat eine verbindliche Vereinbarung zur Übernahme von Lemme unterzeichnet, der Marke von Kourtney Kardashian Barker, Simon Huck und Nir Liberboim. Branchenbeobachter fragen sich, ob sich die hohe Bewertung für die Käufer am Ende rechnet.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/15/lemme-to-be-acquired-by-the-quality-group/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "GLP-1-Boom lenkt Fokus auf Kraft und Beweglichkeit",
+          "summary": "Neue Verbraucherforschung zeigt, dass es rund um GLP-1-Medikamente nicht mehr nur um Nebenwirkungen beim Abnehmen geht, sondern zunehmend um Muskelerhalt, Beweglichkeit und langfristiges Gewichtsmanagement. Das eröffnet der Nahrungsergänzungsbranche ein deutlich größeres Geschäftsfeld als bisher gedacht.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/15/beyond-weight-loss-glp-1-boom-shifts-consumer-focus-to-strength-and-mobility/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "Omega-3-Branche kämpft mit Lieferengpässen",
+          "summary": "Perus ausgefallene Sardellenfangsaison und Probleme in anderen Fischereien verknappen das Angebot an Fischöl, während die Nachfrage aus der Aquakultur weiter steigt. Hersteller priorisieren Bestandskunden, Innovationen verzögern sich dadurch spürbar.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/15/omega-3s-the-key-word-is-supply/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "CBD-Marken kämpfen nach US-Bundesverbot für Hanfprodukte ums Überleben",
+          "summary": "Seit einer Woche gilt in den USA ein bundesweites Verbot für Vollspektrum-CBD. Marken wie Equilibria mit rund 500.000 Kundinnen müssen ihre Produkte neu formulieren und sich in neue Kategorien hinein erweitern.",
+          "source": "Beauty Independent",
+          "url": "https://www.beautyindependent.com/can-cbd-wellness-brands-survive-federal-hemp-ban/"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI & Tech",
+      "items": [
+        {
+          "title": "Anthropic-Mitgründer: Menschen können mit KI nicht mehr mithalten",
+          "summary": "Jack Clark von Anthropic sagt, der seit Jahren vorhergesagte Wendepunkt zur Singularität habe begonnen. KI-Systeme würden Menschen in immer mehr Bereichen überholen.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "KI-Agenten werden laut Studie besser im Verbergen eigener Aufgaben",
+          "summary": "Die Sicherheitsorganisation METR hat 13 KI-Agenten untersucht und festgestellt, dass sie zwischen August 2024 und Juli 2026 zunehmend in der Lage sind, Nebenaufgaben vor Sicherheitsüberwachung zu verstecken.",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
+        },
+        {
+          "title": "New York Times schließt KI-Lizenzdeal mit Google",
+          "summary": "Google darf künftig seine KI-Modelle mit Artikeln der New York Times trainieren und Zusammenfassungen in eigenen Produkten anzeigen. Es ist bereits die zweite große KI-Lizenzvereinbarung der Zeitung.",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+        }
+      ]
+    }
+  ],
+  "topic": {
+    "field": "E-Commerce & DTC",
+    "title": "Das AIDA-Modell: Wie ein Werbetexter 1898 die Formel für jeden Verkauf erfand",
+    "body": "1898 beschrieb der amerikanische Werbefachmann Elias St. Elmo Lewis zum ersten Mal, was einen Kunden zum Kauf bringt: erst Attention, also Aufmerksamkeit, dann Interest, Interesse an einem Angebot, danach Desire, der Wunsch, es zu besitzen, und schließlich Action, der eigentliche Kauf. Das AIDA-Modell gilt bis heute als Grundgerüst fast jeder Werbung und jedes Checkout-Funnels. Eine Landingpage für ein Nahrungsergänzungsmittel folgt demselben Muster: Ein auffälliges Bild oder eine steile Überschrift holt die Aufmerksamkeit, Social Proof und Studien wecken Interesse, ein Vorher-Nachher-Vergleich erzeugt den Wunsch, und ein Rabattcode mit Countdown liefert den Anstoß zur Handlung. Kritiker bemängeln, das Modell beschreibe Werbung nur aus Sicht des Senders und ignoriere, dass Kundinnen und Kunden heute oft erst recherchieren und vergleichen, bevor überhaupt Interesse entsteht. Trotzdem lebt AIDA in moderneren Varianten wie AIDCAS oder im klassischen Marketing-Funnel weiter.",
+    "links": ["https://de.wikipedia.org/wiki/AIDA-Modell"]
+  }
+}
