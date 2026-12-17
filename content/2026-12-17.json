@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-17",
+  "headline": "EU verbietet ab 29. Dezember Monacolin K aus rotem Reisschimmel in Nahrungsergänzungsmitteln.",
+  "telegram_bullets": [
+    "EU verbietet Monacolin K aus rotem Reisschimmel ab 29.12., 12 Monate Abverkaufsfrist für Supplement-Marken.",
+    "EZB entscheidet heute über dritte Zinserhöhung 2026, Spanier de Cos wird im Februar neuer EZB-Chef.",
+    "EU und Indien unterzeichnen nach fast 20 Jahren das größte Freihandelsabkommen der Welt.",
+    "Vier US-Bundesstaaten verklagen OpenAI, Anthropic und Meta wegen „ultragefährlicher\" KI-Entwicklung."
+  ],
+  "sections": [
+    {
+      "id": "berlin",
+      "title": "Berlin",
+      "items": [
+        {
+          "title": "Rigaer94-Räumung: Über 130 Festnahmen, weitere Brandstiftungen danach",
+          "summary": "Zwei Tage nach der Räumung der linksautonomen Hochburg in der Rigaer Straße kommt die Gegend nicht zur Ruhe: Mehr als 130 Festnahmen, 17 verletzte Polizisten und in der Nacht weitere mutmaßliche Brandstiftungen in der Umgebung.",
+          "source": "rbb24",
+          "url": "https://www.rbb24.de/politik/beitrag/2026/12/berlin-rigaer94-raeumung-festnahmen-brand-sachbeschaedigung.html"
+        },
+        {
+          "title": "Linke übernimmt Bezirksamt Friedrichshain-Kreuzberg nach 20 Jahren Grün",
+          "summary": "Mit der Wahl von René Pérez Domínguez zum Bürgermeister regiert künftig die Linke in Friedrichshain-Kreuzberg, nachdem die Grünen den Bezirk zwei Jahrzehnte geführt hatten.",
+          "source": "rbb24",
+          "url": "https://www.rbb24.de/politik/beitrag/2026/12/berlin-rene-perez-dominguez-buergermeister-wahl-friedrichshain-kreuzberg.html"
+        },
+        {
+          "title": "Linken-Kandidat Abed scheitert bei Bürgermeisterwahl in Neukölln",
+          "summary": "Der umstrittene Linke-Politiker Ahmed Abed wollte sich trotz fehlender Unterstützung anderer Fraktionen zum Bezirksbürgermeister von Neukölln wählen lassen und scheiterte in der BVV.",
+          "source": "rbb24",
+          "url": "https://www.rbb24.de/politik/beitrag/2026/12/neukoelln-bvv-linke-kandidat-abed-nicht-gewaehlt.html"
+        },
+        {
+          "title": "Verdi fordert sieben Prozent mehr Gehalt für BVG-Beschäftigte",
+          "summary": "Die Gewerkschaft Verdi fordert im kommenden Tarifstreit sieben Prozent mehr Geld für die Beschäftigten der Berliner Verkehrsbetriebe.",
+          "source": "rbb24",
+          "url": "https://www.rbb24.de/wirtschaft/beitrag/2026/12/verdi-fordert-mehr-geld-bei-bvg.html"
+        },
+        {
+          "title": "Landeseigene Wohnungsunternehmen verschickten hunderte fehlerhafte Mieterhöhungen",
+          "summary": "Berlins landeseigene Wohnungsunternehmen erhöhten 2026 bei rund 100.000 Haushalten die Miete, nicht immer rechtmäßig; die Linke spricht von einem Skandal, Gewobag sticht dabei besonders hervor.",
+          "source": "Tagesspiegel Berlin",
+          "url": "https://www.tagesspiegel.de/berlin/fehlerhafte-mieterhohungen-bei-den-landeseigenen-berliner-linke-will-wohnungsunternehmen-wieder-konsequent-sozial-ausrichten-16417553.html"
+        }
+      ]
+    },
+    {
+      "id": "germany",
+      "title": "Deutschland",
+      "items": [
+        {
+          "title": "Schwesig und Heil treten gemeinsam für SPD-Vorsitz an",
+          "summary": "Manuela Schwesig und Hubertus Heil wollen die SPD künftig als Doppelspitze führen, von Präsidium und Vorstand einstimmig nominiert; entscheiden soll ein Bundesparteitag Mitte Januar.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html"
+        },
+        {
+          "title": "Bundesregierung will Syrern häufiger den Schutzstatus aberkennen",
+          "summary": "Trotz angekündigter „Migrationswende\" soll der Schutzstatus syrischer Frauen und Familien weiter überprüft werden, auch bei Menschen, die seit über zehn Jahren hier leben.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/gesellschaft/schutz-syrer-abschaffung-100.html"
+        },
+        {
+          "title": "Digitaler Führerschein startet, vorerst nur national gültig",
+          "summary": "Ab sofort können Autofahrer ihren Führerschein bei Kontrollen digital per Handy vorzeigen. Die Lösung gilt bislang nur in Deutschland, an einer EU-weiten Version wird gearbeitet.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/digitaler-fuehrerschein-116.html"
+        },
+        {
+          "title": "AfD treibt Kündigung der Medienstaatsverträge in zwei Ländern voran",
+          "summary": "Der Landtag in Sachsen-Anhalt hat einen AfD-Antrag zur Kündigung der Rundfunkstaatsverträge auf den Weg gebracht, die AfD-Fraktion in Brandenburg strebt dasselbe an; MDR-Intendant und Kulturstaatsminister Weimer kritisieren den Vorstoß scharf.",
+          "source": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/afd-in-brandenburg-strebt-ebenfalls-kuendigung-von-rundfunkstaatsvertraegen-an-106.html"
+        },
+        {
+          "title": "Bundestag bewilligt Rüstungsprojekte für knapp 21 Milliarden Euro",
+          "summary": "Der Haushaltsausschuss des Bundestags hat weitere große Rüstungsprojekte freigegeben.",
+          "source": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/bundestagsausschuss-bewilligt-weitere-ruestungsprojekte-fuer-knapp-21-milliarden-euro-108.html"
+        }
+      ]
+    },
+    {
+      "id": "europe",
+      "title": "Europa",
+      "items": [
+        {
+          "title": "EU-Gipfel verschiebt Ukraine-Finanzierung und Budgetstreit auf 2027",
+          "summary": "Beim verkürzten EU-Gipfel einigten sich die Staats- und Regierungschefs, den Beitrittsprozess der Ukraine voranzutreiben, ließen aber die Finanzierung Kiews und den Siebenjahreshaushalt ungelöst.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html"
+        },
+        {
+          "title": "EU und Indien unterzeichnen größtes Freihandelsabkommen der Welt",
+          "summary": "Nach fast 20 Jahren Verhandlungen haben von der Leyen und Modi das Abkommen besiegelt, das rund zwei Milliarden Menschen und ein Viertel des globalen BIP umfasst.",
+          "source": "tagesschau Wirtschaft",
+          "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html"
+        },
+        {
+          "title": "Tusk bets on disputed court to bypass president's vetoes",
+          "summary": "Blocked repeatedly by nationalist President Karol Nawrocki, Poland's pro-EU PM Donald Tusk is betting on a disputed court ruling to push through reforms before next year's election.",
+          "source": "Politico Europe",
+          "url": "https://www.politico.eu/article/poland-veto-war-tusk-makes-high-risk-gambit-to-bypass-president/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        },
+        {
+          "title": "France's top court rejects Le Pen's embezzlement appeal",
+          "summary": "France's highest court upheld Marine Le Pen's conviction in the fake-jobs scam, a setback for the far-right frontrunner ahead of next year's presidential election.",
+          "source": "DW",
+          "url": "https://www.dw.com/en/france-s-top-court-rejects-marine-le-pen-appeal-in-embezzlement-case/a-80246171?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "title": "Putin baut in Kaliningrad eine militärische Drohkulisse auf",
+          "summary": "Russlands Präsident Putin kündigt eine Verstärkung des Militärs in der strategisch wichtigen Exklave Kaliningrad an und behauptet, der Westen wolle sie Russland entreißen.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/russland-kaliningrad-militaer-100.html"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "Welt",
+      "items": [
+        {
+          "title": "Guterres verabschiedet sich, UN-Sicherheitsrat weiter ohne Nachfolger",
+          "summary": "Nach zehn Jahren an der UN-Spitze äußerte sich Guterres „zutiefst besorgt\" über den Zustand der Welt; der Sicherheitsrat konnte sich zum elften Mal nicht auf einen Nachfolger einigen.",
+          "source": "tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/amerika/guterres-kritik-100.html"
+        },
+        {
+          "title": "Four UN peacekeepers killed by Israeli artillery in Syria",
+          "summary": "The Israeli military said Nepalese peacekeepers were killed when artillery fire \"inadvertently\" hit a UN position in the Golan Heights; Syria called it a breach of international law.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "$200 million of stolen Nvidia chips found in California",
+          "summary": "Two men were arrested after the haul was uncovered near Los Angeles, the latest in a string of Nvidia chip shipments stolen in the state.",
+          "source": "DW",
+          "url": "https://www.dw.com/en/200-million-of-nvidia-chips-found-in-stolen-trucks-in-california/a-80246488?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "title": "US Supreme Court to hear Trump's Carroll appeal",
+          "summary": "The court will review Trump's bid to overturn the $83 million defamation judgment awarded to writer E. Jean Carroll, raising fresh questions about presidential immunity.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "KI-Firmen stoppen russisches Anwerbeprogramm für Ukraine-Krieg",
+          "summary": "Eine russische Firma soll mit KI-Hilfe junge Männer aus Simbabwe und Ecuador mit falschen Jobangeboten in den Ukraine-Krieg geschickt haben; Anthropic, OpenAI und Meta erklären, das Programm gestoppt zu haben.",
+          "source": "tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/amerika/us-tech-desinformationskampagne-russland-100.html"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Märkte & Makro",
+      "items": [
+        {
+          "title": "EZB vor möglicher dritter Zinserhöhung in diesem Jahr",
+          "summary": "Die Märkte rechnen am Donnerstag wegen anhaltend hoher Inflation fest mit der dritten EZB-Zinserhöhung in diesem Jahr; ob damit der Zinsgipfel erreicht ist, bleibt offen.",
+          "source": "tagesschau Wirtschaft",
+          "url": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html"
+        },
+        {
+          "title": "Spanier Hernández de Cos wird neuer EZB-Präsident",
+          "summary": "Der EU-Gipfel hat den 55-jährigen Spanier Pablo Hernández de Cos einstimmig zum Nachfolger von Christine Lagarde ernannt; er gilt als Vertreter einer eher lockeren Geldpolitik.",
+          "source": "tagesschau Wirtschaft",
+          "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html"
+        },
+        {
+          "title": "Fed-Direktoren uneins über Zinskurs für 2027",
+          "summary": "Zwei Reden hochrangiger Notenbanker zeigen offen den „Familienstreit\" in der Fed: Die Mehrheit im Offenmarktausschuss sieht Bedarf für mehrere Zinserhöhungen 2027.",
+          "source": "Axios",
+          "url": "https://www.axios.com/2026/12/16/fed-labor-market-bowman-williams"
+        },
+        {
+          "title": "Nvidia-Aktie halbiert sich seit Rekordhoch im Oktober",
+          "summary": "Der Chip-Designer hat rund 2,9 Billionen Dollar Marktwert verloren, während Sorgen über KI-Hardware-Handel und Wettbewerb mit China wachsen.",
+          "source": "FT Markets",
+          "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "id": "ecom",
+      "title": "E-Com, Deals & M&A",
+      "items": [
+        {
+          "title": "Fintech Ramp holt sich 3 Milliarden Dollar bei 78-Milliarden-Bewertung",
+          "summary": "Das US-Fintech Ramp sammelt in seiner dritten Finanzierungsrunde des Jahres 3 Milliarden Dollar ein, die Bewertung hat sich binnen sechs Monaten auf 78 Milliarden Dollar fast verdoppelt.",
+          "source": "TechCrunch Fundraising",
+          "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+        },
+        {
+          "title": "Höhle der Löwen: Krimi Games-Bewertung nach schwachem Jahr halbiert",
+          "summary": "Trotz 6,3 Millionen Euro Umsatz und profitablem Geschäft sorgen ein schwaches Jahr und eine gescheiterte Expansion bei Krimi-Games für eine Halbierung der Bewertung in der Gründershow.",
+          "source": "deutsche-startups.de",
+          "url": "https://www.deutsche-startups.de/2026/12/16/krimi-games-wie-viel-zaehlt-ein-schwaches-jahr/"
+        },
+        {
+          "title": "Yoummday übernimmt Konkurrent Limitless",
+          "summary": "Der deutsche Customer-Service-Anbieter Yoummday übernimmt den Wettbewerber Limitless, eine von mehreren Bewegungen im aktuellen Startup-Ticker.",
+          "source": "deutsche-startups.de",
+          "url": "https://www.deutsche-startups.de/2026/12/16/deutz-defensetech-helsing-tu-muenchen-spin-offs-adx-dynamics-yoummday/"
+        },
+        {
+          "title": "Kreditkarten-Fintech Yonder sammelt 38 Millionen Pfund ein",
+          "summary": "Das britische Fintech Yonder hat in einer neuen Finanzierungsrunde 38 Millionen Pfund eingesammelt und will damit international expandieren.",
+          "source": "Sifted",
+          "url": "https://sifted.eu/articles/credit-card-fintech-yonder-raises-38m-in-fresh-funding-round-as-it-eyes-international-expansion/"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "Supplements & Beauty",
+      "items": [
+        {
+          "title": "EU verbietet Monacolin K aus rotem Reisschimmel ab 29. Dezember",
+          "summary": "Die EU-Kommission hat das Verbot von Monacolinen aus rotem Reisschimmel in Lebensmitteln bestätigt, nachdem die EFSA keine sichere Tagesdosis feststellen konnte; bestehende Produkte dürfen noch zwölf Monate abverkauft werden, Supplement-Marken müssen reformulieren.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/16/eu-confirms-red-yeast-rice-monacolins-ban/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "EU-Kommission erlaubt Effepharms NMN für Nahrungsergänzung",
+          "summary": "Die Europäische Kommission hat β-Nicotinamid-Mononukleotid (NMN) des Herstellers Effepharm für Nahrungsergänzungsmittel zugelassen, ein erstes Produkt startet Anfang 2027.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/16/ec-authorizes-effepharms-nmn-in-europe/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "P&G kehrt mit Drmtlgy-Übernahme ins Beauty-M&A zurück",
+          "summary": "Procter & Gamble kauft die dermatologennahe Skincare-Marke Drmtlgy, nachdem das eigene Hautpflegegeschäft Marktanteile verloren hat; es ist der erste Beauty-Deal des Konzerns seit der Mielle-Übernahme vor fast vier Jahren.",
+          "source": "Beauty Independent",
+          "url": "https://www.beautyindependent.com/pg-drmtlgy-deal-skincare/"
+        },
+        {
+          "title": "Kirin investiert in irischen Verdauungs-Atemtester FoodMarble",
+          "summary": "Der japanische Getränkekonzern Kirin beteiligt sich an FoodMarble, einem irischen Anbieter von Atemanalyse- und Verdauungsgesundheits-Technologie.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/17/kirin-invests-irish-digestive-breath-tester-maker/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "Kann KI die Evidenzlücke im Longevity-Markt schließen?",
+          "summary": "Trotz boomender Nachfrage nach Longevity-Supplements bleibt die wissenschaftliche Absicherung von Anti-Aging-Versprechen teuer und langsam; ein KI-gestütztes Framework soll die Wirkstoffsuche beschleunigen.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/16/can-ai-close-the-evidence-gap-in-the-booming-longevity-market/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI & Tech",
+      "items": [
+        {
+          "title": "Vier US-Bundesstaaten verklagen OpenAI, Anthropic und Meta",
+          "summary": "Die Generalstaatsanwälte von vier Bundesstaaten wollen per Klage die Entwicklung immer leistungsfähigerer, aus ihrer Sicht „ultragefährlicher\" KI-Modelle stoppen.",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+        },
+        {
+          "title": "AI-Hulud: Neuer Computervirus zielt auf KI-Coding-Agenten",
+          "summary": "Sicherheitsforscher haben eine Malware namens AI-Hulud entdeckt, die gezielt KI-Coding-Agenten wie Claude Code, Cursor oder Gemini angreift und sich über GitHub-Repositories verbreitet.",
+          "source": "t3n",
+          "url": "https://t3n.de/news/ai-hulud-virus-ki-coding-agenten-1778821/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+        },
+        {
+          "title": "ChatGPTs Skydive zeigt visionäre Sprachsteuerung für den Computer",
+          "summary": "Der neue Sprachsteuerungsmodus Skydive in der ChatGPT-Desktop-App überzeugt im Test mit schneller, fast unheimlich guter Reaktion.",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
+        },
+        {
+          "title": "Google kippt KI-Suchpflicht für US-Schulen nach FTC-Vergleich",
+          "summary": "Im Streit um den Einsatz von KI an Schulen lässt Google Schulverwaltungen künftig eine Suchversion ohne KI-Übersichten wählen. Grundlage ist ein Vergleich mit der US-Handelsaufsicht FTC.",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+        },
+        {
+          "title": "ChatGPT erkennt Mini-Schlaganfall und rettet wohl ein Leben",
+          "summary": "Ein Nutzer wollte eigentlich ein technisches Problem lösen, doch ChatGPT bemerkte Anzeichen eines medizinischen Notfalls und gab einen Hinweis, der dem 60-Jährigen wohl das Leben rettete.",
+          "source": "t3n",
+          "url": "https://t3n.de/news/schlaganfall-chatgpt-rettet-leben-1779035/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+        }
+      ]
+    }
+  ],
+  "topic": {
+    "field": "Ernährung & Supplements",
+    "title": "Casimir Funk und die Erfindung des Wortes „Vitamin\"",
+    "body": "1912 prägte der polnische Biochemiker Casimir Funk den Begriff „Vitamine\" aus dem lateinischen vita (Leben) und dem chemischen Begriff Amin, weil er annahm, die lebenswichtigen Spurenstoffe seien Stickstoffverbindungen. Funk arbeitete am Lister Institute in London an der Ursache der Beriberi-Krankheit, die in Asien massenhaft Reisarbeiter traf, die sich von geschältem, poliertem Reis ernährten. Er isolierte aus Reiskleie einen Stoff, der die Krankheit heilte: das heutige Vitamin B1, Thiamin. Seine These, dass mehrere solcher „Vital-Amine\" auch Mangelkrankheiten wie Skorbut, Rachitis und Pellagra verhindern, erwies sich als bahnbrechend, auch wenn sich später zeigte, dass längst nicht alle Vitamine Amine enthalten. Das Wort blieb trotzdem, nur das e am Ende wurde irgendwann gestrichen. Funks Arbeit markiert den Übergang von einer rein kalorienbasierten Ernährungslehre zur Erkenntnis, dass auch Kleinstmengen bestimmter Stoffe über Gesundheit und Krankheit entscheiden können. Damit legte er, ohne es zu ahnen, einen Grundstein der heutigen Supplement-Industrie.",
+    "links": [
+      "https://de.wikipedia.org/wiki/Vitamin",
+      "https://de.wikipedia.org/wiki/Casimir_Funk"
+    ]
+  }
+}
