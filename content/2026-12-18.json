@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-18",
+  "headline": "Der US-Kongress hat Donald Trumps Veto gegen das zweite Epstein-Transparenzgesetz überstimmt, während EZB und Bank of Japan die Zinsen anheben und die EU TikTok eine Rekordstrafe aufbrummt.",
+  "telegram_bullets": [
+    "US-Kongress überstimmt Trumps Epstein-Veto mit großer Mehrheit, Gesetz tritt in Kraft.",
+    "EZB (2,75%) und Bank of Japan (1,5%) erhöhen beide die Leitzinsen; Nasdaq schließt über 4% im Plus, Nvidia +12%.",
+    "EU verhängt Rekordstrafe von 1,91 Mrd. Euro gegen TikTok, Algorithmus muss geändert werden.",
+    "Berlin wählt neue Bezirksbürgermeister in Lichtenberg und Mitte, beide von der Linken."
+  ],
+  "sections": [
+    {
+      "id": "berlin",
+      "title": "Berlin",
+      "items": [
+        {
+          "title": "Linke stellt neue Bürgermeisterin in Lichtenberg",
+          "summary": "Camilla Schuler (Linke) wurde von der Bezirksverordnetenversammlung zur neuen Bezirksbürgermeisterin von Lichtenberg gewählt.",
+          "source": "rbb24",
+          "url": "https://www.rbb24.de/politik/berlin-wahl-2026/bvv/berlin-lichtenberg-buergermeisterin-linke-camilla-schuler.html"
+        },
+        {
+          "title": "Mitte bekommt mit Christoph Keller linken Bürgermeister",
+          "summary": "Mit Stimmen von SPD und BSW wählte die BVV Mitte den Linken-Kandidaten Christoph Keller zum neuen Bezirksbürgermeister, ohne feste Mehrheitsallianz im Bezirksamt.",
+          "source": "Tagesspiegel Berlin",
+          "url": "https://www.tagesspiegel.de/berlin/bezirke/mitte/grune-verlieren-machtpoker--und-uben-scharfe-kritik-erster-linker-burgermeister-in-berlin-mitte-gelangt-dank-bsw-ins-amt-16420611.html"
+        },
+        {
+          "title": "BVG will Investitionen stärker auf Infrastruktur konzentrieren",
+          "summary": "Die BVG kündigt an, Sanierung und Neubau von Schienen, Werkstätten und Betriebshöfen künftig stärker zu priorisieren als zuletzt.",
+          "source": "rbb24",
+          "url": "https://www.rbb24.de/wirtschaft/beitrag/2026/12/berlin-bvg-sanierung-neubau-infrastruktur-konzentration.html"
+        },
+        {
+          "title": "U6-Rückkehr nach Tegel gerät erneut ins Wanken",
+          "summary": "Seit November 2022 wartet Alt-Tegel auf die U6. Die BVG räumt nun schwere Versäumnisse beim Bau ein, auch der zuletzt genannte Termin für 2027 ist nicht mehr sicher.",
+          "source": "Berliner Zeitung",
+          "url": "https://www.berliner-zeitung.de/article/u6-nach-tegel-wiedereroeffnung-2027-wackelt-was-die-bvg-aus-dem-bau-desaster-lernt-10712952"
+        },
+        {
+          "title": "Name „Deutsche Wohnen“ verschwindet 2027 aus Berlin",
+          "summary": "Der umstrittene Immobilienkonzern mit 100.000 Berliner Wohnungen firmiert ab kommendem Jahr unter neuem Namen, ein Abgang mit Symbolkraft nach Jahren der Enteignungsdebatte.",
+          "source": "Tagesspiegel Berlin",
+          "url": "https://www.tagesspiegel.de/berlin/berliner-wirtschaft/umstrittener-immobilienkonzern-2027-verschwindet-der-name-deutsche-wohnen-aus-berlin-16423739.html"
+        }
+      ]
+    },
+    {
+      "id": "germany",
+      "title": "Deutschland",
+      "items": [
+        {
+          "title": "Bundesrat berät über Vorstufe zum AfD-Verbotsverfahren",
+          "summary": "Zehn Bundesländer wollen mit dem Bund eine Arbeitsgruppe einrichten, die die Erfolgsaussichten eines AfD-Verbotsantrags prüft. Innenminister Dobrindt will stattdessen ein unabhängiges Expertengremium die Verfassungstreue von Parteien bewerten lassen.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-100.html"
+        },
+        {
+          "title": "Wehrübungen für Reservisten werden verpflichtend",
+          "summary": "Der Bundestag hat ein Gesetz beschlossen, das Reservisten zu Wehrübungen verpflichten kann. Die Reserve soll bis 2033 auf mindestens 200.000 Menschen aufgestockt werden.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html"
+        },
+        {
+          "title": "Bundestag verschärft Mietrecht für mehr Mieterschutz",
+          "summary": "Ein Reformpaket bringt strengere Regeln für Indexmieten, Kurzzeit-Mietverträge und die Vermietung möblierter Wohnungen.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html"
+        },
+        {
+          "title": "Milliarden-Rüstungsdeal mit Israel besiegelt",
+          "summary": "Die Bundeswehr erhält Artillerieraketen des israelischen Herstellers Elbit im Gesamtwert von rund 4,3 Milliarden Euro, ein Großteil soll später in Deutschland produziert werden.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/milliarden-ruestungsdeal-deutschland-israel-raketen-bundeswehr-100.html"
+        },
+        {
+          "title": "RKI sieht Beginn einer Grippewelle",
+          "summary": "Die Zahl der Grippefälle hat sich binnen einer Woche fast verdoppelt, auch Corona-Infektionen nehmen deutlich zu.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/gesellschaft/grippewelle-112.html"
+        }
+      ]
+    },
+    {
+      "id": "europe",
+      "title": "Europa",
+      "items": [
+        {
+          "title": "Burnham will britisches Oberhaus durch gewählten Senat ersetzen",
+          "summary": "Premier Burnham will das aus ernannten Lords bestehende House of Lords durch eine gewählte Kammer der Nationen und Regionen ersetzen. Der Vorstoß löst scharfe Kritik von Peers und dem Königshaus aus.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-parlament-burnham-100.html"
+        },
+        {
+          "title": "Ungewöhnlich kurzer EU-Gipfel ohne Haushaltsstreit",
+          "summary": "Statt tagelang über den EU-Haushalt zu streiten, ging es beim Brüsseler Gipfel vor allem um die Beitrittsverhandlungen mit der Ukraine und ein neues Handelsabkommen mit Indien.",
+          "source": "tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html"
+        },
+        {
+          "title": "Explosion in serbischer Sprengstofffabrik trifft europäische Rüstung",
+          "summary": "Die Explosion im Werk Baric hat fast die gesamte Anlage zerstört. Das belastet nicht nur die serbische Industrie, sondern könnte auch die Aufrüstung Europas ausbremsen.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/serbien-explodierte-fabrik-100.html"
+        },
+        {
+          "title": "Spyware-Angriff auf zwei Politico-Journalisten aufgedeckt",
+          "summary": "Belgische Geheimdienstvertreter vermuten einen nichtdemokratischen Staat oder eine wohlhabende Einzelperson hinter dem Angriff, als Ziel wegen deren Wissens über EU-Entscheidungen.",
+          "source": "Politico Europe",
+          "url": "https://www.politico.eu/article/mobile-spyware-used-to-target-2-politico-journalists/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "Welt",
+      "items": [
+        {
+          "title": "US-Kongress überstimmt Trumps Epstein-Veto",
+          "summary": "Repräsentantenhaus und Senat haben Trumps Veto gegen das zweite Epstein-Transparenzgesetz überstimmt, bei zusammen nur sechs Gegenstimmen. Es ist die erste erfolgreiche Veto-Aufhebung seiner zweiten Amtszeit, das Gesetz tritt nun in Kraft.",
+          "source": "tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/amerika/trump-epstein-veto-102.html"
+        },
+        {
+          "title": "Handelsminister Lutnick wehrt sich in hitziger Kongress-Anhörung",
+          "summary": "Im Nvidia-Chip-Skandal gerieten Lutnick, Finanzminister Bessent und Justizminister Blanche öffentlich aneinander. Senatoren beider Parteien zweifelten offen an Lutnicks Eignung für das Amt.",
+          "source": "tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/nvidia-lutnick-kongress-102.html"
+        },
+        {
+          "title": "USA verzeichnen erstmals seit 72 Jahren mehr Aus- als Einwanderer",
+          "summary": "Trumps Abschiebepolitik und die verschärfte Einwanderungskontrolle haben laut neuen Daten zu einem Netto-Wanderungsverlust der USA geführt, dem ersten seit 72 Jahren.",
+          "source": "DW",
+          "url": "https://www.dw.com/en/us-sees-more-departures-than-arrivals-amid-immigration-crackdown/a-80260027?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "title": "Polizei durchsucht Vox-Parteizentrale wegen EU-Betrugsermittlungen",
+          "summary": "Die Durchsuchung bei Spaniens rechtsextremer Vox-Partei erfolgt, während die Partei zugleich über eine mögliche Regierungsbeteiligung als Juniorpartner verhandelt.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Mindestens 13 Tote durch Erdrutsch in den peruanischen Anden",
+          "summary": "Durch El Niño verstärkte Regenfälle lösten einen Erdrutsch aus, der Häuser unter einer drei Stockwerke hohen Schlamm- und Geröllmasse begrub.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Märkte & Makro",
+      "items": [
+        {
+          "title": "EZB hebt Leitzins zum dritten Mal auf 2,75 Prozent an",
+          "summary": "Die EZB erwartet für den Euroraum künftig höhere Inflation und reagiert damit bereits zum dritten Mal in diesem Jahr mit einer Zinserhöhung.",
+          "source": "tagesschau Wirtschaft",
+          "url": "https://www.tagesschau.de/wirtschaft/finanzen/ezb-sitzung-leitzins-102.html"
+        },
+        {
+          "title": "Bank of Japan erhöht Leitzins auf höchsten Stand seit 1995",
+          "summary": "Mit der dritten Zinsanhebung seit Juni steigt der japanische Leitzins auf 1,5 Prozent, Beobachter rechnen 2027 mit zwei weiteren Schritten. Der Yen legte danach deutlich zu.",
+          "source": "Handelsblatt Finanzen",
+          "url": "https://www.handelsblatt.com/finanzen/geldpolitik/notenbanken-bank-of-japan-hebt-leitzins-auf-hoechsten-stand-seit-1995/100278810.html"
+        },
+        {
+          "title": "Nasdaq schließt über vier Prozent im Plus, Nvidia springt 12 Prozent",
+          "summary": "Nach den jüngsten Kursverlusten griffen Anleger an der Wall Street den zweiten Tag in Folge zu, KI-Optimismus trieb vor allem Tech-Werte deutlich nach oben.",
+          "source": "Handelsblatt Finanzen",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-deutlich-im-plus/100278631.html"
+        },
+        {
+          "title": "Dax erobert die 25.000-Punkte-Marke zurück",
+          "summary": "Trotz der EZB-Zinserhöhung hielt sich der Dax am Donnerstag über der runden Marke, die Hoffnung auf eine Jahresendrallye bleibt.",
+          "source": "Handelsblatt Finanzen",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-ueber-25.000-punkte-ezb-hebt-leitzins/100278491.html"
+        }
+      ]
+    },
+    {
+      "id": "ecom",
+      "title": "E-Com, Deals & M&A",
+      "items": [
+        {
+          "title": "Loops sichert sich 5 Millionen Dollar für Hydrogel-Masken",
+          "summary": "Der K-Beauty-Boom treibt die Nachfrage nach Gesichtsmasken: Loops hat seinen Umsatz verzwölffacht und sein Vertriebsnetz von 500 auf über 16.000 Verkaufsstellen ausgebaut, nun kommt eine Finanzierungsrunde dazu.",
+          "source": "Beauty Independent",
+          "url": "https://www.beautyindependent.com/loops-raises-5m-funding-face-masks/"
+        },
+        {
+          "title": "Estée Lauder will französische Apotheken-Marke La Rosée übernehmen",
+          "summary": "Dealmaking rund um französische Pharmacy-Beauty-Marken nimmt Fahrt auf, da eine neue Konsumentengeneration den traditionellen Vertriebskanal für sich entdeckt.",
+          "source": "Beauty Independent",
+          "url": "https://www.beautyindependent.com/estee-lauder-circles-la-rosee-french-pharmacy-beauty-brands-hot-dealmaking-targets/"
+        },
+        {
+          "title": "EU erleichtert Verpackungspflichten für kleinere Online-Händler",
+          "summary": "Grenzüberschreitende Online-Händler, die weniger als 1.000 Kilogramm Verpackung pro Jahr in einem EU-Land in Verkehr bringen, müssen dort künftig keinen eigenen Verpackungsvertreter mehr benennen.",
+          "source": "Ecommerce News Europe",
+          "url": "https://ecommercenews.eu/eu-eases-packaging-rules-for-smaller-cross-border-online-retailers/"
+        },
+        {
+          "title": "Berliner Logistik-Unicorn Forto rutscht in die Insolvenz",
+          "summary": "Das einst hochbewertete Speditions-Startup aus Berlin meldet Insolvenz an, während zugleich der Flugtaxi-Spezialist Vaeridion nach einem Rückschlag wieder abhebt.",
+          "source": "deutsche-startups.de",
+          "url": "https://www.deutsche-startups.de/2026/12/17/vaeridion-aviation-human-impact-capital-sennder-bjoern-jopen-the-quality-group/"
+        },
+        {
+          "title": "New York beschließt schärfere Aufsicht über Amazons Lieferdienst",
+          "summary": "Das Delivery Protection Act macht eine Lizenzpflicht für Lieferdienste verbindlich. Amazon hatte zuvor gedroht, sein Last-Mile-Geschäft aus der Stadt abzuziehen, falls das Gesetz komme.",
+          "source": "Retail Dive",
+          "url": "https://www.retaildive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886254/"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "Supplements & Beauty",
+      "items": [
+        {
+          "title": "Umfrage: Nutzer wollen 2027 mehr Supplements konsumieren, Vertrauen bleibt Problem",
+          "summary": "Fast 30 Prozent der befragten Nutzer planen laut einer von NOW beauftragten Umfrage, ihren Supplement-Konsum 2027 zu steigern, angeführt von 25- bis 34-Jährigen. Viele Konsumenten fühlen sich aber weiterhin verunsichert, starke Kundenbewertungen und wissenschaftliche Belege stärken das Vertrauen am meisten.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/17/now-survey-reviews-and-science-boost-dietary-supplement-brand-trust/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "Precision Biotics: Wissenschaft hinkt den Marketingversprechen hinterher",
+          "summary": "Präzisions-Probiotika werden als auf bestimmte Nutzer zugeschnitten beworben, doch die meiste Forschung untersucht Wirkmechanismen statt definierter Zielgruppen. Konsumenteninteresse zielt vor allem auf Immunfunktion, während Studien und Werbeaussagen auf Verdauungsgesundheit ausgerichtet sind.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/17/precision-biotics-have-a-precision-problem/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "Spate-Prognose: Glutathion, Biotin und Kollagen führen Beauty-from-within 2027 an",
+          "summary": "Das Verbraucherinteresse an Beauty-Supplements verschiebt sich hin zu bekannten Wirkstoffen wie Glutathion, Biotin, Hyaluronsäure und Kollagen, bevorzugt in bequemen Darreichungsformen wie Gummibonbons.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/17/spate-forecasts-beauty-from-within-supplement-trends-for-2027/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "Bundesfinanzhof: Kein Steuervorteil für Nahrungsergänzungsmittel",
+          "summary": "Auch ärztlich zur Therapiebegleitung verordnete Nahrungsergänzungsmittel lassen sich nicht als außergewöhnliche Belastung von der Steuer absetzen, entschied das oberste deutsche Steuergericht, da NEM keine Arzneimittel sind.",
+          "source": "apotheke adhoc",
+          "url": "https://www.apotheke-adhoc.de/nachrichten/detail/panorama/21000-euro-kein-steuervorteil-fuer-nahrungsergaenzung/"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI & Tech",
+      "items": [
+        {
+          "title": "EU verhängt Rekordstrafe von 1,91 Milliarden Euro gegen TikTok",
+          "summary": "Die EU-Kommission sieht im Videofeed eine hohe Suchtgefahr für Jugendliche und verlangt von Bytedance, Algorithmus und Design der Plattform wirksam zu ändern.",
+          "source": "heise",
+          "url": "https://www.heise.de/news/Suchtfaktor-Videofeed-EU-verhaengt-Milliardenstrafe-gegen-TikTok-11564348.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+        },
+        {
+          "title": "Virale Clips zeigen GPT-6.3 Astra als Überwachungswerkzeug",
+          "summary": "Nutzer demonstrieren, wie OpenAIs neues Modell PINs errät, Lippen liest, geschredderte Dokumente rekonstruiert und Handschrift aus Stiftbewegungen entziffert, was Privatsphäre-Bedenken auslöst.",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
+        },
+        {
+          "title": "Google stellt Vollduplex-Dialog-KI vor",
+          "summary": "Mit der neuen Sprach-KI zieht Google bei gleichzeitigem Zuhören und Sprechen mit OpenAI gleich und erweitert das Konzept zusätzlich um eine visuelle Komponente.",
+          "source": "heise",
+          "url": "https://www.heise.de/news/Googles-neue-Dialog-KI-kann-gleichzeitig-zuhoeren-sprechen-und-zuschauen-11564588.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+        },
+        {
+          "title": "Mistral veröffentlicht neue Modelle Nano und Flash",
+          "summary": "Das französische KI-Unternehmen Mistral bringt zwei neue, auf Effizienz ausgelegte Modellvarianten heraus und stößt damit auf großes Interesse in der Entwickler-Community.",
+          "source": "Hacker News 300+",
+          "url": "https://mistral.ai/news/mistral-5/"
+        },
+        {
+          "title": "Google zeigt Cybersicherheits-KI Gemini Titanium",
+          "summary": "Das neue, vorerst nur ausgewählten Partnern zugängliche Modell soll in Tests 100 Zero-Day-Lücken in 48 Stunden gefunden und damit Konkurrenzmodelle übertroffen haben.",
+          "source": "t3n",
+          "url": "https://t3n.de/news/ki-modell-titanium-cybersicherheit-1779088/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+        }
+      ]
+    },
+    {
+      "id": "youtube",
+      "title": "YouTube",
+      "items": [
+        {
+          "title": "Why Anthropic (Actually) Went Public",
+          "summary": "Anthropic begründete den Börsengang offiziell mit „Kapitalisierung und finanzieller Flexibilität”. Laut dem Video steckt dahinter vor allem eine Bilanzkorrektur: Im September lag das Nettovermögen noch bei minus 150 Milliarden Dollar, durch den IPO drehte es auf plus 108 Milliarden. Das verändert, wie Kreditgeber das Unternehmen bewerten, und öffnet Anthropic den Zugang zu deutlich mehr Fremdkapital. (aus der Videobeschreibung)",
+          "source": "CasuallyFinance",
+          "url": "https://www.youtube.com/watch?v=BLRkNhnnDJk"
+        },
+        {
+          "title": "Astra GPT-6.3 & C++ für neue AI-Video-Ära",
+          "summary": "Das Video stellt vor, wie sich GPT-6.3 Astra in Kombination mit C++-Werkzeugen für die Erstellung von KI-Videos nutzen lässt, als Alternative zu etablierten Tools wie Higgsfield. Es richtet sich an Ersteller, die eigene KI-gestützte Video-Workflows aufbauen wollen. (aus der Videobeschreibung)",
+          "source": "RoboNuggets",
+          "url": "https://www.youtube.com/watch?v=UYVDOcW9WvE"
+        }
+      ]
+    }
+  ],
+  "topic": {
+    "field": "Sport & Körper",
+    "title": "Der Fosbury-Flop: Wie ein Rückwärtssprung den Hochsprung veränderte",
+    "body": "Bis in die 1960er Jahre sprangen Hochspringer meist im Straddle- oder Scherensprung über die Latte, mit dem Gesicht nach unten. Der US-Amerikaner Dick Fosbury experimentierte als Schüler mit einer ungewöhnlichen Technik: Er lief diagonal an, drehte sich kurz vor der Latte um und überquerte sie rückwärts, mit dem Rücken voran und gekrümmtem Körper. Trainer hielten den Stil zunächst für unsportlich und riskant, zumal er nur auf weichen Matten statt in Sandgruben funktionierte, die damals üblich waren. Bei den Olympischen Spielen 1968 in Mexiko-Stadt sprang Fosbury mit genau dieser Technik zu Gold und stellte einen neuen olympischen Rekord auf. Der sogenannte Fosbury-Flop nutzt die Schwerpunktverlagerung geschickter aus als ältere Techniken, der Körper kann die Latte überqueren, während sein Schwerpunkt knapp darunter bleibt. Innerhalb weniger Jahre übernahmen fast alle Spitzenspringer weltweit die Methode, und sie ist bis heute der Standard im Hochsprung. Fosburys Geschichte zeigt, wie eine als falsch belächelte Idee eine ganze Sportart neu definieren kann, sobald die passende Infrastruktur, hier die Schaumstoffmatte, vorhanden ist.",
+    "links": [
+      "https://de.wikipedia.org/wiki/Fosbury-Flop",
+      "https://de.wikipedia.org/wiki/Dick_Fosbury"
+    ]
+  }
+}
