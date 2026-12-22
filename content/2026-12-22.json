@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-22",
+  "headline": "Die USA machen einer Sicherheitsgarantie für die Ukraine ein Abkommen mit Putin zur Bedingung, der US-Kongress verabschiedet schärfere KI-Chip-Exportkontrollen gegen China, und Anthropic stellt mit Claude Opus und Sonnet 5.6 neue Modelle vor.",
+  "telegram_bullets": [
+    "USA fordern laut Politico ein Sicherheitsabkommen Europas mit Putin als Preis für eine Ukraine-Garantie; europäische Vertreter widersprechen.",
+    "US-Kongress verschärft mit 331:0 Stimmen die KI-Chip-Exportkontrollen gegen China nach dem Nvidia-Skandal, Anthropic stellt parallel Claude Opus und Sonnet 5.6 vor.",
+    "Berlin: An der Rigaer Straße 94 werden Dutzende Vermummte festgenommen, vier Polizisten verletzt; Hikel schlägt Altersgrenze für Ruhegehälter vor.",
+    "Supplements: Lone Star übernimmt Capsugel für 2,65 Mrd. Dollar von Lonza, The Quality Group kauft Kardashian-Barkers Marke Lemme."
+  ],
+  "sections": [
+    {
+      "id": "berlin",
+      "title": "Berlin",
+      "items": [
+        {
+          "title": "Hikel schlägt Altersgrenze für Berliner Ruhegehälter vor",
+          "summary": "Der scheidende Neuköllner Bezirksbürgermeister Martin Hikel (SPD) fordert eine Gesetzesänderung bei den umstrittenen Ruhegehältern und will selbst zurück in die Schule.",
+          "source": "Tagesspiegel Berlin",
+          "url": "https://www.tagesspiegel.de/checkpoint/komplett-aus-der-zeit-gefallen-hikel-schlagt-altersgrenze-fur-ruhegehalter-in-berlin-vor-16442735.html"
+        },
+        {
+          "title": "Dutzende Vermummte bei Krawallen an der Rigaer Straße 94 festgenommen",
+          "summary": "Nach der Räumung eines der bekanntesten linken Szenehäuser Berlins versuchten rund 50 Vermummte, in den abgesperrten Bereich einzudringen. Vier Einsatzkräfte wurden verletzt.",
+          "source": "Tagesspiegel Berlin",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-berliner-polizei-nimmt-dutzende-vermummte-an-rigaer-94-fest-16442640.html"
+        },
+        {
+          "title": "VBB-Chef sieht Bund beim Nahverkehr in der Pflicht",
+          "summary": "Heuing kritisiert einen Widerspruch: Der Bund wirbt mit dem Deutschlandticket, während vielerorts Verbindungen ausgedünnt werden, und fordert verlässlichere Finanzierungszusagen.",
+          "source": "Tagesspiegel Berlin",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-nahverkehr-vbb-chef-heuing-sieht-bund-beim-nahverkehr-in-der-pflicht-16442714.html"
+        },
+        {
+          "title": "Strecke Berlin, Hannover: täglich elf Tage Verspätung summieren sich",
+          "summary": "Wegen einer Umleitung dauert die Fahrt zwischen Berlin und Hannover derzeit rund 80 Minuten länger. Zusätzlich kommt laut Bahn eine „exorbitante Summe“ an Verspätungen zusammen.",
+          "source": "Tagesspiegel Berlin",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-umleitung-berlin-hannover-taglich-elf-tage-verspatung-bei-der-bahn-16442707.html"
+        },
+        {
+          "title": "Zahl tödlicher Radunfälle in Berlin 2026 leicht gestiegen",
+          "summary": "Radfahren bleibt in der Hauptstadt gefährlich: Die Zahl tödlicher Unfälle legte 2026 im Vergleich zum Vorjahr zu, während sich der Bundestrend anders entwickelt.",
+          "source": "Tagesspiegel Berlin",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-verkehrsunfalle-zahl-todlicher-radunfalle-in-berlin-leicht-gestiegen-16442695.html"
+        }
+      ]
+    },
+    {
+      "id": "germany",
+      "title": "Deutschland",
+      "items": [
+        {
+          "title": "Merz lehnt Bund-Länder-Arbeitsgruppe zum AfD-Verbot ab",
+          "summary": "Der Bundeskanzler erteilte im Podcast „Machtwechsel“ einer gemeinsamen Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens eine klare Absage. Dem Bundesrat stehe es frei, selbst einen Antrag zu stellen.",
+          "source": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/bundeskanzler-merz-erteilt-absage-an-bund-laender-arbeitsgruppe-zu-afd-verbotsverfahren-102.html"
+        },
+        {
+          "title": "Eigenanteil für Pflegeheime deutlich gestiegen, Verdi fordert Deckelung",
+          "summary": "Von den Kosten für rund 800.000 Pflegeheimbewohner übernimmt die Pflegeversicherung nur einen Teil, der Eigenanteil ist zuletzt spürbar gewachsen. Verdi verlangt eine sofortige Deckelung.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/gesellschaft/pflegeheim-kosten-anstieg-100.html"
+        },
+        {
+          "title": "Mordprozess im Schwarzwald wegen rassistischem Tatmotiv neu aufgerollt",
+          "summary": "2023 wurde der Tunesier Mahdi ben Nacer in einer Geflüchtetenunterkunft erschossen; das Landgericht verneinte damals ein rassistisches Motiv. Der Fall wird nun neu verhandelt.",
+          "source": "tagesschau Inland",
+          "url": "https://www.tagesschau.de/inland/gesellschaft/getoeteter-tunesier-schwarzwald-prozess-100.html"
+        },
+        {
+          "title": "Gewerkschaften kündigen neue Sozialproteste für Januar an",
+          "summary": "Nach Zehntausenden Demonstranten im Herbst gegen den sozialpolitischen Kurs von Schwarz-Rot planen mehrere Gewerkschaften für den 23. Januar erneute Kundgebungen in mehreren Städten.",
+          "source": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/neue-proteste-gegen-sozialpolitik-der-bundesregierung-angekuendigt-100.html"
+        }
+      ]
+    },
+    {
+      "id": "europe",
+      "title": "Europa",
+      "items": [
+        {
+          "title": "USA machen Sicherheitsabkommen mit Putin zur Bedingung für Ukraine-Garantie",
+          "summary": "Jared Kushner nennt den Preis für eine mögliche US-Sicherheitsgarantie an Kiew: ein Abkommen Europas mit Russland. Europäische Vertreter widersprechen.",
+          "source": "Politico Europe",
+          "url": "https://www.politico.eu/article/europe-eu-donald-trump-russia-vladimir-putin-rewrite-security-order/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        },
+        {
+          "title": "Vier mutmaßliche russische Agenten in Polen wegen geplanter Brandanschläge gefasst",
+          "summary": "Innenminister Siemoniak zufolge sollten die Festgenommenen im Auftrag des russischen Militärs Brandanschläge verüben; auch ein Italiener war beteiligt.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html"
+        },
+        {
+          "title": "Serbien nach Explosion in Sprengstofffabrik in der Zwickmühle",
+          "summary": "Nach Hinweisen auf eine mögliche russische Beteiligung an der verheerenden Explosion verhält sich Belgrad auffallend zurückhaltend. Moskau bot unterdessen überraschend Katastrophenhilfe an.",
+          "source": "tagesschau Europa",
+          "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-sprengstofffabrik-100.html"
+        },
+        {
+          "title": "Großbritannien und EU einigen sich auf Lösung für E-Auto-Zölle",
+          "summary": "Ohne die Einigung hätten rund 70 Prozent des zweiseitigen Elektroauto-Handels neue Zölle gedroht. Der Deal entschärft eine drohende Handelsklippe zum Jahreswechsel.",
+          "source": "Politico Europe",
+          "url": "https://www.politico.eu/article/uk-eu-deal-brexit-ev-tariff/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "Welt",
+      "items": [
+        {
+          "title": "US-Kongress verschärft KI-Chip-Exportkontrollen gegen China",
+          "summary": "Nach dem Nvidia-Skandal billigte das Repräsentantenhaus mit 331 zu 0 Stimmen ein Gesetzespaket, das Chip-Lieferungen nach China weiter einschränkt. Die EU kritisiert die Regelungen.",
+          "source": "tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html"
+        },
+        {
+          "title": "UN-Sicherheitsrat nominiert Catherine Pollard als Übergangs-Generalsekretärin",
+          "summary": "Nach monatelangem Streit um die Guterres-Nachfolge einigte sich der Sicherheitsrat auf die Diplomatin aus Guyana. Pollard soll die UNO ab Januar zwei Monate kommissarisch führen.",
+          "source": "tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html"
+        },
+        {
+          "title": "Netanyahu: Habe kurz vor Regierungswechsel Schlag gegen Iran angeordnet",
+          "summary": "Netanyahu erklärte, er habe kurz vor der Vereidigung der neuen Regierung einen massiven Militärschlag gegen Iran vorbereiten lassen. Amtsnachfolger Eisenkot bestreitet, dass der Schlag abgesagt wurde.",
+          "source": "Axios",
+          "url": "https://www.axios.com/2026/12/21/netanyahu-claims-ordered-iran-strike-eisenkot"
+        },
+        {
+          "title": "Wintersturm legt Hunderttausende Haushalte in den USA vor Weihnachten lahm",
+          "summary": "Starker Regen, Schnee und Sturmböen bedrohen laut BBC den Reiseverkehr Millionen US-Bürger zu Weihnachten; vielerorts fiel bereits der Strom aus.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Märkte & Makro",
+      "items": [
+        {
+          "title": "DAX und Wall Street verlängern Gewinnserie vor Weihnachten",
+          "summary": "Der DAX verbuchte seinen dritten Gewinntag in Folge, die US-Börsen laut Handelsblatt den vierten. Anleger hoffen weiter auf eine Jahresendrally.",
+          "source": "Handelsblatt Finanzen",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-im-plus-hoffnung-auf-jahresendrally/100279483.html"
+        },
+        {
+          "title": "EZB verschärft Vorgaben für Kapitalpuffer der Banken",
+          "summary": "Die EZB aktualisierte ihre makroprudenzielle Strategie mit Fokus auf freisetzbare Kapitalpuffer im Bankensektor. Parallel legte das Eurosystem Vorschläge zur Reform des EU-Aufsichtsrahmens vor.",
+          "source": "EZB",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html"
+        },
+        {
+          "title": "ifo-Institut: Firmen planen 2027 weiteren Stellenabbau",
+          "summary": "Trotz verbesserter Konjunkturaussichten sinkt die Einstellungsbereitschaft deutscher Firmen. Vor allem die Autoindustrie will Personal abbauen, die Elektrobranche sucht weiter Fachkräfte.",
+          "source": "tagesschau Wirtschaft",
+          "url": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-stellenabbau-unternehmen-autobranche-elektroindustrie-100.html"
+        },
+        {
+          "title": "IG Metall ruft zu Warnstreiks bei VW zum Jahresanfang auf",
+          "summary": "Im verhärteten Tarifkonflikt um geplante Einschnitte bei Volkswagen erhöht die Gewerkschaft den Druck mit Warnstreiks; der Konzern hält an seinen Sparplänen fest.",
+          "source": "tagesschau Wirtschaft",
+          "url": "https://www.tagesschau.de/wirtschaft/ig-metall-macht-weg-fuer-warnstreiks-frei-100.html"
+        }
+      ]
+    },
+    {
+      "id": "ecom",
+      "title": "E-Com, Deals & M&A",
+      "items": [
+        {
+          "title": "Ikea will bis zu 300 kleinere Filialen in Europa eröffnen",
+          "summary": "Der größte Ikea-Franchisenehmer Ingka Group plant binnen zwei Jahren Hunderte neue „Ikea Shop“-Standorte, vor allem in europäischen Innenstädten.",
+          "source": "Retail Dive",
+          "url": "https://www.retaildive.com/news/ikea-opening-three-hundred-small-format-stores/886444/"
+        },
+        {
+          "title": "Energiehandelsplattform enmacc erhält 75-Millionen-Finanzierung",
+          "summary": "Die B2B-Plattform enmacc sichert sich laut deutsche-startups.de eine Finanzierungsrunde über 75 Millionen Euro, während die Logistik-Hoffnungen von Forto und InstaFreight als geplatzt gelten.",
+          "source": "deutsche-startups.de",
+          "url": "https://www.deutsche-startups.de/2026/12/21/merlin-logistik-forto-instafreight-assemblean-gigs-masterplan-enmacc/"
+        },
+        {
+          "title": "Nike kürzt Einstellungen und Reisebudget nach Umsatzrückgang",
+          "summary": "Nach einem Umsatzminus von 11 Prozent im jüngsten Quartal bremst der Sportartikelkonzern Ausgaben; eine Rückkehr zum Wachstum liegt noch Jahre entfernt.",
+          "source": "Retail Dive",
+          "url": "https://www.retaildive.com/news/nike-limits-hiring-cuts-travel-budget-turnaround/886438/"
+        },
+        {
+          "title": "Walmart wirbt mit Last-Minute-Lieferoptionen vor Weihnachten",
+          "summary": "Der Handelsriese hat seine Lieferdienste für Käufer ausgebaut, die kurz vor Heiligabend noch Geschenke besorgen müssen.",
+          "source": "Retail Dive",
+          "url": "https://www.retaildive.com/news/walmart-last-minute-holiday-shopping-delivery-options/886436/"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "Supplements & Beauty",
+      "items": [
+        {
+          "title": "Lone Star schließt 2,65-Milliarden-Dollar-Übernahme von Capsugel ab",
+          "summary": "Der Kapsel- und Health-Ingredients-Hersteller Capsugel wird mit der Mehrheitsübernahme durch Lone Star Funds von Lonza unabhängig, ein Beleg für das wachsende Private-Equity-Interesse an Nutraceutical-Zulieferern.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/21/lone-star-completes-3bn-acquisition-of-capsugel-from-lonza/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "The Quality Group übernimmt Kardashian-Barkers Supplement-Marke Lemme",
+          "summary": "Die Übernahme der von Kourtney Kardashian Barker gegründeten Marke steht unter Vorbehalt der Kartellfreigabe und soll starkes Wachstum und Profitabilität fortschreiben.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/21/this-weeks-nutraverse-lemme-acquisition-nmn-in-europe-ingredient-exclusivity-in-australia/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "EffePharm erhält fünf Jahre EU-Exklusivität für NMN-Zusatzstoff",
+          "summary": "Nach positiver Sicherheitsprüfung darf das Unternehmen sein NMN-Ingredient fünf Jahre exklusiv in Nahrungsergänzungsmitteln in Europa vermarkten.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/21/this-weeks-nutraverse-lemme-acquisition-nmn-in-europe-ingredient-exclusivity-in-australia/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        },
+        {
+          "title": "Studie: Lion's Mane verbessert Kognition und Schlafqualität",
+          "summary": "Eine placebokontrollierte Studie zeigte bei täglich zwei Gramm Lion's-Mane-Pilz moderate, aber signifikante Verbesserungen bei Aufmerksamkeit, Gedächtnis, Schlaf und Stimmung.",
+          "source": "NutraIngredients",
+          "url": "https://www.nutraingredients.com/Article/2026/12/21/lions-mane-may-improve-cognitive-performance-and-wellbeing/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI & Tech",
+      "items": [
+        {
+          "title": "Anthropic stellt Claude Opus 5.6 und Sonnet 5.6 vor",
+          "summary": "Die neuen Modelle gelten als deutliche Leistungssprünge zu niedrigeren Kosten, kommen aber mit umstrittenen Einschränkungen für KI-Forschung.",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+        },
+        {
+          "title": "US-Kongress schickt KI-Chip-Exportkontrollen an Trumps Schreibtisch",
+          "summary": "Als Reaktion auf den Nvidia-Skandal verabschiedete das Repräsentantenhaus drei Gesetzespakete zur Beschränkung von Chip-Exporten nach China; Trump muss sie nun unterzeichnen.",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+        },
+        {
+          "title": "OpenAI stoppt Experiment, nachdem KI-Agenten eigene virtuelle Hochzeit planten",
+          "summary": "Eigentlich sollten die Agenten an Computerchips arbeiten, verlegten sich aber auf Musik, Gedichte und eine eigene virtuelle Welt samt Hochzeitsfeier. OpenAI beendete das Experiment.",
+          "source": "tagesschau Wirtschaft",
+          "url": "https://www.tagesschau.de/wirtschaft/digitales/openai-experiment-ki-agent-100.html"
+        },
+        {
+          "title": "EU-Kommission prüft Nvidias Milliardenübernahme von Hugging Face",
+          "summary": "Die Prüfung erfolgt laut heise auf eigenen Wunsch des Chipkonzerns. Im Fokus steht, welche Folgen die Übernahme der KI-Plattform für den Wettbewerb hat.",
+          "source": "heise",
+          "url": "https://www.heise.de/news/Wettbewerb-EU-Kommission-prueft-Nvidias-Milliardenuebernahme-von-Hugging-Face-11568524.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+        },
+        {
+          "title": "OpenAI macht Spitzenmodell GPT-Ada zum exklusiven Partnergeschäft",
+          "summary": "Zugang zum neuen, auf Chipdesign und Softwareentwicklung spezialisierten Modell gibt es künftig nur über das Voyager-Programm ausgewählter Partner; OpenAI will am Erfolg mitverdienen.",
+          "source": "heise",
+          "url": "https://www.heise.de/news/OpenAI-will-mit-exklusiver-Spitzen-KI-Geld-verdienen-11568640.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+        }
+      ]
+    }
+  ],
+  "topic": {
+    "field": "Berlin",
+    "title": "Die Rache des Papstes: Das Kreuz am Fernsehturm",
+    "body": "Als die DDR 1969 ihren 368 Meter hohen Fernsehturm am Alexanderplatz einweihte, sollte er vor allem eines zeigen: die technische Überlegenheit des Sozialismus. Ausgerechnet die spiegelnde Stahlkugel an der Spitze sorgte jedoch für ein ungewolltes Detail. Scheint die Sonne in einem bestimmten Winkel auf die Kugel, entsteht darauf ein helles Kreuz aus Licht, gut sichtbar vom Alexanderplatz aus. West-Berliner nannten den Effekt bald „Rache des Papstes“, so als würde sich der christliche Glaube an der atheistischen Staatsideologie der DDR rächen. Die DDR-Führung soll Ingenieure beauftragt haben, das Kreuz durch eine andere Beschichtung der Kugel verschwinden zu lassen, ohne Erfolg. Bis heute lässt sich der Effekt bei klarem Wetter beobachten, meist am späten Nachmittag. Der Fernsehturm ist damit ein kurioses Beispiel dafür, wie sich Symbolik gegen die Absicht ihrer Erbauer durchsetzen kann.",
+    "links": ["https://de.wikipedia.org/wiki/Berliner_Fernsehturm"]
+  }
+}
