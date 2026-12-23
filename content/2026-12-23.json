@@ -1,0 +1,300 @@
+{
+ "date": "2026-12-23",
+ "headline": "Russland attackiert Kiew einen Tag vor der angekündigten Weihnachtswaffenruhe, während der Streit um ein AfD-Verbotsverfahren eskaliert und SpaceX mit der ersten doppelten Raketenbergung einen Meilenstein feiert.",
+ "telegram_bullets": [
+  "Russland greift Kiew kurz vor der Weihnachts-Waffenruhe erneut an, mehrere Tote in Saporischschja.",
+  "Merz lehnt Bund-Länder-Gruppe zur AfD-Verbotsprüfung ab, scharfe Kritik aus mehreren Parteien.",
+  "SpaceX fängt erstmals beide Starship-Raketenstufen auf – Meilenstein für wiederverwendbare Raketen.",
+  "Anthropic launcht Claude Opus 5.6 und Sonnet 5.6, DAX schließt vierten Tag in Folge im Plus."
+ ],
+ "sections": [
+  {
+   "id": "berlin",
+   "title": "Berlin",
+   "items": [
+    {
+     "title": "Wegner lehnt AfD-Zusammenarbeit ab, stört sich an Brandmauer",
+     "summary": "Berlins Regierungschef Kai Wegner schließt eine Zusammenarbeit der Union mit der AfD weiterhin klar aus, stört sich aber am Begriff „Brandmauer“, weil ihm diese Abgrenzung so nicht ausreiche.",
+     "source": "Tagesspiegel Berlin",
+     "url": "https://www.tagesspiegel.de/berlin/dpa-umgang-mit-afd-wegner-habe-problem-mit-dem-begriff-brandmauer-16447123.html"
+    },
+    {
+     "title": "Berliner Doppelhaushalt nach hartem Ringen beschlossen",
+     "summary": "Das Abgeordnetenhaus hat den Doppelhaushalt für die kommenden zwei Jahre verabschiedet, nachdem die CDU in den Verhandlungen hart um Mehrheiten und ihren Ruf kämpfen musste.",
+     "source": "Berliner Zeitung",
+     "url": "https://www.berliner-zeitung.de/article/doppelhaushalt-beschlossen-letztes-bisschen-wuerde-der-cdu-auf-dem-altar-von-links-gruen-geopfert-10727614"
+    },
+    {
+     "title": "Neubauzahlen in Berlin ziehen wieder an",
+     "summary": "Bausenator Christian Gaebler zieht eine positive Bilanz bei Wohnungsbau und Mieterschutz und will das Ressort auch künftig bei der SPD sehen.",
+     "source": "Tagesspiegel Berlin",
+     "url": "https://www.tagesspiegel.de/berlin/dpa-wohnungsmarkt-in-berlin-neubauzahlen-in-berlin-ziehen-wieder-an-16447109.html"
+    },
+    {
+     "title": "Brandenburg will Kommunen besser vor Hackern schützen",
+     "summary": "Das Land startet ein Programm, das Kommunen im Umgang mit Cybersicherheit unterstützen soll, nachdem Hackerangriffe auf Verwaltungen zugenommen haben.",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/politik/beitrag/2026/12/brandenburg-hackerangriffe-cybersicherheit-programm-kommunen.html"
+    }
+   ]
+  },
+  {
+   "id": "germany",
+   "title": "Deutschland",
+   "items": [
+    {
+     "title": "Merz lehnt Bund-Länder-Gruppe zum AfD-Verbot ab",
+     "summary": "Kanzler Merz und Innenminister Dobrindt stellen sich gegen eine vom Bundesrat geforderte Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens; die Absage sorgt für scharfe Kritik aus mehreren Parteien.",
+     "source": "tagesschau Inland",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html"
+    },
+    {
+     "title": "Mutter mit Kind soll erstmals nach Syrien abgeschoben werden",
+     "summary": "Am Flughafen München sitzt eine syrische Mutter mit ihrem Kind fest, da beide erstmals seit dem Sturz des Assad-Regimes abgeschoben werden sollen; bislang betraf das nur straffällige Männer.",
+     "source": "tagesschau Inland",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-nach-syrien-mutter-und-tochter-am-flughafen-muenchen-100.html"
+    },
+    {
+     "title": "Bundesverfassungsgericht: Kommunen müssen Pflegekosten weiter tragen",
+     "summary": "Sieben NRW-Kommunen sind mit ihrer Klage gegen ein Gesetz gescheitert, das Angehörige von Pflegebedürftigen finanziell entlastet, dessen Kosten aber bei den Kommunen liegen.",
+     "source": "tagesschau Inland",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html"
+    },
+    {
+     "title": "Unklarheit über Ende der telefonischen Krankschreibung",
+     "summary": "Eigentlich sollte die telefonische Krankschreibung zum 1. Januar wegfallen, kurz vor dem Jahreswechsel ist das aber wieder unklar; Kassenärzte kritisieren das Hin und Her.",
+     "source": "tagesschau Inland",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/unklarheit-zum-ende-der-telefonischen-krankschreibung-100.html"
+    },
+    {
+     "title": "Wirtschaftsministerin Reiche setzt auf weniger Förderung",
+     "summary": "Katherina Reiches Kurs auf mehr Marktwirtschaft und weniger staatliche Förderung in der Energiepolitik sorgte im zurückliegenden Jahr mehrfach für Spannungen in der Koalition.",
+     "source": "tagesschau Inland",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/reiche-wirtschaftsministerin-bilanz-100.html"
+    }
+   ]
+  },
+  {
+   "id": "europe",
+   "title": "Europa",
+   "items": [
+    {
+     "title": "Russland greift Kiew einen Tag vor Weihnachtswaffenruhe an",
+     "summary": "Russland beschoss die ukrainische Hauptstadt mit ballistischen Raketen, in Saporischschja starben sechs Menschen bei einem fast dreistündigen Angriff.",
+     "source": "tagesschau Europa",
+     "url": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html"
+    },
+    {
+     "title": "Staatsanwaltschaft fordert über 377 Jahre Haft für İmamoğlu",
+     "summary": "Im Prozess gegen den seit März 2025 inhaftierten früheren Istanbuler Oberbürgermeister Ekrem İmamoğlu hat die Staatsanwaltschaft ihr Plädoyer gehalten und die Höchststrafe gefordert.",
+     "source": "tagesschau Europa",
+     "url": "https://www.tagesschau.de/ausland/europa/tuerkei-prozess-imamoglu-plaedoyer-staatsanwaltschaft-100.html"
+    },
+    {
+     "title": "EU hält sich mit Vergeltung gegen US-Chipkontrollen zurück",
+     "summary": "Brüssel sucht zunächst das Gespräch mit Washington über die neuen US-Chipexportkontrollen und verzichtet vorerst auf unmittelbare Gegenmaßnahmen.",
+     "source": "Politico Europe",
+     "url": "https://www.politico.eu/article/eu-seeks-talks-with-us-over-chip-curbs-holds-fire-on-retaliation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+     "title": "Europa weist Kushners Ukraine-Ultimatum scharf zurück",
+     "summary": "US-Gesandter Kushner hatte amerikanische Sicherheitsgarantien für die Ukraine an ein weiteres Abkommen mit Russland geknüpft; europäische Spitzenpolitiker nennen den Vorstoß „heiße Luft“.",
+     "source": "Politico Europe",
+     "url": "https://www.politico.eu/article/world-leaders-decry-kushners-panicky-ultimatums-on-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+     "title": "Spanien knackt mit 100 Millionen Besuchern Tourismusrekord",
+     "summary": "Rund 100 Millionen ausländische Gäste kamen 2026 nach Spanien, das Land dürfte damit Frankreich als meistbesuchtes Land der Welt ablösen.",
+     "source": "tagesschau Europa",
+     "url": "https://www.tagesschau.de/ausland/europa/spanien-tourismus-rekord-100.html"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "Welt",
+   "items": [
+    {
+     "title": "Clint Eastwood stirbt im Alter von 96 Jahren",
+     "summary": "Der Oscar-prämierte Schauspieler und Regisseur starb laut einem Sprecher der Familie friedlich eines natürlichen Todes auf seiner Ranch in Carmel, Kalifornien.",
+     "source": "DW",
+     "url": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "title": "Trump empfängt Israels neuen Premier Eisenkot erstmals",
+     "summary": "Bei ihrem ersten persönlichen Treffen in Mar-a-Lago sagte Trump, es gebe derzeit keinen unmittelbaren Plan für ein erneutes militärisches Vorgehen gegen Iran.",
+     "source": "tagesschau Ausland",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html"
+    },
+    {
+     "title": "SpaceX fängt erstmals beide Starship-Raketenstufen auf",
+     "summary": "Beim Testflug von Starship Flight 16 gelang es SpaceX erstmals, Ober- und Unterstufe einer Orbitalrakete bei einer einzigen Mission zurückzugewinnen – ein wichtiger Schritt zu wiederverwendbaren Raketen.",
+     "source": "DW",
+     "url": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "title": "US-Kongress verbietet Wetten auf Kriege und Attentate",
+     "summary": "Der Kongress untersagt bei sogenannten Prediction Markets Wetten auf Terrorismus, Attentate und militärische Operationen der USA; US-Präsident Trump muss dem Gesetz noch zustimmen.",
+     "source": "tagesschau Ausland",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html"
+    },
+    {
+     "title": "Ukraine erhält IWF-Hilfe, Schuldenstand bleibt riskant",
+     "summary": "Der IWF zahlt weitere 1,6 Milliarden Dollar an Kyjiw aus, warnt aber, die Staatsschulden könnten bis 2028 auf über 130 Prozent des BIP steigen, da der Krieg wohl bis ins nächste Jahr andauert.",
+     "source": "DW",
+     "url": "https://www.dw.com/en/ukraine-imf-releases-1-6-billion-warns-debt-remains-unsustainable/a-80283025?maca=en-rss-en-all-1573-rdf"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Märkte & Makro",
+   "items": [
+    {
+     "title": "DAX verlängert Gewinnserie vor Weihnachten",
+     "summary": "Der deutsche Leitindex legte den vierten Tag in Folge zu und schloss knapp unter 26.000 Punkten; die neuen US-Chipexportkontrollen trübten die Stimmung aber etwas.",
+     "source": "tagesschau Wirtschaft",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html"
+    },
+    {
+     "title": "S&P stuft Nvidia wegen Governance-Risiken herab",
+     "summary": "Die US-Börsen schlossen im Minus, nachdem die Ratingagentur S&P Nvidia wegen Governance-Bedenken heruntergestuft hatte und Investoren an der jüngsten Tech-Erholung zweifelten.",
+     "source": "Handelsblatt Finanzen",
+     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-minus-sp-stuft-nvidia-wegen-governance-risiken-herab/100279719.html"
+    },
+    {
+     "title": "Euro steuert auf größten Jahresverlust seit über zehn Jahren zu",
+     "summary": "Der Ausverkauf am französischen Anleihemarkt und hohe Energiepreise haben einen Großteil der Vorjahresgewinne der Gemeinschaftswährung wieder zunichtegemacht.",
+     "source": "FT Markets",
+     "url": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1"
+    },
+    {
+     "title": "Europas Bankaktien vor schlechtestem Jahr seit 2022",
+     "summary": "Sorgen über steigende Staatsverschuldung und Cyberrisiken durch KI belasten den europäischen Bankensektor, der sich auf das schwächste Börsenjahr seit 2022 zubewegt.",
+     "source": "FT Markets",
+     "url": "https://www.ft.com/content/7151c063-5106-466a-b450-fb6e15bdf00f?syn-25a6b1a6=1"
+    }
+   ]
+  },
+  {
+   "id": "ecom",
+   "title": "E-Com, Deals & M&A",
+   "items": [
+    {
+     "title": "Kindred Brands übernimmt Beauty-Marke Daybird",
+     "summary": "Die auf aufstrebende Marken fokussierte Beauty- und Wellness-Plattform Kindred Brands kauft mit der Hybrid-Skincare- und Make-up-Marke Daybird bereits ihren zweiten Beauty-Deal.",
+     "source": "Beauty Independent",
+     "url": "https://www.beautyindependent.com/kindred-brands-acquires-multifunctional-brand-daybird-second-beauty-deal/"
+    },
+    {
+     "title": "DBAG verkauft Verpackungsspezialisten Cartonplast",
+     "summary": "Die Deutsche Beteiligungs AG veräußert Cartonplast an den britischen Pensionsfonds USS und den US-Infrastrukturinvestor Astatine, nachdem sich die Verpackungsfirma zuvor refinanziert hatte.",
+     "source": "Handelsblatt Finanzen",
+     "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/private-equity-dbag-verkauft-verpackungsspezialisten-cartonplast/100278616.html"
+    },
+    {
+     "title": "Rüstungs-Startup Quantum Systems erreicht 11-Milliarden-Dollar-Bewertung",
+     "summary": "Das deutsche Drohnen- und Verteidigungs-Startup Quantum Systems sichert sich frisches Kapital und wird damit auf elf Milliarden Dollar bewertet.",
+     "source": "Sifted",
+     "url": "https://sifted.eu/articles/quantum-systems-hits-11bn-valuation-with-fresh-funding/"
+    },
+    {
+     "title": "Whatnot startet Geschenkkarten für Live-Shopping",
+     "summary": "Die auf 20 Milliarden Dollar bewertete Live-Commerce-Plattform Whatnot führt Geschenkkarten ein, um ihren Marktanteil im Weihnachtsgeschäft weiter auszubauen.",
+     "source": "Modern Retail",
+     "url": "https://www.modernretail.co/technology/whatnot-launches-gift-cards-as-it-makes-a-bigger-play-for-live-commerce-sales/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss"
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "title": "Supplements & Beauty",
+   "items": [
+    {
+     "title": "FDA-Reform der GRAS-Regel könnte Branche verändern",
+     "summary": "Regulierungsanwalt Scott Bass sieht in der geplanten FDA-Reform, die freiwillige GRAS-Meldungen durch Pflichtanmeldungen ersetzt, eine Chance, ein Schlupfloch bei Sicherheitsprüfungen von Nahrungsergänzungsmitteln zu schließen.",
+     "source": "NutraIngredients",
+     "url": "https://www.nutraingredients.com/Article/2026/12/22/scott-bass-on-the-golden-opportunity-of-fdas-gras-reforms/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+    },
+    {
+     "title": "Erste EU-Novel-Food-Zulassung für Alpha-GPC erteilt",
+     "summary": "Chemi S.p.A. erhält als erstes Unternehmen eine EU-weite Novel-Food-Zulassung für den Cholin-Wirkstoff Alpha-GPC und sichert sich damit fünf Jahre Datenschutz bis 2032.",
+     "source": "NutraIngredients",
+     "url": "https://www.nutraingredients.com/Article/2026/12/22/chemi-secures-first-eu-novel-food-authorization-for-alpha-gpc/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+    },
+    {
+     "title": "Kalifornien verlangt Schwermetall-Angaben bei Prenatal-Präparaten",
+     "summary": "Eine neue Testpflicht ab Januar zwingt Hersteller, Schwermetallwerte in Schwangerschaftspräparaten offenzulegen, was Sorgen um die künftige Dosierung von Eisen, Calcium und Magnesium weckt.",
+     "source": "NutraIngredients",
+     "url": "https://www.nutraingredients.com/Article/2026/12/22/could-heavy-metal-disclosures-drive-prenatal-reformulation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+    },
+    {
+     "title": "Seed startet mit Ulta Beauty landesweite Probiotika-Partnerschaft",
+     "summary": "Das Mikrobiom-Unternehmen Seed bringt seine Probiotika- und Co-Biotic-Präparate in über 1.200 Ulta-Filialen und online, begleitet von Schulungen und neuem Verpackungsdesign.",
+     "source": "NutraIngredients",
+     "url": "https://www.nutraingredients.com/Article/2026/12/22/seed-helps-ulta-gain-ground-on-its-wellness-strategy-with-nationwide-partnership/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI & Tech",
+   "items": [
+    {
+     "title": "Anthropic veröffentlicht Claude Opus 5.6 und Sonnet 5.6",
+     "summary": "Nach den Vorgängermodellen im September bringt Anthropic zwei neue Modelle auf den Markt, die laut unabhängigen Tests sehr leistungsfähig, aber auch langsamer und ausführlicher sind.",
+     "source": "t3n",
+     "url": "https://t3n.de/news/opus-5-6-und-sonnet-5-6-sind-da-fuer-wen-sich-die-neuen-claude-modelle-lohnen-1779694/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+    },
+    {
+     "title": "Google räumt Traffic-Verluste durch KI-Suche ein",
+     "summary": "In einem inzwischen gelöschten Blogbeitrag gaben Google-Vertreter zu, dass KI-Suchfunktionen „deutlich weniger Menschen“ dazu bringen, die ursprünglichen Quell-Websites tatsächlich zu besuchen.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+    },
+    {
+     "title": "Metas KI-Assistenten Muse können jetzt miteinander kommunizieren",
+     "summary": "Mit dem neuen Muse Network lassen sich persönliche KI-Agenten von Familie, Freunden und Kollegen verbinden, damit sie im Hintergrund koordinieren und Informationen austauschen können.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+    },
+    {
+     "title": "Grammarly-Mutter zahlt bis zu 3,5 Millionen Dollar Vergleich",
+     "summary": "Superhuman einigt sich in einer Sammelklage, weil die „Expert Review“-KI-Funktion von Grammarly Namen echter Experten ohne deren Erlaubnis genutzt hatte.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+    },
+    {
+     "title": "Datenleck bei Govee betraf 14,8 Millionen Nutzerkonten",
+     "summary": "Ein fest einprogrammierter Schlüssel in der Smart-Home-Plattform Govee gefährdete sämtliche Nutzerkonten, bevor die Sicherheitslücke geschlossen wurde.",
+     "source": "heise",
+     "url": "https://www.heise.de/news/Govee-Schwachstellen-erlaubten-Uebernahme-von-14-8-Millionen-Nutzerkonten-11569273.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+    }
+   ]
+  },
+  {
+   "id": "youtube",
+   "title": "YouTube",
+   "items": [
+    {
+     "title": "RoboNuggets über zehn neue Grok-Bot-Updates für 2027",
+     "summary": "Der Titel kündigt zehn neue Updates für den Grok-Bot an, die Nutzern 2027 einen Vorsprung verschaffen sollen. Die Videobeschreibung selbst enthält dazu keine inhaltlichen Details, sondern vor allem Affiliate-Links zu Automatisierungstools wie n8n, Make und ElevenLabs. Konkrete Funktionen werden darin nicht benannt. (aus der Videobeschreibung)",
+     "source": "RoboNuggets",
+     "url": "https://www.youtube.com/watch?v=AKFSoNp6CQ4"
+    },
+    {
+     "title": "RoboNuggets ordnet den Launch von Claude Opus 5.6 ein",
+     "summary": "Das Video kündigt laut Titel den Launch von Claude Opus 5.6 an und will die wichtigsten Punkte in fünf Minuten zusammenfassen. Die Beschreibung selbst verweist nur auf Anthropics offizielle Launchseite mit den Benchmark-Zahlen, liefert aber keine eigenen inhaltlichen Details zu den Verbesserungen des Modells. (aus der Videobeschreibung)",
+     "source": "RoboNuggets",
+     "url": "https://www.youtube.com/watch?v=1zNyVrp4Z1A"
+    }
+   ]
+  }
+ ],
+ "topic": {
+  "field": "Finanzen & Märkte",
+  "title": "Die Tulpenmanie: Wie 1637 die erste dokumentierte Spekulationsblase platzte",
+  "body": "Im Winter 1636/37 stiegen die Preise für Tulpenzwiebeln in den Niederlanden binnen weniger Wochen auf ein Vielfaches ihres Werts, bevor der Markt im Februar 1637 abrupt zusammenbrach. Gehandelt wurde oft nicht die Zwiebel selbst, sondern Terminkontrakte auf künftige Ernten, die mehrfach weiterverkauft wurden, ohne dass Käufer die Pflanze je in der Hand hielten. Besonders begehrt waren gestreifte Sorten wie die „Semper Augustus“, für deren Zwiebel manche so viel zahlten wie für ein stattliches Grachtenhaus in Amsterdam. Als einzelne Händler begannen, ihre Bestände zu verkaufen, brach die Nachfrage binnen Tagen zusammen, viele Verträge blieben unbezahlt. Wirtschaftshistoriker sind sich heute uneinig, wie groß der volkswirtschaftliche Schaden tatsächlich war, da der Handel vor allem unter wohlhabenden Kaufleuten stattfand. Dennoch gilt die Tulpenmanie bis heute als Lehrstück dafür, wie Spekulation, Kredit und Herdenverhalten eine Blase aufblähen können, lange bevor die zugrunde liegende Ware einen entsprechenden Wert hätte.",
+  "links": ["https://de.wikipedia.org/wiki/Tulpenmanie"]
+ }
+}
